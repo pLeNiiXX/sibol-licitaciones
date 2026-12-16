@@ -1,0 +1,1513 @@
+# Fuente: /Users/xabier/Desktop/Sibol/04_Comercial/Catalogos y tarifas/Catalogo - Tarifas 2026 sin precios SIBOL.pdf
+# Tipo: catalogo
+
+=== página 1 ===
+LISTA DE PRECIOS
+2025
+
+=== página 2 ===
+LISTA DE PRECIOS 2025
+
+
+
+
+    Indice
+    CONDICIONES GENERALES DE VENTA                                pag. 3
+
+    PROTECCIÓN RESPIRATORIA                                       pag. 4
+
+    PROTECCIÓN OCULAR                                             pag. 20
+
+    PROTECCIÓN AUDITIVA                                           pag. 24
+
+    PROTECCIÓN CABEZA                                             pag. 26
+
+    ARTÍCULOS VARIOS                                              pag. 27
+
+    PROCEDIMIENTO DE DEVOLUCIONES, RECLAMACIONES Y REPARACIONES
+                                                                  pag. 28
+    CERTIFICADO DE DESCONTAMINACION
+                                                                  pag. 29
+
+
+
+
+2
+
+=== página 3 ===
+Condiciones generales de venta
+1. PRECIOS
+  Lospreciosson Exwork (Incoterms 2020) por unidad y sin IVA. Los precios pueden cambiar en cualquier momento sin previo
+  aviso. Sin embargo, cualquier cambio será notificado lo antes posible.
+2. ACEPTACIÓN
+  El comprador acepta las siguientes condiciones generales de venta sin reserva mediante la mera referencia al pedido. En caso de que,
+  por cualquier motivo, se le permita al Comprador desviarse de una o algunas de estas condiciones, las otras se mantendrían
+  íntegramente.
+3. PLAZOS DE ENTREGA
+  Los plazosde entrega, que haremos todo lo posible por respetar, siempre son aproximados y están sujetos a las capacidades de
+  producción. Los plazos de entrega se consideraran cumplidos una vez el material esté listo para su recogida en nuestras instalaciones o
+  se haya entregado al transportista. No nos responsabilizaremos por los retrasos ocasionados durante el transporte. Nuestra política de
+  stock es mantener en stock todas las principales referencias de venta de esta tarifa. Se servirán a portes pagados todos los pedidos
+  superiores a 300€ (Península Ibérica) y 1.500€ Islas Canarias y Baleares.
+4. EMBALAJE
+  Salvo acuerdo previo los embalajes serán los estándar de Spasciani / Sibol.
+5. RIESGO
+  Los bienes viajaran a riesgo del cliente en todos los casos aun siendo el porte pagado por Spasciani / Sibol.
+
+6. FORMA DE PAGO / IMPAGOS
+   La forma de pago del primer pedido es pago por adelantado, para posteriores pedidos se valorara un límite de crédito y condiciones
+   de pago particulares. Los retrasos en el pago de facturas conllevaran la aplicación de un cargo adicional por los gastos de
+   refinanciación más los gastos ocasionados en caso de devolución de recibos.
+
+7. DEVOLUCIONES
+  Los productos deben devolverse en base a portes pagados a nuestro almacén. Los productos devueltos no serán aceptados a menos
+  que la devolución haya sido acordada previamente, siguiendo el procedimiento de Devoluciones, reclamaciones y reparaciones (pag.
+  28) y dentro de los 10 días posteriores a la entrega.
+
+8. RECLAMACIONES
+  Reclamaciones eventuales referentes a cantidades, la especie o el tipo de producto deben ser realizadas dentro de los 8 días posteriores
+  a la entrega de material. Junto con la eventual reclamación de calidad/cantidad/producto debe ser retornada la documentación técnica
+  de control que acompaña cada producto. La gestión de reclamaciones debe seguir el procedimiento de devoluciones, reclamaciones y
+  reparaciones (incluido en este documento).
+9. FUERZA MAYOR
+   Bajo circunstancias de fuerza mayor (huelgas, incendios, fallos de la máquina, restricciones de consumo de energía eléctrica, etc.), los
+   términos de entrega se extenderán por la duración del impedimento. Todas esas medidas estatales (o similares) que pueden limitar el
+   suministro, el uso y la disponibilidad de las materias primas deben considerarse circunstancias de fuerza mayor.
+
+10. COMPETENCIAS
+   Nose reconocenacuerdos verbales y para cualquier divergencia serán competentes los Juzgados y Tribunales del foro de Bilbao (Spain).
+
+
+
+
+                                                                                                                                              3
+
+=== página 4 ===
+PROTECCIÓN RESPIRATORIA
+ MASCARILLAS AUTOFILTRANTES PLEGADAS
+ 101          GAMA PLUS
+               P/N            Descripción                                          Ud/Caja    Ud/Cajón    Ud/Palet
+               WSB14011004    440 P1D FFP1                                           20         480         5760
+               WSB14011013    440 P1DV FFP1 CON VALVULA                              20         480         5760
+               WSB14011019    550 P2D FFP2                                           20         480         5760
+               WSB14011018    550 P2DV FFP2 CON VALVULA                              20         480         5760
+               WSB14011017    330 P2DVC FFP2 CON VALVULA Y CARBON. NUEVA VERSION     20         480         5760
+               WSB14011022    990P3D FFP3                                            20         480         5760
+               WSB14011021    990 P3DV FFP3 CON VALVULA                              20         480         5760
+               WSB14011020    330 P3DVC FFP3 CON VALVULA Y CARBON. NUEVA VERSION     20         480         5760
+
+
+
+
+ 102          GAMA ECO
+               P/N            Descripción                                           Ud/Caja    Ud/Cajón    Ud/Palet
+               WSB14011006P20 110 P1D FFP1                                            20         480        5760
+               WSB14011008P20 110 P1DV FFP1 CON VALVULA                               20         480        5760
+               WSB14011058P20 110 P2D FFP2                                            20         480        5760
+               WSB14011059P20 110 P2DV FFP2 CON VALVULA                               20         480        5760
+               WSB14011067P20 150 P3D FFP3                                            20         480        5760
+               WSB14011057PI 150 P3DV FFP3 CON VALVULA                                20         480        5760
+
+
+
+
+ 103          GAMA REUTILIZABLE
+               P/N            Descripción                                          Ud/Caja    Ud/Cajón    Ud/Palet
+               WSB14011019R   R2000 P2DFFP2                                          20         480        5760
+               WSB14011018R   R2000 P2DV FFP2 CON VALVULA                            20         480        5760
+               WSB14011021R   R3000 P3DV FFP3 CON VALVULA                            20         480        5760
+
+
+
+
+ 104          GAMA EUROPA
+              P/N             Descripción                                          Ud/Caja    Ud/Cajón    Ud/Palet
+              WSB14013002V    AUTOFILTRANTE EUROPA P2DV                              20         100        4000
+              WSB14013003V    AUTOFILTRANTE EUROPA P3DV                              20         100        4000
+              WSB14013003VC   AUTOFILTRANTE EUROPA P3DV CARBÓN                       20         100        4000
+
+
+
+
+ 4
+
+=== página 5 ===
+BUCONASALES PARA FILTROS SERIE 87 (2 FILTROS)                                                                   110
+P/N           Descripción                                                       Ud/Caja   Ud/Cajón   Ud/Palet
+WSB14051560   FITMASK P87. TPE azul. Arnés a coronilla                            1         40         640
+WSB14051004   RESPIR II. Goma negra. Arnés estándar                               1         40         640
+WSB14051011   RESPIR II 2V. Goma negra. Arnés estándar. 2 Valvulas Exhalación     1         40         640
+
+
+
+
+FILTROS SERIE 87
+                                                                                                                115
+P/N           Descripción                                                       Ud/Caja   Ud/Cajón   Ud/Palet
+WSB14052011   87 A2                                                               10        160       3.840
+WSB14052013   87 A1B1                                                             10        160       3.840
+WSB14052114   87 A1B1E1                                                           10        160       3.840
+WSB14052025   87 A1B1E1K1                                                         10        160       3.840
+WSB14052016   87 P2. NUEVA VERSION                                                10        160       3.840
+WSB14052017   87 P3. NUEVA VERSION                                                10        160       3.840
+WSB14052311   87 A2P3. NUEVA VERSION                                               8        128       3.072
+WSB14052317   87 A1B1E1K1P3. NUEVA VERSION                                         8        128       3.072
+WSB14052123   Pre filtro 87 P2                                                    30        100
+WSB14052124   Pre filtro 87 P3                                                    18        288       6.912
+
+
+
+
+                                                                                                                  5
+
+=== página 6 ===
+PROTECCIÓN RESPIRATORIA
+ 120   BUCONASALES PARA FILTROS SERIE 987
+       P/N           Descripción                                             Ud/Caja   Ud/Cajón   Ud/Palet
+       WSB14051565   FITMASK 987. TPE azul.Arnés estándar                      1         35         560
+       WSB14051001   RESPIRATOR I. Goma negra. Arnés estándar                  1         35         560
+       WSB14051002   RESPIRATOR II. Goma negra (2 Filtros). Arnés estándar     1         35         560
+
+
+
+
+ 125   FILTROS SERIE 987
+       P/N           Descripción                                             Ud/Caja   Ud/Cajón   Ud/Palet
+       WSB14052001   987 A1                                                    10        120       2.880
+       WSB14052214   987 A1B1E1                                                10        120       2.880
+       WSB14052015   987 A1B1E1K1                                              10        120       2.880
+       WSB14052018   987 P3 NUEVA VERSION                                      10        120       2.880
+       WSB14052023   Pre filtro 987 P2                                         30        100
+
+
+
+
+ 130   BUCONASALES Y MASCARAS PARA FILTROS SERIE 2000
+       P/N           Descripción                                             Ud/Caja   Ud/Cajón   Ud/Palet
+       102530000     DUETTA SEMIMASCARA MÍNIMO MANTENIMIENTO DUO               12                   600
+       102000000     SEMIMASCARA ALTO RENDIMIENTO                              10                   500
+       113090000     MASCARA TR 2002 "DUPLA"                                   6                    126
+
+
+
+
+ 135   FILTROS SERIE 2000
+       P/N           Descripción                                             Ud/Caja   Ud/Cajón   Ud/Palet
+       113930000     2030 LD P3                                                4                   1.000
+       113900000     2030 A2                                                   4                   1.000
+       114000000     2040 A2 P3                                                4                   1.000
+       113880000     2030 A1B1                                                 4                   1.000
+       114070000     2040 A1B1 P3                                              4                   1.000
+       114030000     2040 A1B1E1 P3                                            4                   1.000
+       113890000     2030 A1B1E1K1                                             4                   1.000
+       114080000     2040 A1B1E1K1 P3                                          4                   1.000
+       114090000     2040 A1B1E1K1 HG P3 - NUEVA VERSIÓN                       4                   1.000
+
+
+
+
+ 6
+
+=== página 7 ===
+ACCESORIOS Y RECAMBIOS PARA SEMIMASCARAS Y MASCARA DUPLA                                                          138
+P/N               Descripción                                                     Ud/Caja   Ud/Cajón   Ud/Palet
+109160000         PACK 6 AROS PREFILTROS PARA FILTROS                                1
+109190000         PACK DE 50 PREFILTROS Ø70 PARA FILTROS                             1
+157900000         ADAPTADOR COMPLETO PARA DUPLA                                      1
+119500000         DUO SET MEMBRANAS (6 INHAL. + 3 EXHAL.)                            1
+108100000         ARNES DE CABEZA COMPLETO DUO                                       1
+169090001         FILTRO FIT PARA FITTEST CNC MASCARAS SERIE 2000                    1
+169090009         FILTRO FIT PARA FITTEST CNC MASCARAS SERIE 2001                    1
+
+
+
+
+KIT SEMIMASCARAS                                                                                                  139
+P/N           Descripción                                                           Ud/Caja Ud/Cajón Ud/Palet
+WSB14051034PO KIT INDUSTRIAL. ( FITMASK 87 + 2 Filtros 87 A1B1E1K1P3) NUEVA VERSIÓN    1      10       200
+WSB14051038PO KIT PINTURA. ( FITMASK 87 + 2 Filtros 87 A2P3 ) NUEVA VERSIÓN            1      10       200
+
+
+
+
+BUCONASALES CONEXIÓN EN 148-1                                                                                     140
+P/N               Descripción                                                     Ud/Caja   Ud/Cajón   Ud/Palet
+111200000         SEMIMASCARA ST85                                                   6                  300
+WSB14051006       RESPIRATOR DIN. Goma negra. Arnés estándar                         1        40        640
+
+
+
+
+MÁSCARAS DE VISIÓN TOTAL CONEXIÓN EN 148-1                                                                        150
+P/N               Descripción                                              Ud/Caja Ud/Cajón Ud/Palet
+113020000         MASCARA TR 2002 CL2 VISOR POLICARBONATO AZUL                6              120
+113030000         MASCARA TR 2002 CL3 TALLA UNICA VISOR ANTIRAYADO NEGRA      6              120
+1130300ML         MASCARA TR 2002 CL3 L/M VISOR ANTIRAYADO NEGRA              6              120
+1130300SM         MASCARA TR 2002 CL3 M/S VISOR ANTIRAYADO NEGRA              6              120
+113080000         MASCARA TR 2002 CL3 SILICONA VISOR ANTIRAYADO               1              120
+112190000         MASCARA TR 82 VISOR POLICARBONATO                           6              204
+112240000         MASCARA TR 82 VISOR ANTIRAYADO                              6              204
+112170000         MASCARA TR 82 SILICONA VISOR ANTIRAYADO                     1              204
+112220000         MASCARA TR 82 DE CRISTAL SEGURIDAD                          1              100
+112250000         MASCARA TR 82 SILICONA VISOR CRISTAL SEGURIDAD              1              100
+112100000         MASCARA TR 82 VISOR POLICARBONATO / ENGANCHE PARA CASCOS    1              126
+
+
+
+
+                                                                                                                   7
+
+=== página 8 ===
+PROTECCIÓN RESPIRATORIA
+ 159        ACCESORIOS Y RECAMBIOS PARA MÁSCARAS DE VISIÓN TOTAL*
+              P/N                   Descripción                                                                    Ud/Caja     Ud/Cajón    Ud/Palet
+              156710000             TR 2002 SETARNES DE CABEZA MASCARA                                                1
+              118090000             TR 2002 BOLSA NYLON PARA MASCARA Y FILTRO                                         1
+              118280000             TR 82/TR 2002 PACK 10 FILM DE PROTECCION VISOR                                    1
+              118290000             TR 82/TR 2002 MONTURA PARA GAFAS (SIN CRISTALES)                                  1
+              118040000             TR 82 ESTUCHE PORTA MASCARA Y FILTRO                                              1
+              118170000             TR 82 ARMARIO PLASTICO (VED) PARA 1 MASCARA                                       1
+              118200000             TR 82 ARMARIO PLASTICO (WID) PARA 3 MASCARAS                                      1
+              156150000             TR 82 SET ARNES DE CABEZA (ARNES + CORREA)                                        1
+              156870000             TR 82 VISOR DE CRISTAL SECURIZADO 20 PCS                                          1
+              160090000             PACK 300 TOALLITAS HIGIENICAS                                                     1
+
+        * Algunas intervenciones de mantenimiento pueden ser efectuadas solo por el fabricante o por una oficina autorizada. Para las intervenciones
+       ordinarias y extraordinarias de mantenimiento, y para cada montaje y desmontaje de piezas de las mascaras, se deberá realizar el control de la
+                                        perfecta estanqueidad. Para información detallada consultar la nota informativa o contactar con el fabricante.
+
+
+
+
+ 160        FILTROS CONEXION EN 148-1
+             P/N                    Descripción                                                                    Ud/Caja     Ud/Cajón    Ud/Palet
+             124150000              100 P3                                                                            4                       500
+             124200000              200 A2                                                                            4                       500
+             123100000              201 B2                                                                            4                       500
+             123110000              201 E2                                                                            4                       500
+             124210000              200 K2                                                                            4                       500
+             123200000              201 A2B2                                                                          4                       500
+             123220000              201 A2B2E2                                                                        4                       500
+             124410000              202 A2B2E2K2                                                                      4                       500
+             124430000              202 AX                                                                            4                       500
+             124550000              203 AXP3                                                                          4                       480
+             124450000              203 AXB2 P3                                                                       1                       420
+             124420000              202 A2P3                                                                          4                       500
+             123300000              202 B2P3                                                                          4                       500
+             123310000              202 E2P3                                                                          4                       500
+             124320000              202 K2P3                                                                          4                       500
+             123320000              202 A2B2P3                                                                        4                       500
+             123350000              202 A2B2E2P3                                                                      4                       500
+             124530000              203 A2B2E2K2P3                                                                    4                       480
+             124540000              203 A2B2E2K2HGP3                                                                  4                       480
+             124740000              205 A2 P3 R D REACTOR                                                             4                       500
+             124720000              205 A2B2E2K1 P3 R D FORMALDEHIDO                                                  4                       500
+             124730000              205 A2B2E2K1 P3 R D REAKTOR                                                       4                       500
+             124600000              203 UP3                                                                           1                       420
+             * Proximamente
+
+
+
+
+ 8
+
+=== página 9 ===
+ACCESORIOS Y RECAMBIOS PARA FILTROS                                                    169
+P/N         Descripción                                Ud/Caja   Ud/Cajón   Ud/Palet
+118410000   TUBO CORRUGADO TUR 801 EN 148-1 (AC190)       1
+118100000   CINTURÓN CON ALOJAMIENTO FILTRO RF 39/40      1
+
+
+
+
+RESPIRADORES PARA ESCAPE FILTRANTE                                                     170
+P/N         Descripción                                Ud/Caja   Ud/Cajón   Ud/Palet
+117050000   Máscara: M900 P3 sin caja                     1                   500
+117060000   Máscara: M900 ABEK 15                         1                   400
+117070000   Máscara: M900 ABEK P15                        1                   400
+117080000   Capuz: H 900 ABEK 15                          1         6         150
+117090000   Capuz: H 900 ABEK P 15                        1         6         150
+117110000   Capuz: H 900 CO P                             1         6         150
+117100000   Capuz: H 900 ABEK CO P                        1         6         150
+117250000   Capuz: H 900 A2B2E2K2 P3                      1         6         150
+117260000   Capuz: H 900 A2B2E2K2 Hg P3                   1         6         150
+
+
+
+
+ACCESORIOS Y RECAMBIOS PARA ESCAPE FILTRANTE                                           175
+P/N         Descripción                                Ud/Caja   Ud/Cajón   Ud/Palet
+615300000   CAJA M900                                     1
+779990000   BANDOLERA                                     1
+911020000   CINTURÓN                                      1
+
+
+
+
+                                                                                         9
+
+=== página 10 ===
+PROTECCIÓN RESPIRATORIA
+ 180   TURBO RESPIRADORES
+       P/N         Descripción                                        Ud/Caja   Ud/Cajón   Ud/Palet
+       130810000   SET TURBINA TM 172 2 con Máscara                     1                    45
+       130860000   SET TURBINA CFU con Casco                            1                    16
+       130870000   Pantalla SET TURBINA FU con Capuz                    1                    16
+       130880000   Pantalla SET TURBINA H con Capuz                     1                    16
+       130890000   Ligero SET TURBINE PARA AMIANTO                      1                    45
+       124150000   FILTRO 100 P3                                        4                    500
+       123320000   FILTRO 202 A2B2P3                                    4                    500
+       123350000   FILTRO 202 A2B2E2P3                                  4                    500
+
+
+
+ 189   ACCESORIOS Y RECAMBIOS PARA TURBO RESPIRADORES
+       P/N         Descripción                                        Ud/Caja   Ud/Cajón   Ud/Palet
+       143000000   TURBINA 170                                          1
+       143030000   TURBINA 170 MOTOR                                    1
+       156520000   CARGADOR DE BATERIA TURBINE 170 LI-IONE              1
+       143120000   PACK BATERIA TURBINE                                 1
+       156580000   CINTURON CON ACOLCHADO PARA TURBINA 170              1
+       156780000   CINTURON EN PVC                                      1
+       113020000   MASCARA TR 2002 CL2 VISOR POLICARBONATO AZUL         6
+       133500100   CFU CASCO CON PANTALLA                               1
+       133510100   FU VISIERA LIGERA                                    1
+       118430000   TUBO CORRUGADO TUR 803 EN 148                        1
+       118420000   TUBO CORRUGADO TUR 802 CAPUZ                         1
+       13350010I   CFU/FU - CUBRE TUBO TUR TH 2070 EN PROBAN            1
+       13350010G   CFU/FU - TORICA A BAYONETA PARA TUBO TUR TH 2070     1
+       13350010H   CFU/FU - FILM PROTECTOR VISOR (conf. 50 piezas)      1
+       13350010A   CFU - ARNES                                          1
+       13350010B   CFU - BARBOQUEJO EN NYLON-PU (conf. 5 piezas)        1
+       13350010E   CFU - PANTALLA POLICARBONATO (conf. 5 piezas)        5
+       13351010C   FU - VISOR EN POLICARBONATO                          1
+       13351010D   FU - BANDA ANTISUDOR (conf. 10 piezas)               1
+       13352010B   FU - BARBOQUEJO EN NYLON PU (conf. 5 piezas)         1
+       13352010C   FU - CUBRE ARNES EN NYLON-PU (conf. 5 piezas)        1
+
+
+
+
+ 10
+
+=== página 11 ===
+RESPIRADORES AISLANTES DE AIRE FRESCO                                                                               190
+P/N          Descripción                                                            Ud/Caja   Ud/Cajón   Ud/Palet
+14000ECO0    RESPIRADOR AISLANTE DE AIRE FRESCO DUCT ECO (sin máscara)                1                    16
+14001ECO0    RESPIRADOR AISLANTE DE AIRE FRESCO ASISTIDO DUCT A ECO (sin máscara)     1                    16
+
+
+
+
+ACCESORIOS Y RECAMBIOS PARA RESPIRADORES AISLANTES DE AIRE FRESCO                                                   199
+P/N          Descripción                                                            Ud/Caja   Ud/Cajón   Ud/Palet
+113020000    MASCARA TR 2002 CL2 VISOR POLICARBONATO AZUL                             6
+112190000    MASCARA TR 82 VISOR POLICARBONATO                                        6
+14017ECO0    TUBO DE ALIMENTACION - TRAMO 10 m                                        1
+118440000    TUBO CORRUGADO TUR 900                                                   1
+911200000    ARNES PARA DUCT                                                          1
+156790000    CONECTOR CON TAPON PARA DUCT ECO                                         1
+156840000    CONECTOR CON VALVULA PARA DUCT A ECO                                     1
+157610000    TURBINE ELECTRICA                                                        1
+140020000    KIT 2 PREFILTROS TURBINE ELECTRICA                                       1
+156530000    FILTRO PARA DUCT ECO                                                     1
+156560000    PIQUETAS DE FIJACION                                                     1
+14016ECO0    KIT 2nd USUARIO DUCT A ECO                                               1
+14014ECO0    KIT ALIMENTACION DUCT A ECO                                              1
+945030000    CAJA AZUL EN PLASTICO                                                    1
+
+
+
+
+RESPIRADORES PARA CHORREADOS / GRANALLADOS                                                                          200
+P/N          Descripción                                                            Ud/Caja   Ud/Cajón   Ud/Palet
+103000000    RC4 RESPIRADOR CAPUZ CON SEMIMASCARA                                     1                    54
+1310200C J   SET ACS 951 MASCARA CON CAPUZ PROTECTOR                                  1                    16
+1315100C J   SET ACS 952 CASCO CON PROTECTOR                                          1                    16
+
+
+
+
+SEMIAUTONOMOS                                                                                                       205
+P/N          Descripción                                                            Ud/Caja   Ud/Cajón   Ud/Palet
+1300000EC    SET AC 190 MASCARA TR 82                                                 1                    54
+1300100C J   SET AC 190 MASCARA TR 2002                                               1                    54
+
+
+
+
+                                                                                                                     11
+
+=== página 12 ===
+PROTECCIÓN RESPIRATORIA
+ 209   ACCESORIOS Y RECAMBIOS PARA LINEA DE AIRE Y CHORREADOS / GRANALLADOS
+       P/N         Descripción                                       Ud/Caja   Ud/Cajón   Ud/Palet
+       156540000   AC 190 VALVULA SOBRE PRESION                        1
+       118410000   AC190 TUR801 TUBO CORRUGADOEN148-1                  1
+       112240000   AC 190 MASCARA TR 82 VISOR ANTIRAYADO               6
+       9321000CJ   AC/ACS AC95 REGULADOR DE CAUDAL                     1
+       129000000   AC/ACS FILTRO SILENCIADOR EOD55 PARA AC/ACS         2                    980
+       156850000   AC/ACS CONECTOR RAPIDO HEMBRA A ROSCA R 3/8" EC     1
+       156500000   ACS 952 SET VALVULAS                                1
+       617600000   ACS 951 PACK 20 LENTES INT. POLIC.D.65              1
+       901350000   ACS 951 PACK 50 LENTES EXTERNAS CRISTAL             1
+       132050000   ACS 951 MASCARA CON CAPUZ PROTECTOR                 1
+       156570000   ACS 951 ARNES DE CABEZA R72                         1
+       133600000   ACS 952 CASCO CON PROTECTOR                         1
+       134520000   ACS 952 CHALECO PROTECTOR                           1
+       617610000   ACS 952/RC4 PACK 20 LENTES POLICARBONATO            1
+       901360000   ACS 952/RC4 PACK 50 LENTES EXTERNAS CRISTAL         1
+       156210000   ACS 952 SET MARCO VISOR (5 PCS)                     1
+       156750000   ACS 952 ARNES A CABEZA PARA CASCO                   1
+       118400000   ACS 951/952 TUBO CORRUGADO TUR 800                  1
+       156550000   ACS 951/952 CAUDALIMETRO                            1
+       156510000   ACS 951/RC4 SET VALVULAS                            1
+       156090000   RC4 ARNES DE CABEZA COMPLETO                        1
+       156270000   ACS 952/RC4 SET JUNTAS PARA VISOR                   1
+       911020000   CINTURON                                            1
+       1393000CJ   TRAMO TUBO 10 m c/conectores                        1
+       1393100CJ   TRAMO TUBO 20 m c/conectores                        1
+       1393300CJ   TRAMO TUBO 30 m c/conectores                        1
+       1393200CJ   TRAMO TUBO 50 m c/conectores                        1
+       1512400CJ   FILTRO PARA COMPRESOR DE AIRE UN OPERARIO           1
+       1512500EC   FILTRO PARA COMPRESOR DE AIRE DOS OPERARIOS         1
+       1512600EC   FILTRO PARA COMPRESOR DE AIRE 2/3 OPERARIOS         1
+       151240100   CARTUCHO DE COALESCENCIA PARA UN FILTRANTE          1
+       151240200   CARTUCHO DE CARBON PARA UN FILTRANTE                1
+       151250100   CARTUCHO COALESCENCIA PARA 2/3 OPERARIOS            1
+       151250200   CARTUCHO DE CARBON PARA 2/3 OPERARIOS               1
+
+
+
+
+ 12
+
+=== página 13 ===
+EEBD EQUIPOS DE ESCAPE AISLANTES - NUEVA GAMA                                                                     210
+P/N           Descripción                                           Ud/Caja   Ud/Cajón   Ud/Palet
+403010000     EQUIPO DEESCAPE SK 1203 15' AUTON.                       1                   25
+40301000C     EQUIPO ESCAPE SK 1203 C Composite                       24                   25
+403030000     FUGE TR 2002 BN CL3                                      1                   25
+403050000     FUGE RESCUE TR 2002 BN CL3                               1                   25
+40302EC00     FUGE TAIL TR 2002 BN CL3                                 1                   25
+40303000C     FUGE C TR 2002 BN CL3 Composite                         24                   25
+40305000C     FUGE RESCUE C TR 2002 BN CL3 Composite                  24                   25
+40302EC0C     FUGE TAIL C TR 2002 BN CL3 Composite                    24                   25
+
+
+
+RECAMBIOS PARA EEBD EQUIPOS DE ESCAPE                                                                             219
+P/N           Descripción                                           Ud/Caja   Ud/Cajón   Ud/Palet
+911260000     SK - CAPUZ                                               1
+156430000     SK - TUBO                                                1
+9328400SB     SK - REDUCTOR CON MANOMETRO                              1
+156760000     SK - BOLSA DE ALMACENAMIENTO                             1
+780050000     FUGE - SOPORTE INTERIOR                                  1
+780050100     SK - SOPORTE INTERIOR REDUCTOR                           1
+780050200     SK - SOPORTE INTERIOR BOTELLA                            1
+780050400     SK - SOPORTE INTERIOR BOTELLA ACERO                      1
+780050300     SK - SOPORTE INTERIOR BOTELLA COMPOSITE                  1
+156770000     FUGE - BOLSA DE ALMACENAMIENTO                           1
+113010000     TR 2002 BN MASCARA COMPLETA                              1
+157930100     FUGE/FUGE RESCUE - REGULADOR MK2 BN                      1
+157920100     FUGE TAIL - REGULADOR MK2 BN                             1
+9324300EC     FUGE TAIL - VALVULA AUTOMATICA DE 3 VIAS                 1
+9330000SB     FUGE - REDUCTOR CON MANOMETRO                            1
+921120100     SK/FUGE - BOTELLA 2 l 300 BAR                            1
+92122010C     SK/FUGE - BOTELLA 2 l 300 BAR COMPOSITE                 24
+
+
+
+EQUIPOS ESCAPE AISLANTE DE OXIGENO QUIMICO                                                                        220
+P/N           Descripción                                           Ud/Caja   Ud/Cajón   Ud/Palet
+WSB14250027   HEAD 30. Equipo de escape 30MIN                         1                             Bajo Pedido
+WSB14250011   HEAD 15. Equipo de escape 15MIN                         1                             Bajo Pedido
+WSB14250012   HEAD 10. Equipo de escape 10MIN                         1                             Bajo Pedido
+WSB14250017   HEAD. Equipo de escape DEMO                             1                             Bajo Pedido
+WSB14250028   EEBD 15 MARINA. Equipo de escape 15 MIN                                               Bajo Pedido
+WSB14250029   EEBD 15 INDUSTRIAL. Equipo de escape 20 MIN                                           Bajo Pedido
+WSB14250040   HEAD 15. Equipo de Rescate & Trabajos Especiales 15                                   Bajo Pedido
+WSB14250019   MIN Revisión Año 6. Equipo Oxigeno Quimico
+WSB14250020   Revisión Año 9. Equipo Oxigeno Quimico
+
+
+
+
+                                                                                                                   13
+
+=== página 14 ===
+PROTECCIÓN RESPIRATORIA
+ 230   KIT ERA
+       P/N         Descripción                            Ud/Caja   Ud/Cajón   Ud/Palet
+       4015100KT   RN A T1 TR 82 SIN BOTELLA                1                    15
+       4009200KT   RN A TR 2002 SIN BOTELLA                 1                    15
+       4009300KT   RN BN TR 2002 SIN BOTELLA                1                    15
+       40155FRKT   RN A FR T2 TR 2002 SIN BOTELLA (MED)     1                    15
+       40092FRKT   RN A FR TR 2002 SIN BOTELLA (MED)        1                    15
+       40093FRKT   RN BN FR TR 2002 SIN BOTELLA (MED)       1                    15
+       4014000KT   RN MINI A TR 2002 SIN BOTELLA            1                    15
+       4013500KT   BVF A TR 2002 SIN BOTELLA                1                    24
+
+
+
+
+ 231   ESPALDERA INDUSTRIAL
+       P/N         Descripción                            Ud/Caja   Ud/Cajón   Ud/Palet
+       158750000   RN                                       1
+       158730000   RN T1                                    1
+       158320000   RN MINI                                  1
+       1587100EC   RN BIBO                                  1
+       158250000   BVF                                      1
+       158290000   BVF BU                                   1
+
+
+
+
+ 232   ESPALDERA TIPO 2
+       P/N         Descripción                            Ud/Caja   Ud/Cajón   Ud/Palet
+       15875FR00   RN FR (MED)                              1
+       15873FR00   RN FR T2 (MED)                           1
+       15871FREC   RN FR BIBO                               1
+
+
+
+
+ 14
+
+=== página 15 ===
+REGULADOR                                                                                                           233
+P/N          Descripción                                                         Ud/Caja    Ud/Cajón    Ud/Palet
+158800000    REGULADOR A (M45X3) T1/T2                                              1
+158810000    REGULADOR BN T1/T2                                                     1
+1588500C J   REGULADOR MK2 A (M45X3) CON TUBO DE MP                                 1
+1579100C J   REGULADOR MK2 BN CON TUBO DE MP                                        1
+
+
+
+
+MÁSCARA PARA ERA TIPO 1                                                                                             234
+P/N          Descripción                                                         Ud/Caja    Ud/Cajón    Ud/Palet
+113040000    MASCARA TR 2002 A CL2                                                  1
+113050000    MASCARA TR 2002 BN                                                     1
+112300000    CL2 MASCARA TR 82 A                                                    1
+112310000    MASCARA TR 82 B                                                        1
+113000000    MASCARA TR 2002 A                                                      1
+113010000    MASCARA TR 2002 BN                                                     1
+
+
+
+
+MÁSCARA PARA ERA TIPO 2                                                                                             235
+P/N          Descripción                                                         Ud/Caja    Ud/Cajón    Ud/Palet
+11300FR00    MASCARA TR 2002 A FR                                                   1
+11301FR00    MASCARA TR 2002 BN FR                                                  1
+11230FR00    MASCARA TR 82 A FR                                                     1
+11231FR00    MASCARA TR 82 B FR                                                     1
+112110000    MASCARA TR 82 E A FR // ENGANCHE PARA CASCOS                           1
+112120000    MASCARA TR 82 E B FR // ENGANCHE PARA CASCOS                           1
+
+
+
+
+EQUIPOS AUTONOMOS SERIE MK2 TYPE 1 ATEX                                                                             236
+P/N          Descripción                                                          Ud/Caja    Ud/Cajón    Ud/Palet
+EATEX0000    Todos los equipos autónomos RN, RN FR, BVF y RN MINI estan
+             disponibles cerificado ATEX
+
+
+
+
+ALARMA SUPLEMENTARIA PARA EQUIPOS AUTONOMOS SERIE MK2                                                               237
+P/N          Descripción                                                         Ud/Caja    Ud/Cajón    Ud/Palet
+
+             Todos los equipos autónomos MK2 Tipo 1 y Tipo 2 estan disponibles
+             también dotados de alarma suplementaria
+
+
+
+
+                                                                                                                     15
+
+=== página 16 ===
+PROTECCIÓN RESPIRATORIA
+ 240   CARROS MOVILES RC
+       P/N         Descripción                                             Ud/Caja   Ud/Cajón   Ud/Palet
+       1513300CJ   RC 2603 CARRO CON BOTELLAS 2x6 l 300 bar                   1
+       1514100CJ   RC 4603 CARRO CON BOTELLAS 4x6 l 300 bar                   1
+       1513700EC   RC 15002 CARRO PARA BOTELLA 1x50 l SIN BOT.                1
+       1513800CJ   RC 25002 CARRO PARA BOTELLAS 2x50 l SIN BOT.               1
+       981140000   CAJA DE MADERA PARA CARRO ISPM15                           1
+
+
+
+
+ 245   CARROS MOVILES CON SISTEMA BUSS
+       P/N         Descripción                                             Ud/Caja   Ud/Cajón   Ud/Palet
+       1513600CJ   BUSS CON ETAPA FILTRADO 2 BOTELLAS 6 l 300 bar             1
+       1513900CJ   BUSS CON ETAPA FILTRADO 4 BOTELLAS 6 l 300 bar             1
+       1513500EC   BUSS CON ETAPA FILTRADO PARA 2x50 l SIN                    1
+                   BOTELLA SISTEMA CASCADE                                                                 Bajo Pedido
+
+
+
+
+ 249   KIT RL PARA UN OPERARIO
+       P/N         Descripción                                             Ud/Caja   Ud/Cajón   Ud/Palet
+       4058000KT   KIT TR2002 A, REGULADOR, CINTURON                          1
+       4058200KT   KIT TR2002 BN, REGULADOR, CINTURON                         1
+
+
+
+
+ 250   BOTELLAS PARA AIRE
+       P/N         Descripción                                             Ud/Caja   Ud/Cajón   Ud/Palet
+       923030000   BOTELLA 3 l 300 bar 30' AUTON.                            1                    72
+       92323000C   BOTELLA 3 l 300 bar Composite                             24                   72
+       924630000   BOTELLA 6 l 300 bar                                       1                    35
+       92448000C   BOTELLA 9 l 300 bar Composite                             24                   25
+       92426000C   BOTELLA 6.8 l 300 bar Composite ilim.                     24                   25
+       925600000   BOTELLA 50 l 300 bar DURACION 5 HORAS EN 144              1
+       932290000   FUNDA NOMEX SIN REFLECTANTE PARA BOTELLA (6 l /6.8 l)     1
+       926910000   FUNDA NOMEX CON REFLECTANTE PARA BOTELLA (6 l /6.8 l)     1
+
+
+
+
+ 16
+
+=== página 17 ===
+ACCESORIOS Y RECAMBIOS EQUIPOS AUTONOMOS / CARROS                                                 255
+P/N          Descripción                                          Ud/Caja   Ud/Cajón   Ud/Palet
+9326200EC    RBREDUCTOR EN 144+ALARMA+MANOMETROS+2SALIDAS           1
+933120000    COMPROBADOR CARGA BOTELLAS 200 BAR UNI 4410            1
+933140000    COMPROBADOR CARGA BOTELLAS 300 BAR EN 144              1
+612220000    ACOLCHADO LUMBAR PARA FLASH OVER (TIPO 2)              1
+9324400C J   VALVULA AUTOMATICA DE 4 VIAS                           1
+151530000    ALARMA ADICIONAL RN                                    1
+1574100EC    SET CAPUZ RESCATE SECUNDA PERSONA                      1
+7799500EC    CAPUZ RESCATE SECUNDA PERSONA                          1
+156190000    CINTURON SOPORTE PARA ESTENSION TUBO                   1
+118210000    WID 83 ARMARIO CON SOPORTE PARA BVF/FUGE               1
+158450000    MALETA DE TRANSPORTE EN ABS PARA ERA                   1
+158440000    MALETA DE TRANSPORTE EN ABS PARA ERA BI-BOTELLA        1
+942310000    ARMARIO PARED EN ABS PARA ERA                          1
+4410000MB    ARMARIO METALICO PARA ERA                              1
+1392800C J   TRAMO TUBO 2 m c/conectores                            1
+1392900C J   TRAMO TUBO 5 m c/conectores                            1
+1393000C J   TRAMO TUBO 10 m c/conectores                           1
+1393100C J   TRAMO TUBO 20 m c/conectores                           1
+1393300C J   TRAMO TUBO 30 m c/conectores                           1
+1393200C J   TRAMO TUBO 50 m c/conectores                           1
+
+
+
+DESPIECES EQUIPOS AUTONOMOS                                                                       259
+P/N          Descripción                                          Ud/Caja   Ud/Cajón   Ud/Palet
+157230000    RN TUBO DE MEDIA PRESION PARA T1/T2                    1
+1572100EC    RN TUBO DE MEDIA PRESION CON CONEXION HEMBRA           1
+157200000    RN TUBO DE ALTA PRESION (SIN MANOMETRO)                1
+157400000    BVF GRUPO SET MANOMETRO (FUNDA + TORICA)               1
+157220000    RN GRUPO SET MANOMETRO (FUNDA + TORICA)                1
+157240000    RN SET MANOMETRO + TUBO DE ALTA PRESION                1
+158380000    ESPALDAR RN CON ARNESES RNT1                           1
+15838FR00    ESPALDAR RN CON ARNESES RN FR T2                       1
+158360000    ESPALDAR RN CON ARNESES TIPO 1                         1
+15836FR00    ESPALDAR RN TIPO 2 FR                                  1
+9326800SC    REDUCTOR DE PRESION EN 144 SIN TUBO MP T1/T2           1
+93273FREC    REDUCTOR RN TIPO 1 EN 144                              1
+9326300EC    REDUCTOR RN MINI                                       1
+1573900EC    BVF TUBO DE MEDIA PRESION CON CONEXION HEMBRA          1
+9326900EC    BVF: REDUCTOR 3 BAR ROSCA EN 144                       1
+157490000    VALVULA PARA 300 BAR EN 144 M18X1.5 CON TORICA         1
+157480000    VALVULA PARA 200 BAR EN 144 M18X1.5 CON TORICA         1
+932200ASS    VALVULA PARA 300 BAR EN 144 CON VALVULA SOBREFLUJO     1
+932180000    VALVULA PARA 200 BAR 50l EN 144                        1
+932130000    VALVULA PARA 300 BAR 50l EN 144                        1
+611240000    TUBO CARGA PARA ROSCA EN144 300 BAR                    1
+
+
+                                                                                                   17
+
+=== página 18 ===
+PROTECCIÓN RESPIRATORIA
+ 260   TEST EQUIPMENT
+       P/N         Descripción                                            Ud/Caja Ud/Cajón Ud/Palet      PVP/Ud
+       169050000   ARAC MINI                                                1                       Bajo pedido
+       169040000   ARAC MINI PLUS                                           1                       Bajo pedido
+       180600000   ARAC 2.5 D PRUEBAS EQUIPOS AUTONOMOS (PRUEBA DINAMICA)   1                       Bajo pedido
+       169090000   KIT FIT TEST CUALITATIVO NOVEDAD                         1
+       160070000   KIT PARA MANTENIMIENTO EQUIPOS RN                        1
+       169120000   KIT TEST DE MASCARA TR 82 A                              1
+       169150000   KIT TEST DE MASCARA TR 82 40x1/7"                        1
+       16910A000   KIT PARA TEST DE MASCARA TR 2002 A                       1
+       16910BN00   KIT PARA TEST DE MASCARA TR 2002 BN                      1
+       16910CL00   KIT PARA TEST DE MASCARA TR 2002 EN 148-1                1
+       169110000   KIT ADAPTADOR DE LA ROSCA EN 144 A UNI 4410              1
+       169130000   KIT ADAPTADOR RR SPASCIANI - CONECTOR RR EURO            1
+       1691400EC   KIT TEST REGULADOR PARA T1                               1
+       159600000   PRUEBA Y MANTENIMIENTO ARAC TEST                         1                       Bajo pedido
+
+
+
+
+ 18
+
+=== página 19 ===
+MANTENIMIENTO                                                                  270
+P/N           Descripción                                            Ud/Caja
+159020000     LIMPIEZA YCONTROL DE LA MASCARA                          1
+159100000     PRUEBA REGULADOR                                         1
+159110000     PRUEBA REDUCTOR DE PRESION                               1
+159200000     6º AÑO REVISION DEL REDUCTOR DE PRESION                  1
+159090000     PRUEBA SK/FUGE                                           1
+159300000     REVISION Y CERTIFICADO ERA                               1
+159040000     CARGA AIRE DE LA BOTELLA                                 1
+159120000     VALOR DE LA MANO DE OBRA POR HORA PARA MANTENIMIENTO     1
+WSB3922E001   MANTENIMIENTO BOTELLA ANUAL (INCLUYE CARGA)              1
+
+
+
+
+DETECTOR MULTIGAS TETRA 4 (4 GASES)                                            280
+P/N           Descripción                                            Ud/Caja
+WSB14570001   TETRA4 gases: CH4 - H2S - CO - O2                        1
+WSB14550000   Servicio de calibración general                          1
+WSB14550020   Calibración + Cambio sensor O2 T4                        1
+WSB14550021   Calibración + Cambio sensor CO T4                        1
+WSB14550022   Calibración + Cambio sensor H2S T4                       1
+WSB14550023   Calibración + Cambio sensor CH4 LEL T4                   1
+
+
+
+
+                                                                                19
+
+=== página 20 ===
+PROTECCIÓN OCULAR
+ 300             GAFAS TECNICAS
+                  P/N           Descripción                                                                    Ud/Caja   Ud/Cajón   Ud/Palet
+                  WSB12802000   BASILE. Policarbonato Antirrayado Antiempañante incoloro                         1
+                  WSB12902000   AKILES. Policarbonato Antirrayado Antiempañante incoloro                         1
+                  WSB12602000   GALA rosa. Policarbonato Antirrayado Antiempañante incoloro Talla P              1
+  BASILE          WSB12702000   GALA marrón. Policarbonato Antirrayado Antiempañante incoloro                    1
+                                Talla M
+                  WSB13904000   THEON. Trivex incoloro antirrayadoTalla M                                        10       240
+                  ESG7910DRX    THEON. Policarbonato incoloro Antirrayado                                        12       300
+                  WSB11814002   LUNA negra. Lateral transparente. Trivex incoloro antirrayado                    10       240
+                  WSB11814004   LUNA azul. Lateral transparente. Trivex incoloro antirrayado                     10       240
+                  WSB11811001   LUNA negra. Lateral transparente. Policarbonato Antirrayado                      10       240
+  AKILES                        Antiempañante incoloro
+                  WSB11811003   LUNA azul. Lateral transparente. Policarbonato Antirrayado                       10       240
+                                Antiempañante incoloro
+                  WSB11521004   SAFE cristal CP. Trivex incoloro antirrayado                                     10       240
+                  WSB11521044   SAFE cristal con gomas. Trivex incoloro antirrayado                              10       240
+                  WSB11521014   SAFE Nylon negro CP. Trivex incoloro antirrayado                                 10       240
+                  WSB11523000   SAFE cristal CP. Policarbonato Antirrayado Antiempañante incoloro                10       240
+  GALA
+                  WSB11523040   SAFE cristal con gomas. Policarbonato Antirrayado Antiempañante                  10       240
+                                incoloro
+                  WSB11522010   SAFE Nylon negro CP. Policarbonato Antirrayado Antiempañante incoloro            10       240
+                  WSB12952000   SEY II T-M Policarbonato
+                  WSB12954000   SEY II T-M Trivex
+                  WSB12962000   SEY II T-S Policarbonato
+                  WSB12964000   SEY II T-S Trivex
+ THEON
+                                                                                                    También disponibles para graduado
+
+
+
+
+   LUNA                         SAFE                                                                  SEY II
+
+
+ MODELOS SOLO DISPONIBLES PARA GRADUADO
+
+
+
+
+       MENDI            ARGIA                                             KENAN                                           LIKA
+
+
+
+
+ 20
+
+=== página 21 ===
+PROTECCIÓN OCULAR
+ 300                  GAFAS TECNICAS
+
+                       P/N               Descripción                                                                Ud/Caja    Ud/Cajón    Ud/Palet
+                       WSB12802000       BASILE. Policarbonato Antirrayado Antiempañante incoloro                     1
+                       WSB12902000       AKILES. Policarbonato Antirrayado Antiempañante incoloro                     1
+                       WSB12602000       GALA rosa. Policarbonato Antirrayado Antiempañante incoloro Talla P          1
+ BASILE
+                       WSB12702000       GALA marrón. Policarbonato Antirrayado Antiempañante incoloro                1
+                                         Talla M
+                       WSB13904000       THEON. Trivex incoloro antirrayadoTalla M                                    10        240
+                       ESG7910DRX        THEON. Policarbonato incoloro Antirrayado                                    12        300
+                       WSB11814002       LUNA negra. Lateral transparente. Trivex incoloro antirrayado                10        240
+                       WSB11814004       LUNA azul. Lateral transparente. Trivex incoloro antirrayado                 10        240
+ AKILES                WSB11811001       LUNA negra. Lateral transparente. Policarbonato Antirrayado                  10        240
+                                         Antiempañante incoloro
+                       WSB11811003       LUNA azul. Lateral transparente. Policarbonato Antirrayado                   10        240
+                                         Antiempañante incoloro
+                       WSB11521004       SAFE cristal CP. Trivex incoloro antirrayado                                 10        240
+                       WSB11521044       SAFE cristal con gomas. Trivex incoloro antirrayado                          10        240
+                       WSB11521014       SAFE Nylon negro CP. Trivex incoloro antirrayado                             10        240
+                       WSB11523000       SAFE cristal CP. Policarbonato Antirrayado Antiempañante incoloro            10        240
+ GALA
+                       WSB11523040       SAFE cristal con gomas. Policarbonato Antirrayado Antiempañante              10        240
+                                         incoloro
+                       WSB11522010       SAFE Nylon negro CP. Policarbonato Antirrayado Antiempañante incoloro        10        240
+                       WSB12952000       SEY II T-M Policarbonato
+                       WSB12954000       SEY II T-M Trivex
+                       WSB12962000       SEY II T-S Policarbonato
+                       WSB12964000       SEY II T-S Trivex
+ THEON
+                                                                                                             También disponibles para graduado
+
+
+
+
+ LUNA                                                        SAFE                                                                 SEY II
+
+
+
+
+ MODELOS SOLO DISPONIBLES PARA GRADUADO
+
+
+
+
+ MENDI                           ARGIA                                         KENAN                                    LIKA
+
+
+
+
+ 20
+
+=== página 22 ===
+GAFAS GRADUADAS                                                                                                                           305
+MONTURAS: LUNA, SAFE CP Y THEON                                                  MONOFOCAL         BIFOCAL          PROGRESIVA
+                                                                                                 PVP € / UD
+Orgánico                                                                           64,35             -                   174,68
+Orgánico con tratamiento anti abrasión                                             75,24          146,74                 191,62
+Trivex con tratamiento anti abrasión (Marcado F)                                   87,34          171,05                 211,09
+Orgánico con tratamiento anti abrasión y anti reflejante                           112,86            -                   261,97
+MONTURAS CON SUPLEMENTO: GALA, BASILE, ARGIA, KENAN Y MENDI
+Suplemento                                                                                    7,20 (precio neto)
+MONTURAS CON SUPLEMENTO: AKILES, LIKA, SAFE CON GOMAS Y ARGIA CON GOMAS
+Suplemento                                                                                    12,10 (precio neto)
+
+
+                                                                                                                                          310
+GAFAS DE DISEÑO
+P/N                 Descripción                                                     Ud/Caja    Ud/Cajón    Ud/Palet
+ESB7010SDT          I-FORCE Negro. Transparente AF                                    12         144
+ESB7020SDT          I-FORCE Negro. Gris AF                                            12         144
+ESB7030SDT          I-FORCE Negro. Ambar AF                                           12         144
+ESB7010SDNT         I-FORCE SLIM Negro. Transparente AF                               12         144                          I-FORCE
+ESB7020SDNT         I-FORCE SLIM Negro. Gris AF                                       12         144
+EGB6410SDT          V2G Plus. Transparente                                            12         144
+EGB6420SDT          V2G Plus. Gris                                                    12         144
+R X6400             V2G Plus Rx Injerto. Blank                                         1         300
+R X1800             V2G Rx Injerto Plateado. Transparente Blank Lens                   1         300
+EGB1810ST           V2G Negro Correa/ Patillas. Transparente AF                       12         144                          V2G PLUS
+EGB1820ST           V2G Negro Correa/ Patillas. Gris AF                               12         144
+ESB1810R10          V2 READER Negro. Transparente 1.0                                  6         150
+ESB1810R15          V2 READER Negro. Transparente 1.5                                  6         150
+ESB1810R20          V2 READER Negro. Transparente 2.0                                  6         150
+ESB1810R25          V2 READER Negro. Transparente 2.5                                  6         150
+ESB1810R30          V2 READER Negro. Transparente 3.0                                  6         150                          V2 READER
+ESB7110ST           PMXSLIM Negro. Transparente AF                                    12         300
+ESB7120ST           PMXSLIM Negro. Gris AF                                            12         300
+ESB7138S            PMXSLIM Negro. Bronce protector solar                             12         300
+ES2510S             ZTEK Transparente. Transparente                                   12         300
+ES2510ST            ZTEK Transparente AF. Transparente AF                             12         300
+ES2520ST            ZTEK GRIS AF                                                      12         300                          PMX SLIM
+ES2510SN            ZTEK MINI Transparente. Transparente                              12         300
+ES2520SN            ZTEK MINI Gris. Gris                                              12         300
+ESB4950STP          ONIX PLUS Negro.Transparente IR5 AF                               12         300
+EGG9910TM           CAPPTURE Pro Goggle. Transparente H2MAX AF                         1         60
+EGG9920TM           CAPPTURE Pro Goggle .Gris H2MAX AF                                 1         60
+                                                                                                                              ZTEK
+ES9910STMR          CAPPTURE c/ junta de goma Transparente. Transparente H2MAX         1         60
+G ES9910ST          AF CAPPTURE Transparente . Transparente AF                        12         300
+EGB9410STM          ISOTOPE Negro. Transparente H2MAX                                 12         144
+ESB1810ST           VENTURE II Negro. Transparente AF                                 12         300
+ESB1820ST           VENTURE II Negro. Gris AF                                         12         300
+ESB5710DT           VENTURE 3 Negro. Transparente AF                                  12         300
+                                                                                                                              CAPPTURE
+                                                                                                                                           21
+
+=== página 23 ===
+PROTECCIÓN OCULAR
+  310         GAFAS DE DISEÑO
+              P/N            Descripción                                        Ud/Caja   Ud/Cajón   Ud/Palet   PVP/Ud
+              ESB5720DT      VENTURE 3 Negro. Gris AF                             12        300
+              EGB10010TM     TORSER Negro. Transparente H2MAX AF                  12        300
+              ESBB5010DT     HIGHLANDER Negro. Transparente AF                    12        300
+              ESBB5020DT     HIGHLANDER Negro. Gris AF                            12        300
+VENTURE 3
+              ESBG5080DT     HIGHLANDER PLUS Negro. I/O AF                        12        300
+              ESBG10610DT    CROSSOVER Negro. Transparente H2X                    12        300
+              ESBG10620DT    CROSSOVER Negro. Gris H2X                            12        300
+              ESGL10610DT    CROSSOVER Gris/Lima. Transparente H2X                12        300
+              ESGL10210STMFP FYXATE FOAM PADDED Gris/Lima. Transparente H2MAX     12        300
+HIGHLANDER
+              ESGL10210ST    AF FYXATE Gris/Lima. Transparente AF                 12        300
+              ESGL10220ST    FYXATE Gris/Lima. Gris AF                            12        300
+              ESB9310ST      PROXIMITY Negro. Transparente AF                     12        300
+              ESB9310STM     PROXIMITY Negro. Transparente H2MAX AF               12        300
+              ESB9380ST      PROXIMITY Negro. Indoor/Outdoor AF                   12        300
+              ESB5621D       GOLIATH Negro. Polarizado                             6        150
+  CROSSOVER
+              ESB10420D      VELAR Negro. Gris                                    12        300
+              ESB10465D      VELAR Negro. Ice Azul Espejizado                     12        300
+              ESBRF10445D    VELAR Negro. Ice Naranja Espejizado                  12        300
+              ESB2810ST      RENDEZVOUS Negro. Transparente AF                    12        300
+              ESB2820S       RENDEZVOUS Negro. Gris                               12        300
+              ESB2840S       RENDEZVOUS Negro. Naranja                            12        300
+ FYXATE       ESGL10110D     SITECORE Gris/Lima. Transparente                     12        300
+              ESGL10110DTM SITECORE Gris/Lima. Transparente H2MAX AF              12        300
+              ESGL10120DTM SITECORE Gris/Lima. Gris H2MAX AF                      12        300
+              ESGL10180D     SITECORE Gris/Lima. Indoor/Outdoor                   12        300
+              ESB3310E       ZONE II Negro. Transparente                          12        300
+              ESB3320E       ZONE II Negro. Gris                                  12        300
+ PROXIMITY    ESB3345E       ZONE I Inegro. Naranja                               12        300
+              ESB3375E       ZONE II Negro. Azul Espejizado                       12        300
+              ESB8610D       EVER-LITE Negro. Transparente                        12        300
+              ESB8610DT      EVER-LITE Negro. Transparente AF                     12        300
+              ESB8610DTM     EVER-LITE Negro. Transparente H2MAX AF               12        300
+              ESB8620D       EVER-LITE Negro. Gris                                12        300
+ GOLIATH
+              ESB8620DT      EVER-LITE Negro. Gris AF                             12        300
+              ESB8620DTM     EVER-LITE Negro. Gris H2MAX AF                       12        300
+              ESB8624D       EVER-LITE Negro. Fotocromático                        1        300
+              ESB8630D       EVER-LITE Negro. Ambar                               12        300
+              ESB8680D       EVER-LITE Negro. Indoor/Outdoor                      12        300
+              ESB8680DT      EVER-LITE Negro. Indoor/Outdoor AF                   12        300
+ VELAR
+              ES5810S        ITEK Transparente. Transparente                      12        300
+              ES5810ST       ITEK Transparente AF. Transparente AF                12        300
+              ES5820ST       ITEK Gris AF.                                        12        300
+              ES5830S        ITEK Ambar. Ambar                                    12        300
+              ES10910S       LEGACY. Transparente                                 12        300
+              ES10910STM     LEGACY. Transparente H2MAX AF                        12        300
+ RENDEZVOUS
+
+
+  22
+
+=== página 24 ===
+GAFAS DE DISEÑO                                                                                            310
+P/N          Descripción                                        Ud/Caja   Ud/Cajón   Ud/Palet
+ES10920S     LEGACY. Gris                                        12         300
+ES10920STM   LEGACY. Gris H2MAX AF                               12         300
+ES10960SF    LEGACY. IR3                                         12         300
+ES10950SF                                                        12         300                 LEGACY
+             LEGACY. IR5
+ES9710S      NESHOBA. Transparente                               12         300
+ES9710ST     NESHOBA. Transparente AF                            12         300
+ES9720S      NESHOBA. Gris                                       12         300
+ES9720ST     NESHOBA. Gris AF                                    12         300
+ESB9510S     TRULOCK Negro. Transparente                         12         300
+ESB9510ST    TRULOCK Negro. Transparente AF                      12         300                 NESHOBA
+ESB9520S     TRULOCK Negro. Gris                                 12         300
+ES4110S      INTRUDER Transparente. Transparente                 12         300
+ES4110ST     INTRUDER Transparente. Transparente AF              12         300
+ES4120S      INTRUDER Gris. Gris                                 12         300       1.800
+ES4120ST     INTRUDER Gris. Gris AF                              12         300
+ES4130S      INTRUDER Ambar. Ambar                               12         300       1.800
+                                                                                                TRULOCK
+ES3210S      ALAIR Transparente. Transparente                    12         300
+ES3210ST     ALAIR Transparente. Transparente AF                 12         300
+ES3220S      ALAIR Gris. Gris                                    12         300
+ES3230S      ALAIR Ambar. Ambar                                  12         300       3.200
+ESN410S      INTEGRA Azul.Transparente                           12         300
+ESB410S      INTEGRA Negro. Transparente                         12         300
+ESB420S                                                          12         300                 INTRUDER
+             INTEGRA Negro. Gris                                                      3.200
+ES510S       SOLO Transparente.                                  12         300
+
+
+
+
+                                                                                                ALAIR
+
+
+
+
+SITECORE                                              ZONE II                                    INTEGRA
+
+
+
+
+EVER-LITE                                             ITEK                                       SOLO
+
+                                                                                                            23
+
+=== página 25 ===
+PROTECCIÓN OCULAR
+ 320     GAFAS PANORÁMICAS
+         P/N             Descripción                                                      Ud/Caja   Ud/Cajón   Ud/Palet
+         WSB12102105     MARINA Policarbonato Antirrayado Antiempañante incoloro             5        60         720
+         WSB12102106     MARINA FOAM Policarbonato Antirrayado Antiempañante                 5        60         720
+         WSB12102107     incoloro BOGA Policarbonato KN incoloro                            10        60        1.080
+         EGG504TSHIELD   CAPSTONE + SHIELD (Pantalla) . Transparente AF                      1        36
+         ECAPSHIELD      SHIELD ( Pantalla ) y Correa                                        1        36
+         VPACK6          6 x Viseras desprendibles desechables Transparente                  1        300
+         EG604T2         CAPSTONE Gris. Transparente AF                                     12        72
+         EGG504T         CAPSTONE Gris. Transparente AF                                     12        144
+         EG704T          GOGGLE- salpicaduras de productos químicos Gris. Transparente      12        144
+         EG205           AF GOGGLE- salpicaduras de productos químicos                      12        144
+
+
+
+
+ BOGA                            MARINA
+
+
+
+
+ EG704                         EG205                                                     CAPSTONE
+
+
+
+
+ 24
+
+=== página 26 ===
+ACCESORIOS PARA GAFAS                                                                                  329
+P/N              Descripción                                           Ud/Caja   Ud/Cajón   Ud/Palet
+WSB10000647      Cordón sujeta gafas negro                               50
+WSB10000621      Funda limpiadora de gafas                               1
+WSB10000617      Funda rígida de transporte                              1
+DIS5BL           5 unidades- Expositor fijo azul                         1
+DIS5CF           5 unidaes-Expositor fijo blanco                         2
+DIS5             5 unidades- Expositor fijo cartón                       1
+DIS9             9 unidades-Expositor fijo cartón                        1
+DIS9TR DISPLAY   9 unidades- Expositor fijo                              1
+CCASE            36 unidades- Expositor giratorio                        1
+SBOX             8 unidades- Caja expositora plástico negro              1
+EVGSB88KIT       8 unidades- Caja expositora cartón                      1
+                 VENTURE Gear Drop Zone Negro                            1         20
+
+
+
+
+ADAPTADORES Y VISORES A CABEZA                                                                         330
+P/N              Descripción                                           Ud/Caja   Ud/Cajón   Ud/Palet
+WSB10000214      ADAPTADORa cabeza TUCAN 2                               1          20
+WSB10000194      VISOR Policarbonato incoloro. 200mm                     1         150
+WSB10000198      VISOR Acetato incoloro. 200mm                           1         150
+WSB10000204      VISOR Policarbonato incoloro rígido. Arco eléctrico     1         20
+WSB10000232      VISOR Policarbonato oro DIN 5 hornos                    1         50
+WSB10000227      VISOR Policarbonato soldadura T5                        1         20
+
+
+
+
+ADAPTADORES Y VISORES A CASCO                                                                          340
+P/N              Descripción                                           Ud/Caja   Ud/Cajón   Ud/Palet
+WSB10000203      ADAPTADOR a casco Screen Holder                         1         20
+WSB10000230      ADAPTADOR a casco universal de aluminio                 1         100
+WSB10000194      VISOR Policarbonato incoloro. 200mm                     1         150
+WSB10000198      VISOR Acetato incoloro. 200mm                           1         150
+WSB10000204      VISOR Policarbonato incoloro rígido.                    1         20
+WSB10000232      Arco eléctrico VISOR Policarbonato oro DIN 5 hornos     1         50
+WSB10000227      VISOR Policarbonato soldadura T5                        1         20
+
+
+
+
+ADAPTADOR Y VISOR A CASCO 3772                                                                         345
+P/N              Descripción                                           Ud/Caja   Ud/Cajón   Ud/Palet
+WSB10000210      ADAPTADOR Universal Aluminio 28772 a casco 3772         1
+WSB10000158      VISOR Policarbonato oro. DIN 5 horno a casco 3772       1         20
+WSB10000238      VISOR MIXTO INCOLORO + ORO/VERDE                        1         50
+
+
+
+
+                                                                                                        25
+
+=== página 27 ===
+PROTECCIÓN AUDITIVA
+ 400       AURICULARES
+
+            P/N              Descripción                                                     Ud/Caja   Ud/Cajón   Ud/Palet
+            WSB16102005      SILENT II: 28dB. Arnés regulable                                  1         30         480
+            WSB16102007      SILENT III: 24dB. Estándar. Arnés regulable. ALTA VISIBILIDAD     1         30         480
+            WSB16102016      EP01 32dB. Confort. Arnés regulable                               1         20         320
+            EPM3010          Mod 3010. SNR 30,4 dB                                             1
+            EPM8010          Mod 8010. GRIS SNR 30 dB                                          1
+ SILENT    Nota: Consultar accesorios disponibles.
+
+
+
+
+          3010                                                 8010                                        EP01
+
+
+
+
+ 410       AURICULARES PARA CASCO UNIVERSAL
+
+            P/N              Descripción                                                     Ud/Caja Ud/Cajón Ud/Palet PVP/Ud
+            WSB16102001      AURICULAR a casco SILENTO: 24dB                                   1       20      540       13,90
+
+
+
+
+ 420       TAPONES
+            P/N              Descripción                                                    Ud/Caja Ud/Cajón Ud/Palet PVP/Ud
+            WSB16101005      Dispensador de tapones DCMAX. Incluye tapones DCMAX 500 pares:   1       4        40       68,20
+                             34dB
+            WSB16101008      DCMAX 500 pares: 34dB. Bolsa recarga                             1        5      270       48,00
+            WSB16101002      DCMAX 200 pares: 34dB. Caja dispensadora                         1        5      200       28,90
+            WSB16101012      DCMAX 200 pares con cordón: 34dB. Caja dispensadora              1        5      200       47,60
+            WSB16101016      DCMAX 100 pares con cordón TPR reutilizable: 29dB. Caja rígida   1       10      200      100,20
+                             individual y caja dispensadora
+            EBP3000          Diadema 27 dB. Paquete de 10 Unidades. NOVEDAD                   1       20                28,90
+
+
+
+
+ SILENT
+ 26
+
+=== página 28 ===
+TAPONES A MEDIDA                                                                                                     430
+P/N                Descripción                                                    Ud/Caja Ud/Cajón Ud/Palet PVP/Ud
+                   Modelos OS.
+WSB16101022        PAR TAPON A MEDIDA PASSTOP OS3. 20 dB                            1                       174,41
+WSB16101022B       PAR TAPONES PASSTOP OS3 BM. 20 dB                                1                       183,41
+WSB16101023        PAR TAPON A MEDIDA PASSTOP OS 2.25 dB                            1                       174,41
+WSB16101023B       PAR TAPONES PASSTOP OS 2 BM.25 dB                                1                       183,41
+WSB16101024        PAR TAPON A MEDIDA PASSTOP OS 1.27 dB                            1                       174,41
+WSB16101024B       PAR TAPONES PASSTOP OS 1 BM.27 dB                                1                       183,41
+WSB16101025        PAR TAPON A MEDIDA PASSTOP OS+. 27 dB                            1                       174,41
+WSB16101025B       PAR TAPONES PASSTOP OS+ BM.27 dB                                 1                       183,41
+                   Modelos OS. ( Version Conque )
+WSB16101022CO      PAR TAPON A MEDIDA PASSTOP OS3 CONQUE. 20 dB                     1                       189,91
+WSB16101022BCO     PAR TAPONES PASSTOP OS3 BM CONQUE. 20 dB                         1                       198,91
+WSB16101023CO      PAR TAPON A MEDIDA PASSTOP OS 2 CONQUE.25 dB                     1                       186,41
+WSB16101023BCO     PAR TAPONES PASSTOP OS 2 BM CONQUE.25 dB                         1                       195,41
+WSB16101024CO      PAR TAPON A MEDIDA PASSTOP OS 1 CONQUE.27 dB                     1                       186,41
+WSB16101024BCO     PAR TAPONES PASSTOP OS 1 BM CONQUE.27 dB                         1                       186,41
+WSB16101025CO      PAR TAPON A MEDIDA PASSTOP OS+ CONQUE.27 dB                      1                       186,41
+WSB16101025BCO     PAR TAPONES PASSTOP OS+ BM CONQUE.27 dB                          1                       195,41
+                   Modelos OR.
+WSB16101022OR      PAR TAPON A MEDIDA PASSTOP OR3. 23 dB                            1                       174,41
+WSB16101022BOR     PAR TAPONES PASSTOP OR3 BM.23 dB                                 1                       183,41
+WSB16101023OR      PAR TAPON A MEDIDA PASSTOP OR 2. 26 dB                           1                       174,41
+WSB16101023BOR     PAR TAPONES PASSTOP OR 2 BM. 26 dB                               1                       183,41
+WSB16101024OR      PAR TAPON A MEDIDA PASSTOP OR 1. 32 dB                           1                       174,41
+WSB16101024BOR     PAR TAPONES PASSTOP OR 1 BM. 32 dB                               1                       183,41
+WSB16101025OR      PAR TAPON A MEDIDA PASSTOP OR+. 31 dB                            1                       174,41
+WSB16101025BOR     PAR TAPONES PASSTOP OR+ BM. 31 dB                                1                       183,41
+                   Modelos OR ( Version Conque )
+WSB16101022ORCO    PAR TAPON A MEDIDA PASSTOP OR3 CONQUE.23 dB                      1                       189,50
+WSB16101022BORCO   PAR TAPONES PASSTOP OR3 BM CONQUE.23 dB                          1                       198,50
+WSB16101023ORCO    PAR TAPON A MEDIDA PASSTOP OR 2 CONQUE.26 dB                     1                       189,50
+WSB16101023BORCO   PAR TAPONES PASSTOP OR 2 BM CONQUE.26 dB                         1                       198,50
+WSB16101024ORCo    PAR TAPON A MEDIDA PASSTOP OR 1 CONQUE.32 dB                     1                       189,50
+WSB16101024BORCO   PAR TAPONES PASSTOP OR 1 BM CONQUE.32 dB                         1                       198,50
+WSB16101025ORCO    PAR TAPON A MEDIDA PASSTOP OR+ CONQUE.31 dB                      1                       189,50
+WSB16101025BORCO   PAR TAPONES PASSTOP OR+ BM CONQUE.31 dB                          1                       198,50
+WSB16101060        FastMatrix (kit toma de improntas)                               1                     bajo
+                   Otros Accesorios. Consultar                                                            pedido
+                   Garantia de 6 años                                                                     bajo -
+                   Plazo aprox 5 Semanas                                                                  pedido
+                   Version Agroalimentaria. Color Azul Bola Metalica. + 9 Euros
+                   Version Conque. + 15 Euros
+                   Gama OS. Silicona
+                   Gama OR. Resina Acrilica. Improntas solo 3D"
+
+
+
+
+                                                                                                                      27
+
+=== página 29 ===
+PROTECCIÓN CABEZA
+ 500       CASCOS DE PROTECCIÓN Y ACCESORIOS
+
+             P/N                   Descripción                                                                   Ud/Caja Ud/Cajón Ud/Palet PVP/Ud
+             WSB1000010            Casco IDRA blanco                                                                1            1     120          159,15
+             2                     Casco IDRA 2 blanco                                                              1            2     120          167,10
+             WSB1000019            Casco IRIS II blanco c/Ventilacion. Gafa incorporada                             1            1     320           56,20
+             7                     Casco IRIS II blanco. S/Ventilación. Gafa incorporada                            1            2     320           56,20
+ IDRA 2      WSB1000024            Casco IRIS II blanco. C/Ventilación C/Porta Tarjetas. Gafa incorporada           1            2     320           59,95
+             0                     Casco KARA blanco. S/Ventilación S/Visera                                        1            0     320           23,90
+             WSB1000024            Casco KARA blanco. C/Ventilación S/Visera                                        1            2     320           23,90
+             1                     Casco KARA blanco. S/Ventilación C/Visera                                        1            0     320           23,90
+             WSB1000024            Casco KARA blanco. C/Ventilación C/Visera                                        1            2     320           23,90
+             2                     Casco 3772 blanco. Alta temperatura (Hasta 150ºC). Ajuste arnés ROTOR 1                       0     180           75,10
+             WSB1000011            CASCO CONSTRUCCION                                                                            2      96             7,67
+             9                     Casco forestal amarillo alta visibilidad                                                      0      96           29,98
+ IDRA        WSB1000011                                                                                                          2
+           Los cascos IDRA/ IDRA2/ IRIS II/ KARA son válidos para personalización incluyendo logotipo en el frontal, lateral o parte posterior del casco.
+             6                                                                                                                   0
+           * Los cascos IRIS II/ KARA disponibles en diferentes colores (amarillo, azul, naranja, verde, rojo, alta visibilidad)
+             WSB1000012
+           bajo pedido de 20 unidades. Plazo aprox. 5 semanas                                                                    2
+             4                                                                                                                   0
+             WSB1000012                                                                                                          2
+             6                                                                                                                   0
+ 509       ACCESORIOS/REPUESTOS
+             WSB1000010                           CASCO                                                                          3
+             7P/N                  Descripción                                                                   Ud/Caja Ud/Cajón0   Ud/Palet PVP/Ud
+              WSB1000026
+              WSB1610200           IRIS II, KARA, IDRA: Auricular a casco SILENTO: 24dB                             1            2
+                                                                                                                                 20    540           13,90
+              01                   IRIS II, KARA, IDRA, IDRA 2: Lámpara 400 lúmenes                                 1            4                  107,20
+               WSB1000026
+               WSB1000030          IRIS II: Gafa. Clase Óptica 1                                                    1            2                   24,60
+               17                  KARA: Gafa de protección incolora                                                1            4                   18,65
+ IRIS II
+            WSB1000030           KARA : Gafa de protección gris Solar                                            1                                  19,10
+            1                    IDRA:Visor Policarbonato Antirrayado Antiempañante incoloro. Arco               1                                  66,80
+            WSB1000030           eléctrico. Clase óptica 1
+            3WSB10000313         IDRA 2: Visor Policarbonato Antirrayado Antiempañante incoloro. Arco            1                                  70,15
+                                 eléctrico. Clase óptica 1
+            WSB1000031
+                                 IDRA 2: Barboquejo 4 puntos. C/Mentonera C/ Velcro gris
+            2WSB3500011                                                                                         1                                   38,05
+             4                   IRIS II, KARA: Barboquejo 2 puntos algodón S/Mentonera                         1                                    5,55
+            WSB1000030
+                                 IRIS II, KARA::Barboquejo 2 puntos algodón C/Mentonera
+            2WSB3500011                                                                                         1                                    8,05
+ KARA        0                   IDRA, IRIS II, KARA: Barboquejo 4 puntos. S/Mentonera S/Velcro                 1                                   19,95
+             WSB3500010          IDRA, IRIS II, KARA: Barboquejo 4 puntos. C/ Mentonera C/ Velcro negro         1                                   36,10
+             3                   IDRA 2: Arnés textil casco IDRA II                                             1                                   22,90
+             WSB3500010          IRIS II: Arnés textil casco IRIS II                                            1                                   20,20
+             6                   IDRA: Arnés textil casco IDRA I                                                1                                   21,80
+             WSB3500010          KARA: Arnés textil casco KARA                                                  1                                   19,75
+             7                   IRIS II, KARA, IDRA, IDRA 2: Banda anti sudor frente                           10                                   3,45
+                                 IRIS II, KARA, IDRA, IDRA 2: Porta-tarjetas
+             WSB4110200                                                                                         1                                   10,10
+ 3772                            IRIS II, KARA, IDRA, IDRA 2: Juego de pegatinas reflectantes. Color gris
+             9                                                                                                  1                                   12,45
+                                 (6 uds)
+             WSB4110201
+                                 ADAPTADOR A CASCO FORESTAL
+             0WSB1000026         VISOR REJILLA CASCO FORESTAL
+                                                                                                                 1                                   3,85
+              2
+             WSB4110200                                                                                          1                                  10,30
+                                 AURICULAR A CASCO FORESTAL
+             6WSB1000026                                                                                         1                                  10,50
+              3
+             WSB4110200
+             7WSB1610226
+ 28           1
+             WSB3500010
+            4
+
+=== página 30 ===
+CORTINAS, LAMAS Y BIOMBOS. TEJIDOS TÉCNICOS                                                                          600
+ P/N            Descripción                                                     Ud/Caja Ud/Cajón Ud/Palet PVP/Ud
+ WSB1511000     CORTINA verde. 1.400 mm ancho x 1.800 mm alto. Ganchos            1                          48,51
+ 1              incluidos CORTINA roja. 1.400 mm ancho x 1.800 mm alto. Ganchos   1                          48,51
+ WSB1511000     incluidos CORTINA bronce . 1.400 mm ancho x 1.800 mm alto.        1                          61,22
+ 2              Ganchos
+  WSB1512000
+ WSB1511000     incluidos                                                         1                         212,84
+ 31             BIOMBO 1C verde . 2.000 mm ancho x 1.400 mm alto                  1                         706,76
+  WSB1513000    BIOMBO 3C verde . Estructura con ruedas y dos brazos plegables.   1                         212,84
+  1             BIOMBO 1C rojo. 2.000 mm ancho x 1.400 mm alto                    1                         706,76
+  WSB1512000    BIOMBO 3C rojo. Estructura con ruedas y dos brazos plegables.     1                          11,97
+  2             Juego de ganchos para cortina estandar (7 unidades)               1                          21,16
+  WSB1513000    LAMA verde 570 mm ancho x 1 mm espesor                            1                          18,22
+  2             LAMA verde 300 mm ancho x 2 mm espesor                            1                          18,22
+  WSB1530211    LAMA bronce 300 mm ancho x 2 mm espesor                           1                           6,25
+  2             Corte y perforación de lamas                                      5       2                  84,89
+  WSB9010220    GKPF. Tejido anticalórico. Ancho 1.000 mm                         5       5                  75,39
+  6             PKD .Tejido anticalórico. Ancho 1.000 mm                          1                          40,60
+                                                                                          5
+  WSB9010221    MANTA APAGAFUEGO 1,5x1,5                                          1                          25,10
+                                                                                          0
+                MANTA APAGAFUEGO 1x1
+  5                                                                               1                          35,70
+                MANTA APAGAFUEGO 1x2
+  WSB9010221                                                                      1                          59,60
+                MANTA APAGAFUEGO 2x2
+  7                                                                               1                       1.190,00
+                TRAJE ALUMINIZADO HOMOLOGACION SOLAS MED
+  WSB1511990
+  2
+  WSB9900001
+SERVICIOS
+  0                                                                                                                  700
+  WSB9900001
+ P/N            Descripción                                                  Ud/Caja                      PVP/Ud
+  2 300160000
+ ZB0000003      CURSO DE FORMACION SOBRE USO DE LOS EPIS                       1                       bajo pedido
+  300170000
+ 15905000       FIT TEST CUANTITATIVO (CNC/CNP)                                1                       bajo pedido
+ 0300180000     ESTUDIO DE VIALBILIDAD PARA NUEVOS PRODUCTOS                   1                       bajo pedido
+  300190000
+ ZB0000022      SERVICIO TEST. LABORATORIO PARA TEST QUÍMICOS/FÍSICOS          1                       bajo pedido
+  340100000
+ ZB0000026
+
+MERCHANDISING                                                                                                        999
+ P/N            Descripción                                                  Ud/Caja                      PVP/Ud
+                TROLLEY PARA MUESTRAS                                          1                           131,00
+                Expositor de estantería                                        1                           158,00
+                Expositor mostrador                                            1                            66,00
+                Expositor de ERA                                               1                           221,00
+                T-SHIRT                                                        1                            24,00
+                SHOPPING BAG                                                   1                             9,00
+
+
+
+
+                                                                                                                      29
+
+=== página 31 ===
+LISTA DE PRECIOS 2025
+
+
+
+           Procedimiento de devoluciones,
+           reclamaciones y reparaciones
+           Antesde procederalenvío de la mercancíacomodevolucióna          Producto enviado a causa de un error de pedido del cliente
+           SIBOL,le rogamoscontacte con eldepartamentodeatención           (devolución)
+           al cliente, el cual asignaun códigodeautorizaciónquedeberá      Î Es necesarioqueAtenciónalClienteemitalaautorizaciónde
+           indicarse en los documentos a recepcionar.                          la devolución
+           Nuestro almacén no aceptará mercancía enviada sin el
+                                                                           Î La restitución puede ser efectuada dentro de los 10 días de la
+           mencionado código de autorización.
+           Para cada una de las causas de devolución de mercancía a SIBOL,     recepción de la mercancía
+           le indicamos las modalidades operativas que serán adoptadas. Î El coste de transporte es a cargo del cliente
+                                                                             Î Producto en su embalaje original y no utilizado; será
+           Producto enviado para reparación en garantía (reclamación)             abonado al 80% del valor facturado
+           Î Los gastos de envío del producto son a cargo de SIBOL (en
+               el caso que después del análisis, no tuviese cobertura por    Î Producto no utilizado pero sin su embalaje original; será
+               garantía, el cliente deberá abonar el coste de la expedición)      abonado al 70% del valor facturado
+
+           Î El cliente recibirá la autorización para el envío de la         Î La devolución deberá ser autorizada por Atención al Cliente
+               mercancía después que Atención al Cliente disponga del             mediante el envío del código de devolución.
+               certificado de descontaminación, que encontrará en la última       Nuestro almacén rechazará la mercancía enviada sin
+               página                                                             el código de devolución indicado en la documentación
+                                                                                  de recepción
+           Î Atención al Cliente enviará el código de reclamación cuando
+               confirme la recepción del certificado de descontaminación.
+               Nuestro almacén rechazara la mercancía enviada                Producto enviado por error de SIBOL (reclamación)
+               sin el código de reclamación mencionado en la                 Î El coste del transporte será a cargo de SIBOL
+               documentación de recepción                                    Î Será abonada al 100 % la mercancía siempre que esté en
+                                                                                  perfecto estado y en su embalaje original
+           Î En el caso que SIBOL no detecte defectos en la mercancía,
+               o en el caso que el malfuncionamiento sea debido a un uso     Î La reclamación debe ser autorizada por Atención al Cliente
+               indebido por parte del cliente, serán a su cargo los costes        mediante el envío del código de reclamación.
+               derivados del análisis, gestión y transporte del producto.         Nuestro almacén rechazara la mercancía enviada
+                                                                                  sin el código de reclamación indicado en la
+                                                                                  documentación de recepción
+           Producto enviado para reparación
+           Î El coste del trasporte será a cargo del cliente
+           Î El cliente recibirá la autorización para el envío de la         Una vez recepcionada la mercancía, Atención al Cliente de SIBOL
+                                                                             contactará con el cliente para informarlo, una vez finalizado
+               mercancía después que Atención al Cliente disponga del
+                                                                             el control, de cuál será la resolución de la acción a realizar
+               certificado de descontaminación que encontrará en la última
+                                                                             (ejemplo; reparación en garantía, reparación con coste, abono y
+               página
+                                                                             procedimiento del abono, etc..).
+           Î Atención al Cliente enviara el código de reparación cuando
+               confirme la recepción del certificado de descontaminación.
+               Nuestro almacén rechazará la mercancía enviada                                                                               SIBOL
+               sin el código de reparación mencionado en la
+               documentación de recepción
+
+
+
+
+30
+
+=== página 32 ===
+CERTIFICADO DE DESCONTAMINACION DE MATERIAL
+
+ Datos del distribuidor o de facturación                          Datos del usuario
+ Empresa                                                          Empresa
+ Dirección                                                        Dirección
+ CP                                                               CP
+
+ Localidad                                                        Localidad
+ Teléfono                                                         Teléfono
+ Fax                                                              Fax
+ e-mail                                                           e-mail
+ Persona de contacto                                              Persona de contacto
+ CIF.                                                             CIF.
+ Actividad                                                        Actividad
+
+
+
+     Espacio       Código Cliente:                                Código Cliente:
+   Reservado a       Dirección de entrega                            Dirección de entrega
+     SIBOL
+
+
+                                                Descripción del material enviado
+               Tipo o código                  Cantidad                                      Causa del envío
+
+
+
+
+   El equipo no ha sido utilizado
+   El equipo indicado ha sido utilizado en presencia de (obligatorio):
+   Amianto                                                               Producto cancerígeno
+   Contaminación biológica                                               Metal pesado y aditivos
+   Desinfección                                                          Pesticidas / herbicidas
+   Plomo                                                                 Humo de soldadura
+   Principios activos farmacéuticos                                      Partículas radioactivas
+   Producción de encimas                                                 Aguas residuales
+   Granallado / chorreado                                                Serrín
+   Ningún agente nocivo / toxico                                         Otros
+
+
+¿El equipo ha sido descontaminado? (OBLIGATORIO)                                                          SI   NO
+El remitente firmante / usuario bajo su propia responsabilidad, declara que las indicaciones anteriores sobreeluso y
+especialmente, la descontaminación del material descrito es verdadera y correcta.
+
+
+Nombre y apellidos
+
+Razón social                                                Fecha y lugar
+
+Firma
+
+
+
+                                                                                                                       31
+
+=== página 33 ===
+Via Saronnino,72 - 21040 Origgio (VA) Italia
+                                        SPASCIANI SPA
+
+Tel. + 39 02 9695 181
+
+
+
+info@spasciani.com | www.spasciani.com
+
+
+
+
+Polígono Sasine C/ PatakonNº8, Local A. 48195
+
+                                        NUEVA SIBOL S.L.U.
+Larrabetzu (Vizcaya) - España
+
+
+
+Tel.: + 34 94 452 30 24 | sibol@sibol.es
+
+
+
+
+                                                                                                                      SPASCIANI Distributor
+SPASCIANI SpA no asume ninguna responsabilidad por eventual e involuntario error y se reserva la facultad de variar                           P/N 961600IT0 | rev. 09/01/25
+en cualquier momento, materiales, características técnicas o cualquier otra cosa, sin obligación de preaviso.

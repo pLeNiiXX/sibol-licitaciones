@@ -1,0 +1,91 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FICHAS SPASCIANI_FUERA DE WEB/201-A2B2E2-3_filtro DIN.pdf
+# Tipo: ficha
+
+=== página 1 ===
+FILTRO
+ Modelo: 201 A2B2E2
+ Cód. 123220000
+
+Filtro antigás a rosca unificada EN 148-1 para vapores
+orgánicos con punto de ebullición superior a 65°C, gas y
+vapores inorgánicos, Anhídrido Sulfuroso (SO2).
+El filtro puede ser utilizado con mascaras TR82, TR2002
+CL2 y TR2002 CL3, o similares, también dotadas de rosca
+EN 148-1.
+
+
+
+
+INFORMACION TECNICA
+Resistencia respiratoria
+a 30 l/min: 1.1 mbar
+a 95 l/min: 4.7 mbar
+
+Capacidad para gases
+Tipo    Clase    Gas             Conc gas         Flujo   H.R.             Conc.        Tiempo        Tiempo
+filtro 		     de ensayo          de ensayo      de ensayo (%)          de saturación   de sat. mín.   de sat.
+				                               (PPM)         (l/min)		                (PPM)        requerido    registrado
+ A  2 C6H12                        5000             30        70           10                35      >40
+ B  2  Cl2                         5000             30        70           0.5               20		 >25
+			 H2S                            5000             30        70           10                40 		 >50
+			 HCN                            5000             30        70           10                25		 34
+  E 2  SO2                         5000             30        70           0.5               20		 26
+
+
+Limitaciones del uso
+No usar en ambientes con concentraciones de oxígeno inferiores al 17% en volumen y en presencia de gas
+y/o vapores diversos de aquellos debidamente indicados. El filtro tampoco está indicado para retener vapores
+orgánicos con un punto de ebullición inferior a 65Cº, Amoniaco (NH3) y sus derivados, Monóxido de Carbono
+(CO), Oxido de ozono, polvo, humo, neblinas etc...
+
+
+
+
+ www.spasciani.com                                                                                             1/2
+
+=== página 2 ===
+FILTRO
+Modelo: 201 A2B2E2
+Cód. 123220000
+
+CLASIFICACION
+Filtro conforme a las disposiciones Reglamento (UE) 2016/425.
+Filtro de clase 2 para antigás según la norma EN14387:2004.
+Coloración identificativa etiqueta: marrón, amarillo y gris.
+
+
+MARCADO
+
+
+
+MATERIAL
+Envoltura: polipropileno
+Material filtrante: carbón activo
+
+
+ALMACENAMIENTO
+Almacenarlo a temperatura comprendida entre -20 y +50 Cº y con una humedad relativa inferior a 80%
+
+PESO
+220 g aprox.
+
+DIMENSIONES / CONFECCION
+El filtro se suministra en cajas de 4 piezas con las siguientes dimensiones 220 x 220 x 110 mm.
+
+
+CADUCIDAD
+El filtro correctamente conservado en su embalaje original tiene una caducidad de cinco años desde la fecha de
+producción. La fecha de caducidad está estampada en la etiqueta del filtro y en su embalaje.
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestro pagina Web; www.spasciani.
+com
+NOTA: SPASCIANI S.p.A. no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en
+cualquier momento, materiales, características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene carácter orientativo
+
+
+
+
+www.spasciani.com                                                                                                                    2/2

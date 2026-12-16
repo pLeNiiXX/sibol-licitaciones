@@ -1,0 +1,47 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HALF MASKS_ESP/BUCONASAL NUEVA_2025/DR800 Full facemask datasheet.pdf
+# Tipo: ficha
+
+=== página 1 ===
+SHANGHAI DASHENG HEALTH
+                                     PRODUCTS MANUFACTURE CO LTD
+
+DR800 Full Facemask                Product Technical Bulletin
+
+
+
+
+Product Information
+       Model                  Standard              Description                 Packing
+                                                Reusable respirator           1 pcs/box
+       DR800                EN136:1998
+                                               Silicone full face mask       12 boxes/ctn
+
+Product Features
+   Large screen:
+    Expansive field of vision, high-grade polycarbonate material, low-velocity impact resistance,
+    permanent anti-fog coatings applied to interior and exterior surfaces.
+   Bayonet connection:
+    Bayonet-style rotary connection for broad compatibility with gas, vapor, and particulate
+    filters;
+    Tool-free installation/disassembly ensures quick filter changes and a reliable airtight seal.
+   Silicone full faceseal:
+    Silicone faceseal adapts ergonomically to facial profiles;
+    Comfortable, secure, and hypoallergenic for sensitive skin;
+    Engineered for durability and effortless cleaning.
+   Adjustable head hoop set:
+    Four-point silicone head hoop set with precision adjustability for secure, ergonomic comfort.
+   Hidden exhalation valve design
+   Optional screen film for protection
+
+Standard Information
+CE 2834 by CCQS
+EN136:1998
+
+=== página 2 ===
+SHANGHAI DASHENG HEALTH
+                               PRODUCTS MANUFACTURE CO LTD
+Container Loading QTY
+         MEAS: 66 x 46 x 30 cm (0.09108cbm)
+  20’ GP /28 cbm      40’ GP/ 58 cbm    40’ HQ / 68 cbm   45’HQ / 72cbm
+      307ctns             635ctns           742ctns          788ctns
+    (3,684 pcs)         (7,620 pcs)       (8,904 pcs)      (9,456 pcs)

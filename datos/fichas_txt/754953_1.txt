@@ -1,0 +1,146 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/SCAPE DEVICE_ESP/SEMMCO DOC_NUEVOS ART TARIFA/754953-1.pdf
+# Tipo: ficha
+
+=== página 1 ===
+Type Examination Certificate
+Type Examination Certificate
+No. BSI/MED/3.41/754953
+
+
+This is to certify that:                               Semmco LPS Ltd
+                                                       Goldsworth Park Trading Estate
+                                                       9 Kestrel Way
+                                                       Woking
+                                                       GU21 3BA
+                                                       United Kingdom
+
+
+
+
+Holds Certificate Number:                               BSI/MED/3.41/754953
+
+In respect of:
+
+MED/3.41
+Emergency Escape Breathing Devices (EEBD)
+(c) Self-contained closed-circuit compressed air breathing apparatus
+
+Product: 802.015.00, Marine 15 EEBD Orange Case, Self-contained closed-circuit, Chemical Oxygen
+(KO2) EEBD.
+
+Specified Standard: ISO 23269-1:2008 and EN 13794:2002
+
+On the basis that BSI carried out the relevant EU type examination procedures for the equipment identified above
+which was found to be in compliance with the Marine Equipment Directive (MED) 2014/90/EU as amended by
+Directive (EU) 2021/1206 and Regulation (EU) 2021/1158, subject to any conditions in the schedule attached hereto.
+The attached schedule of approval forms part of this certificate.
+
+
+
+
+For and on behalf of BSI, a Notified
+Body for the above Directive
+(Notified Body Number 2797):                            Drs. Dave Hagenaars, Managing Director
+
+First Issued: 2022-02-15                               Latest Issue: 2022-02-15                        Expiry Date: 2026-06-24
+
+
+                                                                                                                          Page: 1 of 3
+
+
+
+
+First Issued: 2022-02-15                               Latest Issue: 2022-02-15                        Expiry Date: 2026-06-24
+
+                                                                                                                          Page: 1 of 3
+This certificate has been issued by and remains the property of BSI Group The Netherlands B.V., John M. Keynesplein 9, 1066 EP Amsterdam, The Netherlands and
+should be returned immediately upon request.
+To check its validity telephone +31 20 3460780. An electronic certificate can be authenticated online.
+
+BSI Group The Netherlands B.V., registered in the Netherlands under number 33264284, at John M. Keynesplein 9, 1066 EP Amsterdam, The Netherlands
+A member of BSI Group of Companies.
+
+=== página 2 ===
+Type Examination Certificate
+No. BSI/MED/3.41/754953
+
+
+                                                         SCHEDULE OF APPROVAL
+
+Approval Documentation that forms part of this certification:
+
+                                     Rev./
+          Drawing No.                                   Date          Title
+                                   Issue No.
+          802.015.00                    1            26/05/20         Marine 15 General Assembly
+          0268-SA203                    1            20/05/20         Carry Case Assembly
+          0268-SA226                    1            25/02/19         Full Internal Assembly
+          0268-SA210                    2            27/04/20         Generator Assembly
+          0268-SA214                    1            04/12/19         Generator Assembly with Covers
+          0268-SA502                    2            02/12/19         Copper Heat Exchange Assembly
+          0268-SA509                    2            25/11/19         Face Shield
+          0268-PT264                    2            08/12/20         Reservoir Bag
+          0268-PT252                    1            25/11/19         Hose with Mouthpiece
+    Supporting Documentation
+    Technical File                 Techfile-EEBD – Issue 1 - BSI Project Reference 3495645
+
+
+
+
+Certificate Amendment Record and BSI internal Review relating to this Certificate
+
+Issue date                Comments                                                                                       BSI Review No.
+
+February 2022             First Issue                                                                                    2797:21:3495646
+
+
+
+
+First Issued: 2022-02-15                               Latest Issue: 2022-02-15                        Expiry Date: 2026-06-24
+
+                                                                                                                          Page: 2 of 3
+This certificate has been issued by and remains the property of BSI Group The Netherlands B.V., John M. Keynesplein 9, 1066 EP Amsterdam, The Netherlands and
+should be returned immediately upon request.
+To check its validity telephone +31 20 3460780. An electronic certificate can be authenticated online.
+
+BSI Group The Netherlands B.V., registered in the Netherlands under number 33264284, at John M. Keynesplein 9, 1066 EP Amsterdam, The Netherlands
+A member of BSI Group of Companies.
+
+=== página 3 ===
+Type Examination Certificate
+No. BSI/MED/3.41/754953
+
+
+                                                         SCHEDULE OF APPROVAL
+
+Conditions of Certification
+
+i)      This certificate remains valid unless cancelled or revoked, provided the conditions listed below are complied with
+        and the equipment remains satisfactory in service.
+ii)     The equipment detailed on page 1 on this certificate is to be manufactured in accordance with Conformity to
+        Type Based on Quality Assurance of the Production Process (Module D) of the Marine Equipment Directive
+iii)    SOLAS 74 Reg II-2/13, IMO Res.MSC.98(73)-(FSS Code) 3, IMO MSC/Circ.849, requirements, as applicable.
+iv)     The certificate will not be valid if the manufacturer makes any changes or modifications to the approved
+        equipment, which have not been notified to, and agreed with the approved body named on this certificate
+v)      Should the specified regulations or standards be amended during the validity of this certificate, the products are
+        to be re-approved prior to they being placed on board vessels to which the amended regulations or standards
+        apply
+vi)     Production tests are to be conducted in accordance with the applicable requirements of the IMO Resolutions and
+        applicable standards and be recorded by the manufacturer in accordance with the approved Conformity to Type
+        Based on Quality Assurance of the Production Process (Module D) of the Marine Equipment Directive.
+vii)    Each item, batch or lot of the equipment is to have the “Mark of Conformity” affixed and be issued with a
+        “Declaration of Conformity”.
+viii)   Detailed User instructions are to be provided with each product.
+
+
+
+
+First Issued: 2022-02-15                               Latest Issue: 2022-02-15                        Expiry Date: 2026-06-24
+
+                                                                                                                          Page: 3 of 3
+This certificate has been issued by and remains the property of BSI Group The Netherlands B.V., John M. Keynesplein 9, 1066 EP Amsterdam, The Netherlands and
+should be returned immediately upon request.
+To check its validity telephone +31 20 3460780. An electronic certificate can be authenticated online.
+
+BSI Group The Netherlands B.V., registered in the Netherlands under number 33264284, at John M. Keynesplein 9, 1066 EP Amsterdam, The Netherlands
+A member of BSI Group of Companies.

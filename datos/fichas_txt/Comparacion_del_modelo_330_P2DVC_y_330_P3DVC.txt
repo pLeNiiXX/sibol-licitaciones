@@ -1,0 +1,65 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/DUST MASKS_ESP/Comparación del modelo 330 P2DVC y 330 P3DVC.pdf
+# Tipo: ficha
+
+=== página 1 ===
+INFORME COMPARATIVO DE AUTOFILTRANTES
+
+
+                                                                                    Larrabetzu, 24 de junio de 2024
+
+Se realiza este informe para demostrar las mejoras realizadas en los nuevos modelos de autofiltrantes 330
+P2DVC y 330 P3DVC con respecto a los obsoletos.
+
+Los datos de este documento se basan en informes de examen tipo UE, realizados por laboratorios
+acreditados, certificados en la ISO 17025. Así mismo, estos informes han sido revisados y aprobados por
+AENOR, formando parte del certificado del módulo D emitido por este organismo.
+
+Las referencias 330 P2DVC y El 330 P3DVC se encuentran certificadas siguiendo los estándares
+establecidos en la unión europea y bajo la norma UNE EN 149:2001 + A1:2010.
+
+                                              Resultados Mascarilla 330 P2DVC
+                                                    Especificación               Resultado nuevo
+                   Ensayo                                                                                    comparativa
+                                                (UNE-EN 149 max norma)               modelo
+ Resistencia a la respiración
+ ▪     A la inhalación 30 l/min                         ≤ 0,7 mbar                   ≤ 0,3 mbar           Resultados un 15%
+ ▪     A la inhalación a 95 l/min                       ≤ 2,4 mbar                   ≤ 1.2 mbar            mejor que en el
+                                                                                                           modelo obsoleto
+ ▪     A la exhalación a 160 l/min                      ≤ 3,0 mbar                   ≤ 1.3 mbar
+ Penetración del material filtrante                                                                      Resultados un 81%
+ ▪     Ensayo de aceite de parafina a 95                   ≤ 6%                        ≤0.6%              mejor que en el
+       l/min (%)                                                                                          modelo obsoleto
+
+                                              Resultados Mascarilla 330 P3DVC
+                                                      Especificación             Resultado nuevo
+                   Ensayo                                                                                    comparativa
+                                                      (UNE-EN 149)                   modelo
+ Resistencia a la respiración
+ ▪     A la inhalación 30 l/min                          ≤ 1,0mbar                   ≤ 0.5mbar           Resultados un 10%
+ ▪     A la inhalación a 95 l/min                       ≤ 3,0 mbar                   ≤ 1.6 mbar           mejor que en el
+                                                                                                          modelo obsoleto
+ ▪     A la exhalación a 160 l/min                      ≤ 3,0 mbar                   ≤ 1.6 mbar
+ Penetración del material filtrante                                                                      Resultados un 20%
+ ▪     Ensayo de aceite de parafina a 95                   ≤ 1%                        ≤ 0.3%             mejor que en el
+       l/min (%)                                                                                          modelo obsoleto
+
+                                                 COMPARATIVAS COMUNES
+
+                        Todas nuestras autofiltrantes han sido fabricadas con el mismo troquel y por lo tanto tienen las mismas
+                        dimensiones. Lo mismo ocurre para ambos modelos, obsoleto y nuevo.
+
+
+      Tamaño
+
+
+
+
+     % de carbón        Nuevo modelo con un 30% mas (gr carbón/m2) que el modelo obsoleto
+
+
+
+Conclusión: Como se puede ver, en todos los aspectos, tanto en los ensayos de resistencia respiratoria,
+de penetración y en % de carbón, el nuevo modelo da mejores resultados que el obsoleto.
+
+                                                                                    Fdo: Rocío Fernández
+                                                             Responsable de laboratorio y control de calidad

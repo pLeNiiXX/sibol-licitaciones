@@ -1,0 +1,76 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ESP/EARPRO POIGNEE_SIBOL_ESP.pdf
+# Tipo: ficha
+
+=== página 1 ===
+Ficha técnica EarPro ® Poignée
+          Designacion                         EarPro Poignée 20              EarPro Poignée 20 Ai                EarPro Poignée 30                  EarPro Poignée 30 Ai
+                                                 AudiPack EarPro                AudiPack EarPro                     AudiPack EarPro                     AudiPack EarPro
+   Referencia comercial
+                                                Poignée 20 Jaune               Poignée 20 Ai Jaune                 Poignée 30 Jaune                    Poignée 30 Ai Jaune
+Codigo producto *Opción                      9/S/20/J      /SK-/M-/Z        9/S/20Ai/J /SK-/M-/Z               9/S/30/J        /SK-/M-/Z           9/S/30Ai/J /SK-/M-/Z
+
+ Organismo de certificacion                                                               AC - N°2754 - Châtellerault
+
+              N° CE                      2754/1233/159/08/18/0018          2754/1233/159/03/23/0171          2754/1233/159/03/23/0172             2754/1233/159/03/23/0173
+
+   Descripción del equipo :                                                            Mantenimiento e Higiene:
+   EPI con mango ergonómico para facilitar su uso.                                     Mantenimiento sencillo, económico y ecológico..
+   El filtro EarPro Handle se autoadapta al ruido industrial, atenúa                   Las orejeras AUDITECH Innovations no requieren ningún mantenimiento
+   fuertemente los ruidos graves como el bullicio del taller, detiene las              especial para su correcto funcionamiento, sin embargo es deseable la limpieza
+   frecuencias altas que pueden resultar traumáticas para el oído y permite la         diaria de la punta de silicona con agua y jabón. Su limpieza se facilita
+   aparición de frecuencias conversacionales en el rango medio, lo que                 desenganchando el filtro de membrana: no se acumula suciedad en el filtro.
+   favorece la comunicación en medio del ruido. .
+   Todos nuestros productos tienen acabado Skintouch: efecto piel de                    Desmontando el filtro :
+   melocotón, más confortable y reduce el tiempo de habituación anatómica..
+   Aplicaciones :
+   BTP-TP
+   Metalurgia                                                                          Garantía de 6 años a partir de la fecha de entrega, para garantizar una
+   Bebidas                                                                             duración de uso igual al período de garantía de 6 años, se recomienda
+                                                                                       realizar un control funcional con el usuario después de 3 años de uso..
+   Fundición del vidrio
+   Imprenta
+                                                                   Tablas de atenuación
+    EarPro® Poignée 20                                                                   EarPro® Poignée 20Ai
+    Rendimiento de atenuación acústica                                                   Rendimiento de atenuación acústica
+                                                                                              PAA         H(dB) 22.1 M(dB) 17.9                L(dB) 17.7 SNR (dB) 21.7
+         PAA         H(dB) 21.9 M(dB)         17.8 L(dB)    17.7 SNR (dB) 21.6
+                                                                                              F Hz         63     125       250 500           1000 2000 4000 8000
+         F Hz         63     125 250          500 1000      2000 4000 8000
+                                                                                            Moy dB       24.8 23.2 22.0 20.6                  20.0 26.3 41.8 34.7
+       Moy dB        25.6 23.1 21.5           20.6 19.7     25.6 41.7 31.0
+                                                                                            Écart dB 5.3         5.8      4.1   3.2           3.9    5.6  3.9      4.7
+       Écart dB       5.8     4.6      3.4    3.5   3.4      5.0   3.8     5.6
+                                                                                            APV dB       19.5 17.4 17.9 17.4                  16.2 20.7 37.9 30.0
+       APV dB        19.8 18.5 18.1           17.1 16.2     20.6 37.9 25.3
+                                                                                         EarPro® Poignée 30Ai
+   EarPro® Poignée 30
+                                                                                         Rendimiento de atenuación acústica
+   Rendimiento de atenuación acústica
+                                                                                              PAA         H(dB) 26.6 M(dB) 21.4                L(dB) 20.0 SNR (dB) 25.2
+        PAA         H(dB) 25.3 M(dB) 20.4            L(dB) 19.1 SNR (dB) 24.1                 F Hz         63     125       250 500           1000 2000 4000 8000
+        F Hz         63     125       250 500       1000 2000 4000 8000                     Moy dB       26.2 25.0 23.7 22.9                  23.5 29.7 43.1 36.5
+      Moy dB       27.3 25.3 23.5 23.9              22.9 29.7 40.7 34.5                     Écart dB 4.6         5.1      4.7   4.1           3.0    3.9  4.4      6.1
+      Écart dB 5.7         6.0      5.7   5.5       3.8    4.8  5.1      7.8                APV dB       21.6 19.9 19.0 18.8                  20.5 25.8 38.7 30.4
+      APV dB       21.6 19.3 17.8 18.4              19.2 24.9 35.6 26.7
+
+    Rangos de uso del equipo:
+                                                                                         Elección de filtro Personal que opera en el ambiente sonoro.:
+     Elección de filtro Personal que opera en el ambiente sonoro.:
+                                                                                            Tipo 20 Ai          80 dB(A) < Lex, 8h < 92/95 dB(A) et Lpc, max > 130 dB(C)
+         Tipo 20         80 dB(A) < Lex, 8h < 92/95 dB(A) et Lpc, max < 130 dB(C)
+                                                                                            Tipo 30 Ai       92/95 dB(A) < Lex, 8h < 100/105 dB(A) et Lpc, max > 130 dB(C)
+         Tipo 30       92/95 dB(A) < Lex, 8h < 100/105 dB(A) et Lpc, max < 130 dB(C
+
+    Uso de patentes:                                                                                     Opción Ai (filtro antiimpulsos):
+    Brevet Européen Filtre à Membranes et déclipsage : N°03292453.2                                      Según el estándar ANSI S12.42, el PZT alemán ve más de 30
+    Brevet Européen Filtre Anti-Impulsionnel : N°11171380.5                                              dB de atenuación a 160 dB(C).
+                                                                                                         Trabajos en acero, martilleo, estampación, etc. Para personal TP/BTP,
+    Brevet Méthode de Moulage d’Oreille FastMatrixV2 : N°FR 09/00889
+                                                                                                         dispositivos neumáticos, pistolas, perforadores, etc...
+    Brevet Européen Enrouleur Cordon anti happement : N°17150451.7
+    Constitución y materiales utilizados:                                                * Leyenda Código de producto - Opción/Variante:
+   Carcasa del filtro acústico: Plástico ABS inyectado                                   SK : Acabado mate de las puntas.
+   Cordón de seguridad: Fibra de poliéster recubierta de poliuretano                     T : Bola de detección de metales.
+   Adaptadores moldeados a medida: Silicona RTV 40 Sh                                    M : Marcado con punta láser.
+                                                                                         Z : Variante adicional.
+                                                                                         H : Forma de punta modificada con Helix.

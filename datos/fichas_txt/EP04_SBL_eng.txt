@@ -1,0 +1,95 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ENG/EP04_SBL_eng.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   EAR MUFF
+   Model: EP04
+   Cod.: WSB16102024
+
+Ear muffs for maximum comfort with high attenuation. Suitable for
+jobs with high level of exposure to noise.
+
+Cups with 2 anchor points and adjustable for comfort and a better
+fit.
+
+
+
+
+TECHNICAL INFORMATION
+
+PERFORMANCE MODEL EP04
+Attenuation Values
+
+       Frequency (Hz)         125               250   500             1000   2000         4000    8000
+   Mean Attenuation (dB)      22,8           24,4     31,6            41,7   37,3         39,4    35,9
+  Standard Desviation (dB)    3,2               3,5   3,4             3,4    3,5          3,7     4,4
+   Assumed Protection (dB)    19,6           20,9     28,2            38,3   33,8         35,7    31,5
+
+  H= 34 dB / M= 31 dB/ L=24 dB/ SNR= 33 dB
+
+SIZE RANGE
+Dimensions and adjustability
+           Model                                         Size Range
+                                     Small                   Medium                 Big
+           O-T-H                      OK                       OK                   OK
+
+
+
+Limitations for use
+Do not alter or modify the earmuff because it would alter any standard approval and could cause a reduction in user protection.
+This product may be adversely affected by certain chemicals.
+
+
+Classification
+It is in accordance with the European Harmonized Standard EN 352-1: 02.2003 SNR 33 dB
+
+
+
+
+www.spasciani.com                                                                                                                 1/2
+
+=== página 2 ===
+BY
+
+
+
+
+   EAR MUFF
+   Model: EP04
+   Cod.: WSB16102024
+
+Marking
+
+
+
+
+Material
+Harness: PVC
+Cups: ABS
+Cushions : PVC
+
+Storage
+We do not establish special storage conditions, but basic hygienic conditions.
+Clean and dry in the atmosphere, away from direct sunlight, heat and pollutants.
+
+Weight
+297 gr
+
+Dimensions / Confection
+The unit of sale is 1 unit per box. Box dimensions 15x9.5x19.4cm
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website: www.spasciani.com
+
+NOTE: SPASCIANI SpA does not take any responsibility for any possible and unintentional mistake and reserve the faculty of modify
+materials and technical characteristics of its products at any time and without any notice. The pictures are purely indicative and may
+not represent the actual product described in the text.
+
+www.spasciani.com                                                                                                                2/2

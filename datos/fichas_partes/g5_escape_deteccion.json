@@ -1,0 +1,4038 @@
+{
+ "117050000": {
+  "descripcion_tarifa": "Máscara: M900 P3 sin caja",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "M900 P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 35
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación en la versión P («Exhale Mask for P version»)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara: silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "Atalaje de cabeza con dos puntos de anclaje",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: II 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "ATEX: II 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "otros": [
+   {
+    "v": "Kit de reacondicionamiento opcional: el M900 se puede reacondicionar a los 5 años",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "Colocación rápida, manejable con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés). El texto técnico del catálogo describe las versiones ABEK15/ABEKP15; para la P3 solo aparece el código y el nombre. Norma no indicada en el catálogo."
+ },
+ "117060000": {
+  "descripcion_tarifa": "Máscara: M900 ABEK 15",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Filtro ABEK15 de baja resistencia, protección contra gases durante al menos 15 minutos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara: silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "Atalaje de cabeza con dos puntos de anclaje",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "Estuche: polipropileno de alta visibilidad con junta tórica y precinto",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 37
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: II 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "ATEX: II 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "otros": [
+   {
+    "v": "Kit de reacondicionamiento opcional: el M900 se puede reacondicionar a los 5 años",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "Estuche con presilla de cinturón de 50 mm y clip integrado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 37
+   },
+   {
+    "v": "Colocación rápida, manejable con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés). Norma de ensayo no indicada en el catálogo."
+ },
+ "117070000": {
+  "descripcion_tarifa": "Máscara: M900 ABEK P15",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Filtro ABEKP15 (gases y partículas) de baja resistencia, al menos 15 minutos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación en la versión P",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara: silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "Atalaje de cabeza con dos puntos de anclaje",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "Estuche: polipropileno de alta visibilidad con junta tórica y precinto",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 37
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: II 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "ATEX: II 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "otros": [
+   {
+    "v": "Kit de reacondicionamiento opcional: el M900 se puede reacondicionar a los 5 años",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   },
+   {
+    "v": "Estuche con presilla de cinturón de 50 mm y clip integrado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 37
+   },
+   {
+    "v": "Colocación rápida, manejable con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 36
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés). Norma de ensayo no indicada en el catálogo."
+ },
+ "117080000": {
+  "descripcion_tarifa": "Capuz: H 900 ABEK 15",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Cod_117080000_H900_ABEK_ES",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "DIN 58647-7:1997",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Dispositivo de filtración para autorrescate contra gases ABEK, clase 15 minutos",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "A 15 (C6H12), B 15 (Cl2, H2S, HCN), E 15 (SO2), K 15 (NH3)",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación exterior protegida por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Talla universal única",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Bolso: PVC antiestático",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Capucha: algodón recubierto en PVC",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Collar: PU",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato antivaho",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Mascarilla: silicona",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Carcasa del filtro: polipropileno",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Material de filtro: carbón activado",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "Respirador: 480 g aprox.; con caja contenedora: 670 g aprox.",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento EPI (UE) 2016/425",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "ATEX: 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "ATEX: 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia respiratoria a 95 l/min: inhalación 1,8 mbar (máx. 8), exhalación 1,1 mbar (máx. 5)",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno <17 % vol.; no protege de vapores orgánicos con p.e. <65 °C, CO, óxidos de nitrógeno ni partículas",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Filtro de un solo uso",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde fabricación; reacondicionable para otros 5 años",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento: -20 a 50 °C, HR <80 %",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Dimensiones con caja: 130 x 120 x 300 mm",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 2
+   },
+   {
+    "v": "Bolso con trabillas de cintura, anilla para colgar y anillas para bandolera; puede llevarse todo el turno",
+    "f": "Cod_117080000_H900_ABEK_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en español sin ATEX; el ATEX, la válvula y la talla salen del catálogo Spasciani 2024 (inglés). Contradicción de material del visor: la ficha dice policarbonato antivaho, el catálogo PVC antivaho."
+ },
+ "117090000": {
+  "descripcion_tarifa": "Capuz: H 900 ABEK P 15",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "H 900 ABEK P 15",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación exterior protegida por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Talla universal única",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Capuz: PVC recubierto de alta visibilidad, soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Visor panorámico de PVC con tratamiento antivaho",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Semimáscara interior: silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Collar: PU elástico soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa: PVC antiestático <10^8 Ohm",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "ATEX: 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "otros": [
+   {
+    "v": "Protección de 15 minutos para escape; un solo uso, desechar tras el uso",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Solo para autorrescate/escape, no para trabajo normal",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa con trabillas de cinturón, anilla para pared y anillas para bandolera; precintos de inviolabilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés); el tipo de filtro es la denominación del catálogo. Norma de ensayo no indicada (la ficha del H900 ABEK 15 cita DIN 58647-7:1997, no extrapolable sin ficha propia)."
+ },
+ "117110000": {
+  "descripcion_tarifa": "Capuz: H 900 CO P",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "H 900 CO P (filtro CO P)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación exterior protegida por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Talla universal única",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Capuz: PVC recubierto de alta visibilidad, soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Visor panorámico de PVC con tratamiento antivaho",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Semimáscara interior: silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Collar: PU elástico soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa: PVC antiestático <10^8 Ohm",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "ATEX: 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "otros": [
+   {
+    "v": "Protección de 15 minutos para escape; un solo uso, desechar tras el uso",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Solo para autorrescate/escape, no para trabajo normal",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa con trabillas de cinturón, anilla para pared y anillas para bandolera; precintos de inviolabilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés); el tipo de filtro es la denominación del catálogo. Norma de ensayo no indicada (la ficha del H900 ABEK 15 cita DIN 58647-7:1997, no extrapolable sin ficha propia)."
+ },
+ "117100000": {
+  "descripcion_tarifa": "Capuz: H 900 ABEK CO P",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "H 900 ABEK CO P (filtro ABEK CO P)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación exterior protegida por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Talla universal única",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Capuz: PVC recubierto de alta visibilidad, soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Visor panorámico de PVC con tratamiento antivaho",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Semimáscara interior: silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Collar: PU elástico soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa: PVC antiestático <10^8 Ohm",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "ATEX: 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "otros": [
+   {
+    "v": "Protección de 15 minutos para escape; un solo uso, desechar tras el uso",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Solo para autorrescate/escape, no para trabajo normal",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa con trabillas de cinturón, anilla para pared y anillas para bandolera; precintos de inviolabilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés); el tipo de filtro es la denominación del catálogo. Norma de ensayo no indicada (la ficha del H900 ABEK 15 cita DIN 58647-7:1997, no extrapolable sin ficha propia)."
+ },
+ "117250000": {
+  "descripcion_tarifa": "Capuz: H 900 A2B2E2K2 P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "H 900 A2B2E2K2P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación exterior protegida por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Talla universal única",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Capuz: PVC recubierto de alta visibilidad, soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Visor panorámico de PVC con tratamiento antivaho",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Semimáscara interior: silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Collar: PU elástico soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa: PVC antiestático <10^8 Ohm",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "ATEX: 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "otros": [
+   {
+    "v": "Protección de 15 minutos para escape; un solo uso, desechar tras el uso",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Solo para autorrescate/escape, no para trabajo normal",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa con trabillas de cinturón, anilla para pared y anillas para bandolera; precintos de inviolabilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés); el tipo de filtro es la denominación del catálogo. Norma de ensayo no indicada (la ficha del H900 ABEK 15 cita DIN 58647-7:1997, no extrapolable sin ficha propia)."
+ },
+ "117260000": {
+  "descripcion_tarifa": "Capuz: H 900 A2B2E2K2 Hg P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "H 900 A2B2E2K2HgP3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación exterior protegida por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Talla universal única",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Capuz: PVC recubierto de alta visibilidad, soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Visor panorámico de PVC con tratamiento antivaho",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Semimáscara interior: silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Collar: PU elástico soldado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa: PVC antiestático <10^8 Ohm",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: 1G Ex h IIC T6 Ga (zona 0, gas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "ATEX: 1D Ex h IIIC T85°C Da (zona 20, polvo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   }
+  ],
+  "otros": [
+   {
+    "v": "Protección de 15 minutos para escape; un solo uso, desechar tras el uso",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Solo para autorrescate/escape, no para trabajo normal",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 38
+   },
+   {
+    "v": "Bolsa con trabillas de cinturón, anilla para pared y anillas para bandolera; precintos de inviolabilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 39
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés); el tipo de filtro es la denominación del catálogo. Norma de ensayo no indicada (la ficha del H900 ABEK 15 cita DIN 58647-7:1997, no extrapolable sin ficha propia)."
+ },
+ "615300000": {
+  "descripcion_tarifa": "CAJA M900",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Estuche de polipropileno de alta visibilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 37
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Junta tórica y etiqueta precinto que aseguran estanqueidad; protege de agentes atmosféricos y golpes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 37
+   },
+   {
+    "v": "Presilla de cinturón de 50 mm y clip integrado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 37
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio; descripción del estuche en el catálogo Spasciani 2024 (inglés)."
+ },
+ "779990000": {
+  "descripcion_tarifa": "BANDOLERA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio sin ficha."
+ },
+ "911020000": {
+  "descripcion_tarifa": "CINTURON",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio sin ficha."
+ },
+ "403010000": {
+  "descripcion_tarifa": "EQUIPO DE ESCAPE SK 1203 15' AUTON.",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "403010000_SK_1203_es_1",
+   "SK1203_Guia_tecnica_cliente",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 1146:2005",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "ISO 23269-1:2008",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "EN 12021 (calidad del aire de carga)",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   }
+  ],
+  "clase": [
+   {
+    "v": "Equipo de clase 15 minutos según EN 1146:2005",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "EEBD autónomo de circuito abierto de aire comprimido con capuz, flujo continuo",
+    "f": "403010000_SK_1203_es_1",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula del capuz que se abre hacia fuera al final del suministro de aire",
+    "f": "403010000_SK_1203_es_1",
+    "p": 1
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Capuz de talla universal",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Capuz: algodón recubierto de PVC",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Pantalla panorámica: PVC transparente",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Collar: PU",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Mascarilla interna: silicona",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Bolsa: tejido recubierto de PVC antiestático",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Válvula/reductor: aleación de latón prensado y cromado",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Botella: acero",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "6 kg aprox. completo con botella cargada",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Botella conectada directamente a la válvula/reductor con manómetro",
+    "f": "403010000_SK_1203_es_1",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento EPI (UE) 2016/425",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "MED 2014/90/UE",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "PED 2014/68/UE",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "ATEX voluntaria 2014/34/UE: II 1G Ex h IIB T6 Ga (zona 0)",
+    "f": "403010000_SK_1203_es_1",
+    "p": 1
+   },
+   {
+    "v": "ATEX: II 1D Ex h IIIC T85 C Da (zona 20)",
+    "f": "403010000_SK_1203_es_1",
+    "p": 1
+   },
+   {
+    "v": "Marcado CE, organismo notificado 0426",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   }
+  ],
+  "otros": [
+   {
+    "v": "Botella 2 l / 300 bar; reserva de aire 550 N litros",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Flujo suministrado: 35 l/min promedio; más de 15 minutos",
+    "f": "403010000_SK_1203_es_1",
+    "p": 1
+   },
+   {
+    "v": "Activación automática al extraer el capuz de la bolsa",
+    "f": "403010000_SK_1203_es_1",
+    "p": 1
+   },
+   {
+    "v": "Manómetro visible por ventana lateral de la bolsa; precintos de inviolabilidad",
+    "f": "403010000_SK_1203_es_1",
+    "p": 1
+   },
+   {
+    "v": "Almacenaje: -20 a +50 °C, HR <80 %",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Dimensiones: 500 x 240 x 200 mm",
+    "f": "403010000_SK_1203_es_1",
+    "p": 2
+   },
+   {
+    "v": "Temperatura de uso: -15 a +60 °C",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Tiempo de colocación <15 s",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Bolsa antiestática <10^8 Ω",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "ATEX: no apto para gases del grupo IIC ni minería subterránea",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   }
+  ],
+  "no_consta": [],
+  "aviso": "Ficha Spasciani en español. El organismo notificado 0426, la temperatura de uso, el tiempo de colocación y la talla salen de la Guía técnica SIBOL (documento comercial propio, no del fabricante). Peso: ficha 6 kg; guía «>5 kg»."
+ },
+ "40301000C": {
+  "descripcion_tarifa": "EQUIPO ESCAPE SK 1203 C Composite",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SK1203_Guia_tecnica_cliente",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 1146:2005",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   },
+   {
+    "v": "ISO 23269-1:2008",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   },
+   {
+    "v": "EN 12021 (calidad del aire de carga)",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase 15 según EN 1146",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 11
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Capuz de talla universal",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Botella de composite (gris y negra)",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 11
+   },
+   {
+    "v": "Capuz: tejido laminado de PVC",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Visor: PVC transparente",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Collar: PU",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Mascarilla interna: silicona",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Válvula reductora: latón estampado y cromado",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   }
+  ],
+  "peso": [
+   {
+    "v": "≈4 kg con la botella cargada",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 11
+   },
+   {
+    "v": "4 kg aprox. con botella de composite cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 56
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento EPI (UE) 2016/425",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   },
+   {
+    "v": "MED 2014/90/UE",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   },
+   {
+    "v": "PED 2014/68/UE",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   },
+   {
+    "v": "ATEX 2014/34/UE: II 1G Ex h IIB T6 Ga / II 1D Ex h IIIC T85 °C Da",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   },
+   {
+    "v": "Marcado CE, organismo notificado 0426",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 10
+   }
+  ],
+  "otros": [
+   {
+    "v": "Botella 2 l / 300 bar; reserva 550 NL; caudal ≈35 l/min constante",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Dimensiones: 500 x 240 x 200 mm",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Almacenamiento -20/+50 °C; uso -15/+60 °C",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   },
+   {
+    "v": "Tiempo de colocación <15 s",
+    "f": "SK1203_Guia_tecnica_cliente",
+    "p": 7
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "conexion"
+  ],
+  "aviso": "No hay ficha del fabricante con este código: datos de la Guía técnica SIBOL (documento comercial propio, dice que solo cambia la botella) y del catálogo Spasciani 2024 (inglés)."
+ },
+ "403030000": {
+  "descripcion_tarifa": "FUGE TR 2002 BN CL3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Equipo de escape (EEBD) con máscara TR 2002 BN CL3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de demanda automática",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 BN CL3: semimáscara interior TPE, visor panorámico de policarbonato resistente a rayado y disolventes, atalaje de 5 brazos y cuerpo exterior EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Válvula de demanda automática con carcasa de nylon reforzado con fibra de vidrio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Reductor de latón niquelado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Botella de acero",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "peso": [
+   {
+    "v": "6,5 kg aprox. con botella de acero cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "EEBD que suministra aire a demanda durante un mínimo garantizado de 15 minutos con botella 2 l / 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Activación con la primera inspiración",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Uso por operadores especializados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés): sin norma ni certificación declaradas para FUGE (las MED/PED/ATEX del catálogo se refieren al SK)."
+ },
+ "403050000": {
+  "descripcion_tarifa": "FUGE RESCUE TR 2002 BN CL3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Equipo de escape (EEBD) con máscara TR 2002 BN CL3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de demanda automática",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 BN CL3: semimáscara interior TPE, visor panorámico de policarbonato resistente a rayado y disolventes, atalaje de 5 brazos y cuerpo exterior EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Válvula de demanda automática con carcasa de nylon reforzado con fibra de vidrio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Reductor de latón niquelado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Botella de acero",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "peso": [
+   {
+    "v": "6,7 kg aprox. con botella de acero cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "EEBD que suministra aire a demanda durante un mínimo garantizado de 15 minutos con botella 2 l / 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Activación con la primera inspiración",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Uso por operadores especializados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Arnés de muslo que sujeta la botella; libertad de movimiento en espacios estrechos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   },
+   {
+    "v": "Alarma acústica AIS integrada en la válvula de demanda",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés): sin norma ni certificación declaradas para FUGE (las MED/PED/ATEX del catálogo se refieren al SK)."
+ },
+ "40302EC00": {
+  "descripcion_tarifa": "FUGE TAIL TR 2002 BN CL3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Equipo de escape (EEBD) con máscara TR 2002 BN CL3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de demanda automática",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 BN CL3: semimáscara interior TPE, visor panorámico de policarbonato resistente a rayado y disolventes, atalaje de 5 brazos y cuerpo exterior EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Válvula de demanda automática con carcasa de nylon reforzado con fibra de vidrio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Reductor de latón niquelado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Botella de acero",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "peso": [
+   {
+    "v": "7,1 kg aprox. con botella de acero cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "EEBD que suministra aire a demanda durante un mínimo garantizado de 15 minutos con botella 2 l / 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Activación con la primera inspiración",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Uso por operadores especializados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Válvula de 3 vías con conmutación automática a la botella si se corta la línea de aire; uso como respaldo de equipos de línea durante todo el turno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   },
+   {
+    "v": "Alarma integrada en la válvula de demanda al pasar a botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 61
+   },
+   {
+    "v": "Arnés de muslo que sujeta la botella; libertad de movimiento en espacios estrechos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   },
+   {
+    "v": "Alarma acústica AIS integrada en la válvula de demanda",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés): sin norma ni certificación declaradas para FUGE (las MED/PED/ATEX del catálogo se refieren al SK). Código distinto: el catálogo lista FUGE Tail como 403020000."
+ },
+ "40303000C": {
+  "descripcion_tarifa": "FUGE C TR 2002 BN CL3 Composite",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Equipo de escape (EEBD) con máscara TR 2002 BN CL3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de demanda automática",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 BN CL3: semimáscara interior TPE, visor panorámico de policarbonato resistente a rayado y disolventes, atalaje de 5 brazos y cuerpo exterior EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Válvula de demanda automática con carcasa de nylon reforzado con fibra de vidrio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Reductor de latón niquelado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Botella de composite",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "peso": [
+   {
+    "v": "4,2 kg con botella de composite cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "EEBD que suministra aire a demanda durante un mínimo garantizado de 15 minutos con botella 2 l / 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Activación con la primera inspiración",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Uso por operadores especializados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés): sin norma ni certificación declaradas para FUGE (las MED/PED/ATEX del catálogo se refieren al SK)."
+ },
+ "40305000C": {
+  "descripcion_tarifa": "FUGE RESCUE C TR 2002 BN CL3 Composite",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Equipo de escape (EEBD) con máscara TR 2002 BN CL3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de demanda automática",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 BN CL3: semimáscara interior TPE, visor panorámico de policarbonato resistente a rayado y disolventes, atalaje de 5 brazos y cuerpo exterior EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Válvula de demanda automática con carcasa de nylon reforzado con fibra de vidrio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Reductor de latón niquelado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Botella de composite",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "peso": [
+   {
+    "v": "4,4 kg con botella de composite cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "EEBD que suministra aire a demanda durante un mínimo garantizado de 15 minutos con botella 2 l / 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Activación con la primera inspiración",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Uso por operadores especializados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Arnés de muslo que sujeta la botella; libertad de movimiento en espacios estrechos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   },
+   {
+    "v": "Alarma acústica AIS integrada en la válvula de demanda",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés): sin norma ni certificación declaradas para FUGE (las MED/PED/ATEX del catálogo se refieren al SK)."
+ },
+ "40302EC0C": {
+  "descripcion_tarifa": "FUGE TAIL C TR 2002 BN CL3 Composite",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Equipo de escape (EEBD) con máscara TR 2002 BN CL3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de demanda automática",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 BN CL3: semimáscara interior TPE, visor panorámico de policarbonato resistente a rayado y disolventes, atalaje de 5 brazos y cuerpo exterior EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Válvula de demanda automática con carcasa de nylon reforzado con fibra de vidrio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Reductor de latón niquelado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Botella de composite",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "peso": [
+   {
+    "v": "4,8 kg con botella de composite cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "EEBD que suministra aire a demanda durante un mínimo garantizado de 15 minutos con botella 2 l / 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Activación con la primera inspiración",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Uso por operadores especializados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 59
+   },
+   {
+    "v": "Válvula de 3 vías con conmutación automática a la botella si se corta la línea de aire; uso como respaldo de equipos de línea durante todo el turno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   },
+   {
+    "v": "Alarma integrada en la válvula de demanda al pasar a botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 61
+   },
+   {
+    "v": "Arnés de muslo que sujeta la botella; libertad de movimiento en espacios estrechos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   },
+   {
+    "v": "Alarma acústica AIS integrada en la válvula de demanda",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 60
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés): sin norma ni certificación declaradas para FUGE (las MED/PED/ATEX del catálogo se refieren al SK). Código distinto: el catálogo lista FUGE Tail C como 40302000C."
+ },
+ "911260000": {
+  "descripcion_tarifa": "SK - CAPUZ",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "156430000": {
+  "descripcion_tarifa": "SK - TUBO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "9328400SB": {
+  "descripcion_tarifa": "SK - REDUCTOR CON MANOMETRO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "156760000": {
+  "descripcion_tarifa": "SK - BOLSA DE ALMACENAMIENTO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "780050000": {
+  "descripcion_tarifa": "FUGE - SOPORTE INTERIOR",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "780050100": {
+  "descripcion_tarifa": "SK - SOPORTE INTERIOR REDUCTOR",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "780050200": {
+  "descripcion_tarifa": "SK - SOPORTE INTERIOR BOTELLA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "780050400": {
+  "descripcion_tarifa": "SK - SOPORTE INTERIOR BOTELLA ACERO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "780050300": {
+  "descripcion_tarifa": "SK - SOPORTE INTERIOR BOTELLA COMPOSITE",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "156770000": {
+  "descripcion_tarifa": "FUGE - BOLSA DE ALMACENAMIENTO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "113010000": {
+  "descripcion_tarifa": "TR 2002 BN MASCARA COMPLETA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "TR 2002 BN CL3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Semimáscara interior TPE; visor panorámico de policarbonato resistente a rayado y disolventes; atalaje de 5 brazos y cuerpo EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 58
+   },
+   {
+    "v": "Visor panorámico y cuerpo facial con doble borde de estanqueidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conector rápido de bayoneta BN según DIN 58600 para equipos Spasciani con válvula de demanda BN",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   },
+   {
+    "v": "Rosca estándar EN 148-1 para filtros",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Máscara multiuso: pasa automáticamente de presión negativa a positiva (dispositivo patentado)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés), sin norma declarada para la máscara. El catálogo la lista como 11301000 (p. 68). Las fichas TR 2002 CL2/CL3/S existentes son versiones de rosca EN 148-1, no la BN."
+ },
+ "157930100": {
+  "descripcion_tarifa": "FUGE/FUGE RESCUE - REGULADOR MK2 BN",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "157920100": {
+  "descripcion_tarifa": "FUGE TAIL - REGULADOR MK2 BN",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "9324300EC": {
+  "descripcion_tarifa": "FUGE TAIL - VALVULA AUTOMATICA DE 3 VIAS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "9330000SB": {
+  "descripcion_tarifa": "FUGE - REDUCTOR CON MANOMETRO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "921120100": {
+  "descripcion_tarifa": "SK/FUGE - BOTELLA 2 l 300 BAR",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha."
+ },
+ "92222E00C": {
+  "descripcion_tarifa": "SK/FUGE - BOTELLA 2 l 300 BAR COMPOSITE",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha. Ojo: el Catálogo-Tarifa 2026 SIBOL (p. 13) lista esta botella como 92122010C."
+ },
+ "WSB14250027": {
+  "descripcion_tarifa": "HEAD 30. Equipo de escape 30MIN",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "HEAD_F_ES",
+   "Semmco_HEAD_datasheets_ita_IT"
+  ],
+  "normas": [
+   {
+    "v": "EN 13794",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "DIN 58639",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "DIN 58652-1",
+    "f": "HEAD_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Equipo de escape de oxígeno químico (KO2) de circuito cerrado; tiempo de funcionamiento 30 minutos según EN 13794",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de sobrepresión en la parte trasera del capuz y válvula de alivio de presión",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Sello de cuello de látex y máscara buconasal moldeada",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico en el capuz",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Generador de KO2 (superóxido de potasio)",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Ligero: 1,6 kg",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "2,4 kg con bandolera/estuche",
+    "f": "HEAD_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Marcado CE; Reglamento EPI (UE) 2016/425",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Marcado UKCA",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Inicio automático: suministro instantáneo de O2 (vela de arranque)",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin mantenimiento hasta 12 años, con inspección/validación a los 6 y 9 años",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Alarma visual y acústica de 3 etapas (inicio, 66 % de la duración, fin)",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "No requiere prueba de ajuste facial",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin cilindro: indicado para espacios confinados",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Indicador de integridad del almacenamiento en el contenedor sellado",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Bandolera/estuche naranja de 330 x 190 x 140 mm",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Bolsa respiratoria 6 l; CO2 en gas inhalado <3 % vol.",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   },
+   {
+    "v": "Temperatura de almacenamiento -20 a +50 °C; de uso -6 a +50 °C",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha SIBOL en español sin tabla técnica por modelo; tiempos por modelo, bolsa, CO2, temperaturas, válvulas y UKCA salen de la hoja Semmco en italiano. Contiene látex (sello de cuello)."
+ },
+ "WSB14250011": {
+  "descripcion_tarifa": "HEAD 15. Equipo de escape 15MIN",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "HEAD_F_ES",
+   "Semmco_HEAD_datasheets_ita_IT"
+  ],
+  "normas": [
+   {
+    "v": "EN 13794",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "DIN 58639",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "DIN 58652-1",
+    "f": "HEAD_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Equipo de escape de oxígeno químico (KO2) de circuito cerrado; tiempo de funcionamiento 15 minutos según EN 13794",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de sobrepresión en la parte trasera del capuz y válvula de alivio de presión",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Sello de cuello de látex y máscara buconasal moldeada",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico en el capuz",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Generador de KO2 (superóxido de potasio)",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Ligero: 1,6 kg",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "2,4 kg con bandolera/estuche",
+    "f": "HEAD_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Marcado CE; Reglamento EPI (UE) 2016/425",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Marcado UKCA",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Inicio automático: suministro instantáneo de O2 (vela de arranque)",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin mantenimiento hasta 12 años, con inspección/validación a los 6 y 9 años",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Alarma visual y acústica de 3 etapas (inicio, 66 % de la duración, fin)",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "No requiere prueba de ajuste facial",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin cilindro: indicado para espacios confinados",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Indicador de integridad del almacenamiento en el contenedor sellado",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Bandolera/estuche naranja de 330 x 190 x 140 mm",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Bolsa respiratoria 6 l; CO2 en gas inhalado <3 % vol.",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   },
+   {
+    "v": "Temperatura de almacenamiento -20 a +50 °C; de uso -6 a +50 °C",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha SIBOL en español sin tabla técnica por modelo; tiempos por modelo, bolsa, CO2, temperaturas, válvulas y UKCA salen de la hoja Semmco en italiano. Contiene látex (sello de cuello)."
+ },
+ "WSB14250012": {
+  "descripcion_tarifa": "HEAD 10. Equipo de escape 10MIN",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "HEAD_F_ES",
+   "Semmco_HEAD_datasheets_ita_IT"
+  ],
+  "normas": [
+   {
+    "v": "EN 13794",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "DIN 58639",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "DIN 58652-1",
+    "f": "HEAD_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Equipo de escape de oxígeno químico (KO2) de circuito cerrado; tiempo de funcionamiento 10 minutos según EN 13794",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de sobrepresión en la parte trasera del capuz y válvula de alivio de presión",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Sello de cuello de látex y máscara buconasal moldeada",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico en el capuz",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Generador de KO2 (superóxido de potasio)",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Ligero: 1,6 kg",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "2,4 kg con bandolera/estuche",
+    "f": "HEAD_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Marcado CE; Reglamento EPI (UE) 2016/425",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Marcado UKCA",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Inicio automático: suministro instantáneo de O2 (vela de arranque)",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin mantenimiento hasta 12 años, con inspección/validación a los 6 y 9 años",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Alarma visual y acústica de 3 etapas (inicio, 66 % de la duración, fin)",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "No requiere prueba de ajuste facial",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin cilindro: indicado para espacios confinados",
+    "f": "HEAD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Indicador de integridad del almacenamiento en el contenedor sellado",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Bandolera/estuche naranja de 330 x 190 x 140 mm",
+    "f": "HEAD_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Bolsa respiratoria 6 l; CO2 en gas inhalado <3 % vol.",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   },
+   {
+    "v": "Temperatura de almacenamiento -20 a +50 °C; de uso -6 a +50 °C",
+    "f": "Semmco_HEAD_datasheets_ita_IT",
+    "p": 3
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha SIBOL en español sin tabla técnica por modelo; tiempos por modelo, bolsa, CO2, temperaturas, válvulas y UKCA salen de la hoja Semmco en italiano. Contiene látex (sello de cuello)."
+ },
+ "WSB14250017": {
+  "descripcion_tarifa": "HEAD. Equipo de escape DEMO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Equipo de demostración/formación sin ficha propia (la hoja Semmco en italiano solo cita un «Set formativo HEAD» 802.000.15)."
+ },
+ "WSB14250028": {
+  "descripcion_tarifa": "EEBD 15 MARINA. Equipo de escape 15 MIN",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "ISO 23269-1:2008",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Tiempo de funcionamiento 15 minutos según ISO 23269-1:2008",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de alivio de presión",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara con clip nasal y pieza bucal; correa para el cuello",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Bolsa de respiración de alta visibilidad; protector facial transparente",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Generador de oxígeno KO2 y vela de clorato",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "1,3 kg sin caja; 2 kg con caja",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Aprobación MED (timón), CE y UKCA",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Rebreather de oxígeno de circuito cerrado (KO2)",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin mantenimiento hasta 15 años (inspecciones visuales recomendadas)",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Volumen bolsa 6 l; CO2 inhalado <3 %",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Temperatura almacenamiento -20 a +60 °C; en uso -6 a +50 °C",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Dimensiones de la caja: 210 x 230 x 100 mm",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "No requiere prueba de ajuste facial",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Estuche rígido sellado con indicador de humedad (azul válido / rosa no)",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 3
+   },
+   {
+    "v": "Temperatura del gas inhalado a 35 l/min <50° (ISO 23269-1)",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Cabe en los bastidores EEBD existentes a bordo",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha SIBOL en español compartida con el EEBD 20 Industrial."
+ },
+ "WSB14250029": {
+  "descripcion_tarifa": "EEBD 20 INDUSTRIAL. Equipo de escape 20 MIN",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 13794:2002",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Tiempo de funcionamiento 20 minutos según EN 13794; 60 minutos en reposo según EN 13794:2002",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de alivio de presión",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara con clip nasal y pieza bucal; correa para el cuello",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Bolsa de respiración de alta visibilidad; protector facial transparente",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Generador de oxígeno KO2 y vela de clorato",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "1,3 kg sin caja; 2 kg con caja",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Aprobación CE y UKCA",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Rebreather de oxígeno de circuito cerrado (KO2)",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin mantenimiento hasta 15 años (inspecciones visuales recomendadas)",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Volumen bolsa 6 l; CO2 inhalado <3 %",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Temperatura almacenamiento -20 a +60 °C; en uso -6 a +50 °C",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Dimensiones de la caja: 210 x 230 x 100 mm",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "No requiere prueba de ajuste facial",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Estuche rígido sellado con indicador de humedad (azul válido / rosa no)",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 3
+   },
+   {
+    "v": "Temperatura del gas inhalado a 35 l/min <60° (EN 13794)",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Clip para cinturón en aplicaciones industriales",
+    "f": "SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha SIBOL en español compartida con el EEBD 15 Marina. El Catálogo-Tarifa 2026 lo nombra «EEBD 15 INDUSTRIAL» pero con 20 MIN."
+ },
+ "WSB14250040": {
+  "descripcion_tarifa": "HEAD 15. Equipo de Rescate & Trabajos Especiales 15 MIN",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "HEAD_15_RPE_CSRE_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 13794",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   },
+   {
+    "v": "DIN 58639",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   },
+   {
+    "v": "DIN 58652-1",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   }
+  ],
+  "clase": [
+   {
+    "v": "Equipo autónomo de oxígeno (KO2) de corta duración tipo rebreather; tiempo operativo 15 minutos según EN 13794",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de sobrepresión en la parte trasera del capuz y válvula de alivio de presión",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Mascarilla buconasal integral y sello de látex en el cuello",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Visera panorámica; capuz",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Generador de superóxido de potasio (KO2) y vela iniciadora de clorato",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "Sin funda: 1,6 kg aprox.; con funda: 3 kg aprox.",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   },
+   {
+    "v": "1,6 kg (2,4 kg con estuche de transporte)",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Marcas CE y UKCA; Reglamento EPI (UE) 2016/425",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   }
+  ],
+  "otros": [
+   {
+    "v": "Uso en rescate/trabajo (prisiones, centros de detención) con humo, contaminación tóxica o deficiencia de oxígeno; mayor frecuencia respiratoria",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Volumen bolsa respiratoria 8 l; resistencia inspiratoria/espiratoria a 50 l/min -5 a +7 mbar; CO2 inhalado <2 % vol.",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   },
+   {
+    "v": "Temperatura almacenamiento -30 a +60 °C; operativa -6 a +50 °C",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   },
+   {
+    "v": "Dimensiones de la funda: 335 x 300 x 165 mm",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 3
+   },
+   {
+    "v": "Sin mantenimiento 12 años; revalidación a los 6 y 9 años",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Alarma acústica y visual de 3 etapas",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 2
+   },
+   {
+    "v": "No requiere prueba de ajuste facial; sin boquilla, permite comunicación",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Contiene KO2: transporte como mercancía peligrosa (carretera, ferrocarril o avión)",
+    "f": "HEAD_15_RPE_CSRE_F_ES",
+    "p": 4
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha SIBOL en español del HEAD15 RPE/CSRE (código fabricante 802.001.20). Contradicción de peso con funda: p. 2 dice 2,4 kg, p. 3 dice 3 kg. Existe una hoja Semmco antigua del «HEAD15 Working/Rescue Set» (802.001.06, EN 13794/EN 145/EN 1146, Directiva 89/686/CEE) que no se ha usado. Contiene látex (sello de cuello)."
+ },
+ "WSB14250019": {
+  "descripcion_tarifa": "Revisión Año 6. Equipo Oxigeno Quimico.",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio de revisión."
+ },
+ "WSB14250020": {
+  "descripcion_tarifa": "Revisión Año 9. Equipo Oxigeno Quimico.",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio de revisión."
+ },
+ "169050000": {
+  "descripcion_tarifa": "ARAC MINI",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Instrumento para comprobar en campo máscaras y equipos de respiración",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 103
+   },
+   {
+    "v": "Maletín pequeño y transportable; totalmente analógico, sin electricidad ni aire comprimido",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 103
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés)."
+ },
+ "169040000": {
+  "descripcion_tarifa": "ARAC MINI PLUS",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Instrumento para comprobar en campo máscaras y equipos de respiración",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 103
+   },
+   {
+    "v": "Maletín pequeño y transportable; totalmente analógico, sin electricidad ni aire comprimido",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 103
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés)."
+ },
+ "180600000": {
+  "descripcion_tarifa": "ARAC 2.5 D PRUEBAS EQUIPOS AUTONOMOS (PRUEBA DINAMICA)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Banco de pruebas para dispositivos de protección respiratoria, con cabeza rígida e hinchable y rutinas automáticas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 104
+   },
+   {
+    "v": "PC integrado con pantalla táctil; admite ratón, teclado y lector de código de barras; base de datos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 104
+   },
+   {
+    "v": "Conexión a internet para asistencia remota y actualización de software",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 104
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo catálogo Spasciani 2024 (inglés). El catálogo no menciona la «prueba dinámica» (D) de la tarifa."
+ },
+ "169090000": {
+  "descripcion_tarifa": "KIT FIT TEST CUALITATIVO NOVEDAD",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Fit_Test_Qualitativo_ita"
+  ],
+  "normas": [
+   {
+    "v": "EN 529:2005",
+    "f": "Fit_Test_Qualitativo_ita",
+    "p": 1
+   },
+   {
+    "v": "OSHA 1910.134 (f)",
+    "f": "Fit_Test_Qualitativo_ita",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Fit test cualitativo (pasa/no pasa) por sabor del agente de prueba",
+    "f": "Fit_Test_Qualitativo_ita",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Kit: 1 capucha de prueba, 2 nebulizadores, solución A de sensibilidad, solución B de fit test, instrucciones",
+    "f": "Fit_Test_Qualitativo_ita",
+    "p": 1
+   },
+   {
+    "v": "Agente: sacarina sódica tetrahidrato CAS 82385-42-0",
+    "f": "Fit_Test_Qualitativo_ita",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Válido para mascarillas EN 149 (cualquier clase) y semimáscaras EN 140 con filtro EN 143 o EN 14387",
+    "f": "Fit_Test_Qualitativo_ita",
+    "p": 1
+   },
+   {
+    "v": "No apto para máscaras completas EN 136",
+    "f": "Fit_Test_Qualitativo_ita",
+    "p": 1
+   },
+   {
+    "v": "Referencias: HSE 282/28 (Reino Unido); D. Lgs. 81/2008 (Italia)",
+    "f": "Fit_Test_Qualitativo_ita",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en inglés (el nombre del archivo dice «ita»), Rev. 05-2020."
+ },
+ "160070000": {
+  "descripcion_tarifa": "KIT PARA MANTENIMIENTO EQUIPOS RN",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio de equipo de test sin ficha."
+ },
+ "169120000": {
+  "descripcion_tarifa": "KIT TEST DE MASCARA TR 82 A",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio de equipo de test sin ficha."
+ },
+ "169150000": {
+  "descripcion_tarifa": "KIT TEST DE MASCARA TR 82 40x1/7\"",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio de equipo de test sin ficha."
+ },
+ "16910A000": {
+  "descripcion_tarifa": "KIT PARA TEST DE MASCARA TR 2002 A",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio de equipo de test sin ficha."
+ },
+ "16910BN00": {
+  "descripcion_tarifa": "KIT PARA TEST DE MASCARA TR 2002 BN",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio de equipo de test sin ficha."
+ },
+ "16910CL00": {
+  "descripcion_tarifa": "KIT PARA TEST DE MASCARA TR 2002 EN 148-1",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio de equipo de test sin ficha."
+ },
+ "169130000": {
+  "descripcion_tarifa": "KIT ADAPTADOR RR SPASCIANI - CONECTOR RR EURO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio de equipo de test sin ficha."
+ },
+ "1691400EC": {
+  "descripcion_tarifa": "KIT TEST REGULADOR PARA T1",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio de equipo de test sin ficha."
+ },
+ "159600000": {
+  "descripcion_tarifa": "PRUEBA Y MANTENIMIENTO ARAC TEST",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "159020000": {
+  "descripcion_tarifa": "LIMPIEZA Y CONTROL DE LA MASCARA",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "159100000": {
+  "descripcion_tarifa": "PRUEBA REGULADOR",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "159110000": {
+  "descripcion_tarifa": "PRUEBA REDUCTOR DE PRESION",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "159200000": {
+  "descripcion_tarifa": "6º AÑO REVISION DEL REDUCTOR DE PRESION",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "159090000": {
+  "descripcion_tarifa": "PRUEBA SK/FUGE",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "159300000": {
+  "descripcion_tarifa": "REVISION Y CERTIFICADO ERA",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "159040000": {
+  "descripcion_tarifa": "CARGA AIRE DE LA BOTELLA",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "159120000": {
+  "descripcion_tarifa": "VALOR DE LA MANO DE OBRA POR HORA PARA MANTENIMIENTO",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "WSB14570001": {
+  "descripcion_tarifa": "TETRA 4 gases: CH4 - H2S - CO - O2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "TETRA4_F_ES",
+   "T4_es_ES"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Monitor personal de 4 gases: CO, H2S, gases inflamables y O2",
+    "f": "TETRA4_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Rangos: O2 0-30 % vol. (res. 0,1 %); inflamables 0-100 % LEL (1 %); H2S 0-100 ppm (1 ppm); CO 0-1000 ppm (1 ppm)",
+    "f": "T4_es_ES",
+    "p": 3
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [
+   {
+    "v": "282 g",
+    "f": "T4_es_ES",
+    "p": 4
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "ATEX: Ex db ia IIC T4 Gb -20 °C ≤ Ta ≤ +55 °C",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "IECEx: Ex d ia IIC T4 Gb Tamb -20 °C a +55 °C",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "UL Clase 1 Div. 1 grupos A, B, C, D (solo seguridad intrínseca)",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "INMETRO: Ex db ia IIC T4 Gb",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "MED Directiva 2014/90/UE",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "CEM Directiva 2014/30/UE",
+    "f": "T4_es_ES",
+    "p": 4
+   }
+  ],
+  "otros": [
+   {
+    "v": "IP65 e IP67 (ensayo independiente)",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "Caídas desde 4 m sobre hormigón",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "Tamaño: 135 x 80 x 35 mm",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "Alarmas: acústica 95 dB, vibración, LED rojos y azules",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "Batería ion-litio: hasta 18 h; recarga 5,5 h",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "Temperatura de funcionamiento -20 a +55 °C (sensores O2 y tóxicos no continuos >50 °C); humedad 10-95 % HR sin condensación",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "Registro: 130 h de datos a 10 s; 3500 eventos",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "Función de reanudación de TWA; indicador de seguridad positiva (semáforo)",
+    "f": "T4_es_ES",
+    "p": 2
+   },
+   {
+    "v": "Pantalla retroiluminada con volteo 180°; un solo botón",
+    "f": "T4_es_ES",
+    "p": 4
+   },
+   {
+    "v": "Accesorios: clip y placa de calibración incluidos; cargadores, estación I-Test por separado",
+    "f": "T4_es_ES",
+    "p": 4
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha SIBOL TETRA4_F_ES solo trae la descripción (resto en imagen); los datos técnicos salen del folleto Crowcon T4 en español (sin P/N; © 2019). El folleto tiene variantes (CO normal o inmune a H2); la tarifa no dice cuál."
+ },
+ "WSB14550000": {
+  "descripcion_tarifa": "Servicio de calibración general",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "WSB14550020": {
+  "descripcion_tarifa": "Calibración + Cambio sensor O2 T4. Cada 2 Años",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "WSB14550021": {
+  "descripcion_tarifa": "Calibración + Cambio sensor CO T4. Cada 3 Años",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "WSB14550022": {
+  "descripcion_tarifa": "Calibración + Cambio sensor H2S T4.Cada 3 Años",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ },
+ "WSB14550023": {
+  "descripcion_tarifa": "Calibración + Cambio sensor CH4 LEL T4. Cada 5 Años",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Servicio/mantenimiento."
+ }
+}

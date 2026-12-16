@@ -1,0 +1,54 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ESP/RP3001_CE_F_ESP.pdf
+# Tipo: ficha
+
+=== página 1 ===
+RP3001 Series
+Tapón Cordón Reutilizable
+
+
+
+
+TAPÓN
+ REUTILIZABLE
+
+ Tres bridas de goma flexibles
+forman un sello seguro
+Tapones reutilizables que pueden lavarse
+con agua y jabón
+
+
+
+
+ Especificaciones Generales
+ Clasificación de reducción de ruido (NRR): 25dB
+ Calificación de un solo número (SNR): 30dB
+ Estilo de protección auditiva: enchufe con cordón
+ Reutilizable: sí
+ Metales detectables: no
+ Tamaño: talla única
+ Color del enchufe: naranja de alta visibilidad
+ Dimensión del enchufe: 1,5 x 2,8 cm
+ Color del cordón: lima de alta visibilidad
+ Longitud del cordón: 70 cm
+
+
+
+ Materiales
+ Tapón: caucho termoplástico (TPR)
+ Cordón: nailon
+
+
+
+ Directrices de producto
+El nivel de ruido que ingresa al oído de una persona, cuando se usa protección auditiva según las instrucciones, se
+aproxima a la diferencia entre el nivel ambiental ponderado A y el NRR.
+Ejemplo: 1. El nivel de ruido ambiental en el oído es de 92 dB(A).
+2. La NRR es de 32 decibeles (dB).
+3. El nivel de ruido que entra al oído es aproximadamente igual a 60 dB(A).
+PRECAUCIÓN: Para entornos ruidosos dominados por frecuencias inferiores a 500 Hz, se debe utilizar el nivel de ruido
+ambiental ponderado C. Un ajuste inadecuado de este dispositivo reducirá su eficacia en caso de ruido continuo. Los
+enchufes deben insertarse con un suave balanceo; movimiento giratorio mientras la mano opuesta abre el canal auditivo
+tirando de la parte superior de la oreja. Aunque se pueden recomendar protectores auditivos para proteger contra los
+efectos nocivos del ruido impulsivo, el índice de reducción de ruido (NRR) se basa en la atenuación del ruido y puede no
+ser un indicador preciso de la protección.
+alcanzable contra ruidos impulsivos, como disparos.

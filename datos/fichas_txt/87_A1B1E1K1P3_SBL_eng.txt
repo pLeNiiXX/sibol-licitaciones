@@ -1,0 +1,102 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ENG/87 FILTERS/87 A1B1E1K1P3_SBL_eng.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   FILTER
+   Model: 87 A1B1E1K1P3 NR COMPACTO
+   Cod.: WSB14052317
+
+Filter for organic vapors with boiling point above 65ºC, solvents, inorganic
+gases, acid gases and ammonia, with integrated prefilter against solid or
+liquid particles.
+The filter must be used in conjunction with the RESPIR II, RESPIR II 2V and
+FIT MASK 87 half mask.
+
+
+
+TECHNICAL INFORMATION
+Gas protection
+
+   Filter type       Class           Test Gas                Concentration             Test Flow          Break concentration        Duration (min)
+                                                                (ppm)                    l/min                   (ppm)             Min standard Test
+       A               1               C6H12                       1000                   15                       10                 70      > 70
+       B               1                   Cl2                     1000                   15                      0,5                 20      > 20
+                       1                   H2S                     1000                   15                       10                 40      > 40
+                       1               HCN                         1000                   15                       10                 25      > 25
+       E               1                   SO2                     1000                   15                       5                  20      > 20
+       K               1                   NH3                     1000                   15                       5                  50      > 50
+
+
+
+Penetration against particles
+  Filter type        Class           Flow Test l/min                      Aerosol              Max Pen Perm %                       Test
+                                            l/min                                                        %
+     P NR              3                     47,5                          NaCl                         0,05                       < 0,05
+                                                                        Parafine oil                    0,05                       < 0,05
+
+
+Respiratory resistance
+
+   Filter type                                               Max allowed resistance(mbar)
+    anc class
+                 Max standard (15 l/min)              Test (15 l/min)       Max standard (47,5 l/min)          Test (47,5 l/min)
+  A1B1E1K1P3                 2,2                          < 2,2                         8,2                         < 8,2
+
+
+
+
+www.spasciani.com                                                                                                                                      1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    FILTER
+    Model: 87 A1B1E1K1P3 NR COMPACT
+    Cod.: WSB14052317
+
+Limitations of use
+Do not use in environments with oxygen concentrations below 19.5%. The selection of the filter must be carried out considering the
+type of contaminant, the capacity of the filter, the leakage of the mask allowed by standard, TLV or TWA and the concentration in the
+workplace. The filter is marked as NR, which indicates that its use is limited to one work shift.
+
+Classification
+Filter in accordance with the provisions of Regulation (EU) 2016/425. Combined filter class 1 for protection against gas and class P3 NR
+for penetration against particles according to EN 14387: 2008. Identifying label coloration: brown, grey, yellow, green and white.
+
+Marking
+
+
+Material
+Body : Activated carbon interior and filter material.
+Box: ABS
+
+Storage
+Store at a temperature between -5ºC y +35ºC with a maximum relative humidity of 75%.
+
+Weight
+105 g aprox
+
+Dimensions / Packaging
+Each filter is supplied with individual packaging in a box of 8 units
+
+EXPIRATION
+The filter properly preserved in its original packaging has an expiration date of 6 years from the date of production. This date is indicated
+on the filter label and its packaging.
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI SpA does not take any responsability for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics
+of its products at any time and without any notice.
+
+www.spasciani.com                                                                                                                                                  2/2

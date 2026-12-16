@@ -1,0 +1,575 @@
+# Una línea por P/N: estado de ficha · normas · clase/marcado · fuente principal. Detalle y páginas en fichas_sibol.json
+pn	ficha	descripcion_tarifa	normas	clase	fuente
+WSB14011004	con_ficha	440 P1D FFP1	EN 149:2001 + A1:2009	FFP1 NR (no reutilizable)	440_P1D_SBL_eng
+WSB14011013	con_ficha	440 P1DV FFP1 CON VALVULA	EN 149:2001 + A1:2009	FFP1 NR (no reutilizable)	440_P1DV_SBL_eng
+WSB14011019	con_ficha	550 P2D FFP2	EN 149:2001 + A1:2009	FFP2 NR (no reutilizable)	550_P2D_SBL_eng
+WSB14011018	con_ficha	550 P2DV FFP2 CON VALVULA	EN 149:2001 + A1:2009	FFP2 NR (no reutilizable)	550_P2DV_SBL_eng
+WSB14011017	con_ficha	330 P2DVC FFP2 CON VALVULA Y CARBON. NUEVA VERSION	EN 149:2001 + A1:2009	FFP2 NR (no reutilizable)	330_P2DVC_SBL_eng
+WSB14011022	con_ficha	990P3D FFP3	EN 149:2001 + A1:2009	FFP3 NR (no reutilizable)	990_P3D_SBL_eng
+WSB14011021	con_ficha	990 P3DV FFP3 CON VALVULA	EN 149:2001 + A1:2009	FFP3 NR (no reutilizable)	990_P3DV_SBL_eng
+WSB14011020	con_ficha	330 P3DVC FFP3 CON VALVULA Y CARBON. NUEVA VERSION	EN 149:2001 + A1:2009	FFP3 NR (no reutilizable)	330_P3DVC_SBL_eng
+WSB14011006P20	con_ficha	110 P1D FFP1	EN 149:2001 + A1:2009	FFP1 NR (no reutilizable)	110_P1D_SBL_eng
+WSB14011008P20	con_ficha	110 P1DV FFP1 CON VALVULA	EN 149:2001 + A1:2009	FFP1 NR (no reutilizable)	110_P1DV_SBL_eng
+WSB14011058P20	con_ficha	110 P2D FFP2	EN 149:2001 + A1:2009	FFP2 NR (no reutilizable)	110_P2D_EMP20_SBL_eng
+WSB14011059P20	con_ficha	110 P2DV FFP2 CON VALVULA	EN 149:2001 + A1:2009	FFP2 NR (no reutilizable)	110_P2DV_EMP20_SBL_eng
+WSB14011067P20	con_ficha	150 P3D FFP3	EN 149:2001 + A1:2009	FFP3 NR (no reutilizable)	150_P3D_SBL_eng
+WSB14011057PI	con_ficha	150 P3DV FFP3 CON VALVULA	EN 149:2001 + A1:2009	FFP3 NR (no reutilizable)	150_P3DV_SBL_eng
+WSB14011019R	con_ficha	R2000 P2D FFP2	EN 149:2001 + A1:2009	FFP2 R (reutilizable)	R2000_P2D_SBL_eng
+WSB14011018R	con_ficha	R2000 P2DV FFP2 CON VALVULA	EN 149:2001 + A1:2009	FFP2 R (reutilizable)	R2000_P2DV_SBL_eng
+WSB14011021R	con_ficha	R3000 P3DV FFP3 CON VALVULA	EN 149:2001 + A1:2009	FFP3 R (reutilizable)	R3000_P3DV_SBL_eng
+WSB14051560	con_ficha	FIT MASK P87. TPE azul. Arnés a coronilla	EN 140:1998	Semimáscara doble filtro según EN 140:1998	FITMASK87_SBL_ES_01_2023
+WSB14051004	con_ficha	RESPIR II. Goma negra. Arnés estándar	EN 140:1998	Semimáscara doble filtro según EN 140:1998	RESPIR_II_SBL_esp
+WSB14051011	con_ficha	RESPIR II 2V. Goma negra. Arnés estándar. 2 Valvulas Exhalación	EN 140:1998	Semimáscara doble filtro según EN 140:1998	RESPIR_II_2V_SBL_esp
+WSB14052011	con_ficha	87 A2	EN 14387:2008	A2 (filtro de gas clase 2); A2: ciclohexano 5000 ppm, duración > 35 min (mín. norma 35)	87A2_SBL_esp
+WSB14052013	con_ficha	87 A1B1	EN 14387:2008	A1B1 (filtro combinado de gas clase 1); A1: ciclohexano 1000 ppm > 70 min; B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm)	87_A1B1_SBL_esp
+WSB14052114	con_ficha	87 A1B1E1	EN 14387:2008	A1B1E1 (filtro combinado de gas clase 1); A1: ciclohexano 1000 ppm > 70 min; B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm); E1: SO2 1000 ppm > 20 min	87_A1B1E1_SBL_esp
+WSB14052025	con_ficha	87 A1B1E1K1	EN 14387:2008	A1B1E1K1 (filtro combinado de gas clase 1); A1: ciclohexano 1000 ppm > 70 min; B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm); E1: SO2 1000 ppm > 20 min	87_A1B1E1K1_SBL_esp
+WSB14052016	con_ficha	87 P2. NUEVA VERSION	EN 143:2021	P2 (filtro de partículas); Reutilizable (supera los ensayos de EN 143:2021)	DS_87_P2_ES_2024
+WSB14052017	con_ficha	87 P3. NUEVA VERSION	EN 143:2021	P3 (filtro de partículas); Reutilizable (supera los ensayos de EN 143:2021)	DS_87_P3_ES_2024
+WSB14052311	con_ficha	87 A2P3. NUEVA VERSION	EN 14387:2021	A2P3: gas clase 2 y partículas clase P3; Reutilizable (supera los ensayos de EN 14387:2021); A2: ciclohexano 5000 ppm, duración medida 39,3 min (mín. norma 35)	DS_87_A2P3_ES_2024
+WSB14052317	con_ficha	87 A1B1E1K1P3. NUEVA VERSION	EN 14387:2021	A1B1E1K1P3: gas clase 1 y partículas clase P3; Reutilizable (supera los ensayos de EN 14387:2021); A1: ciclohexano 1000 ppm > 70 min; B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm)	87_A1B1E1K1P3_SBL_esp
+WSB14052123	con_ficha	Pre filtro 87 P2	EN 143:2000+A1:2006	Prefiltro P2 NR; NR: uso limitado a un turno de trabajo	Pref_87_P2_SBL_esp
+WSB14052124	con_ficha	Pre filtro 87 P3 R	EN 143:2000+A1:2006	Prefiltro P3 R; R: puede usarse durante más de un turno de trabajo	Pref_87_P3_SBL_esp
+WSB14051565	con_ficha	FIT MASK 987. TPE azul. Arnés estándar	EN 140:1998	Semimáscara mono filtro según EN 140:1998	FIT_MASK_987_SBL_esp
+WSB14051001	con_ficha	RESPIRATOR I. Goma negra. Arnés estándar	EN 140:1998	Semimáscara mono filtro según EN 140:1998	RESPIRATOR_I_SBL_esp
+WSB14051002	con_ficha	RESPIRATOR II. Goma negra (2 Filtros). Arnés estándar	EN 140:1998	Semimáscara doble filtro según EN 140:1998	RESPIRATOR_II_SBL_esp
+WSB14052001	con_ficha	987 A1	EN 14387:2008	A1 (filtro de gas clase 1); A1: ciclohexano 1000 ppm > 70 min	987_A1_SBL_esp
+WSB14052214	con_ficha	987 A1B1E1	EN 14387:2008	A1B1E1 (filtro combinado de gas clase 1); A1: ciclohexano 1000 ppm > 70 min; B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm); E1: SO2 1000 ppm > 20 min	987_A1B1E1_SBL_esp
+WSB14052015	con_ficha	987 A1B1E1K1	EN 14387:2008	A1B1E1K1 (filtro combinado de gas clase 1); A1: ciclohexano 1000 ppm > 70 min; B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm); E1: SO2 1000 ppm > 20 min	987_A1B1E1K1_SBL_esp
+WSB14052018	con_ficha	987 P3 NUEVA VERSION	EN 143:2021	P3 (filtro de partículas); Reutilizable (supera los ensayos de EN 143:2021)	DS_987_P3_ES_2024
+WSB14052023	con_ficha	Pre filtro 987 P2	EN 143:2000+A1:2006	Prefiltro P2 NR; NR: uso limitado a un turno de trabajo	Pref_987_P2_SBL_esp
+102530000	solo_catalogo	DUETTA SEMIMASCARA MINIMO MANTENIMIENTO			Spasciani_Catalogo_2024_ENG_low
+102000000	con_ficha	DUO SEMIMASCARA ALTO RENDIMIENTO	EN 140:1998	Semimáscara de doble filtro según EN 140:1998	Duo_es_buconasal
+113090000	solo_catalogo	MASCARA TR 2002 "DUPLA"	EN 148-1 (racor)	Máscara completa a presión negativa	Spasciani_Catalogo_2024_ENG_low
+113930000	solo_catalogo	2030 LD P3			Spasciani_Catalogo_2024_ENG_low
+113900000	con_ficha	2030 A2	EN 14387:2021; EN 14387:2004+A1:2008 (requisitos de rendimiento)	A2 (filtro de gas clase 2); A2: ciclohexano 5000 ppm, duración medida 43 min (mín. 35)	ST_2030_A2_ES_2024b
+114000000	solo_catalogo	2040 A2 P3			Spasciani_Catalogo_2024_ENG_low
+113880000	solo_catalogo	2030 A1B1			Spasciani_Catalogo_2024_ENG_low
+114070000	solo_catalogo	2040 A1B1 P3			Spasciani_Catalogo_2024_ENG_low
+114030000	solo_catalogo	2040 A1B1E1 P3			Spasciani_Catalogo_2024_ENG_low
+113890000	solo_catalogo	2030 A1B1E1K1			Spasciani_Catalogo_2024_ENG_low
+114080000	con_ficha	2040 A1B1E1K1 P3	EN 14387:2008	A1B1E1K1P3 R: antigás clase 1 y P3 R para la parte antipolvo; A1: ciclohexano 1000 ppm, 80 min (mín. 70); B1: Cl2 1000 ppm, 49 min (mín. 20); E1: SO2 1000 ppm, 48 min (mín. 20)	2040_A1B1E1K1P3_R_2_filtro_bucon
+114090000	sin_ficha	2040 A1B1E1K1 Hg P3 NUEVA VERSION			
+109160000	sin_ficha	PACK 6 AROS PREFILTROS PARA FILTROS			
+109190000	sin_ficha	PACK DE 50 PREFILTROS Ø70 PARA FILTROS			
+157900000	solo_catalogo	ADAPTADOR COMPLETO PARA DUPLA			ST_113020000_TR2002_CL2_ES
+119500000	sin_ficha	DUO SET MEMBRANAS (6 INHAL. + 3 EXHAL.)			
+108100000	sin_ficha	ARNES DE CABEZA COMPLETO DUO			
+169090001	sin_ficha	FILTRO FIT PARA FITTEST CNC MASCARAS SERIE 2000			
+169090009	sin_ficha	FILTRO FIT PARA FITTEST CNC MASCARAS SERIE 2001			
+WSB14051034PO	sin_ficha	KIT INDUSTRIAL. ( FITMASK 87 + 2 Filtros 87 A1B1E1K1P3) NUEVA VERSION			
+WSB14051038PO	sin_ficha	KIT PINTURA.( FITMASK 87 + 2 Filtros 87 A2P3 ) NUEVA VERSION			
+111200000	solo_catalogo	SEMIMASCARA ST85			Spasciani_Catalogo_2024_ENG_low
+WSB14051006	con_ficha	RESPIRATOR DIN. Goma negra. Arnés estándar	EN 140:1998	Semimáscara mono filtro	RESPIRATOR_DIN_SBL_esp
+113020000	con_ficha	MASCARA TR 2002 CL2 VISOR POLICARBONATO AZUL	EN 136:1998	Máscara entera clase 2	ST_113020000_TR2002_CL2_ES
+113030000	con_ficha	MASCARA TR 2002 CL3 TALLA UNICA VISOR ANTIRAYADO NEGRA	EN 136:1998	Máscara entera clase 3	ST_113030000_TR2002_CL3_antisfriso_ES
+1130300ML	con_ficha	MASCARA TR 2002 CL3 L/M VISOR ANTIRAYADO NEGRA	EN 136:1998	Máscara entera clase 3	ST_113030000_TR2002_CL3_antisfriso_ES
+1130300SM	con_ficha	MASCARA TR 2002 CL3 M/S VISOR ANTIRAYADO NEGRA	EN 136:1998	Máscara entera clase 3	ST_113030000_TR2002_CL3_antisfriso_ES
+113080000	con_ficha	MASCARA TR 2002 CL3 SILICONA VISOR ANTIRAYADO	EN 136:1998	Máscara entera clase 3	ST_113080000_TR2002_CL3_Sil_ES
+112190000	con_ficha	MASCARA TR 82 VISOR POLICARBONATO	EN 136:1998	Máscara clase 3	ST_112190000_TR_82_ES
+112240000	con_ficha	AC 190 MASCARA TR 82 VISOR ANTIRAYADO	EN 136:1998	Máscara clase 3	ST_112240000_TR_82_antisfriso_ES
+112170000	con_ficha	MASCARA TR 82 SILICONA VISOR ANTIRAYADO	EN 136:1998	Máscara clase 3	ST_112170000_TR_82_S_ES
+112220000	con_ficha	MASCARA TR 82 DE CRISTAL SEGURIDAD	EN 136:1998	Máscara clase 3	ST_112220000_TR_82_vetro_ES
+112250000	con_ficha	MASCARA TR 82 SILICONA VISOR CRISTAL SEGURIDAD	EN 136:1998	Máscara clase 3	ST_112250000_TR_82_S_vetro_ES
+112100000	solo_catalogo	MASCARA TR 82 VISOR POLICARBONATO -ENGANCHE PARA CASCOS-	DIN 58610	Máscara clase 3 (TR 82 E)	Spasciani_Catalogo_2024_ENG_low
+156710000	sin_ficha	TR 2002 SET ARNES DE CABEZA MASCARA			
+118090000	sin_ficha	TR 2002 BOLSA NYLON PARA MASCARA Y FILTRO			
+118280000	sin_ficha	TR 82/TR 2002 PACK 10 FILM DE PROTECCION VISOR			
+118290000	sin_ficha	TR 82/TR 2002 MONTURA PARA GAFAS (SIN CRISTALES)			
+118040000	sin_ficha	TR 82 ESTUCHE PORTA MASCARA Y FILTRO			
+118170000	con_ficha	TR 82 ARMARIO PLASTICO (VED) PARA 1 MASCARA			Cabinets_for_masks_and_BA
+118200000	sin_ficha	TR 82 ARMARIO PLASTICO (WID) PARA 3 MASCARAS			
+156150000	sin_ficha	TR 82 SET ARNES DE CABEZA (ARNES + CORREA)			
+156870000	sin_ficha	TR 82 VISOR DE CRISTAL SECURIZADO 20 PCS			
+160090000	sin_ficha	PACK 300 TOALLITAS HIGIENICAS			
+124150000	solo_catalogo	FILTRO 100 P3	EN 143:2021; EN 143:2004/A1:2006	100 P3; Filter 100 P3 R	Spasciani_Catalogo_2024_ENG_low
+124200000	solo_catalogo	200 A2	EN 14387:2021; EN 14387:2004+A1:2008	200 A2	Spasciani_Catalogo_2024_ENG_low
+123100000	solo_catalogo	201 B2	EN 14387:2021; EN 14387:2004+A1:2008	201 B2	Spasciani_Catalogo_2024_ENG_low
+123110000	solo_catalogo	201 E2	EN 14387:2021; EN 14387:2004+A1:2008	201 E2	Spasciani_Catalogo_2024_ENG_low
+124210000	solo_catalogo	200 K2	EN 14387:2021; EN 14387:2004+A1:2008	200 K2	Spasciani_Catalogo_2024_ENG_low
+123200000	solo_catalogo	201 A2B2	EN 14387:2021; EN 14387:2004+A1:2008	201 A2B2	Spasciani_Catalogo_2024_ENG_low
+123220000	con_ficha	201 A2B2E2	EN14387:2004	Filtro antigás clase 2 A2B2E2	201_A2B2E2_3_filtro_DIN
+124410000	solo_catalogo	202 A2B2E2K2	EN 14387:2021; EN 14387:2004+A1:2008	202 A2B2E2K2	Spasciani_Catalogo_2024_ENG_low
+124430000	solo_catalogo	202 AX	EN 14387:2021; EN 14387:2004+A1:2008	202 AX	Spasciani_Catalogo_2024_ENG_low
+124550000	solo_catalogo	203 AXP3	EN 14387:2021; EN 14387:2004+A1:2008	203 AXP3	Spasciani_Catalogo_2024_ENG_low
+124450000	solo_catalogo	203 AXB2 P3*	EN 14387:2021; EN 14387:2004+A1:2008	203 AXB2 P3	Spasciani_Catalogo_2024_ENG_low
+124420000	solo_catalogo	202 A2P3	EN 14387:2021; EN 14387:2004+A1:2008	202 A2P3	Spasciani_Catalogo_2024_ENG_low
+123300000	solo_catalogo	202 B2P3	EN 14387:2021; EN 14387:2004+A1:2008	202 B2P3	Spasciani_Catalogo_2024_ENG_low
+123310000	solo_catalogo	202 E2P3	EN 14387:2021; EN 14387:2004+A1:2008	202 E2P3	Spasciani_Catalogo_2024_ENG_low
+124320000	con_ficha	202 K2P3	EN 14387:2021; EN 14387:2004+A1:2008 (requisitos de prestaciones)	Filtro combinado clase 2 gas (K2) y P3 partículas	ST_202_K2P3_EN_2024
+123320000	solo_catalogo	FILTRO 202 A2B2P3	EN 14387:2021; EN 14387:2004+A1:2008	202 A2B2P3; Filter 202 A2B2P3 R D	Spasciani_Catalogo_2024_ENG_low
+123350000	solo_catalogo	FILTRO 202 A2B2E2P3	EN 14387:2021; EN 14387:2004+A1:2008	202 A2B2E2P3; Filter 202 A2B2E2P3 R D	Spasciani_Catalogo_2024_ENG_low
+124530000	solo_catalogo	203 A2B2E2K2P3	EN 14387:2021; EN 14387:2004+A1:2008	203 A2B2E2K2P3	Spasciani_Catalogo_2024_ENG_low
+124540000	con_ficha	203 A2B2E2K2HGP3	EN 14387:2021; EN 14387:2004+A1:2008 (requisitos de rendimiento); EN 148-1:2018 (conexión)	Filtro combinado clase 2 + Hg (A2B2E2K2Hg) y P3 partículas	ST_203_A2B2E2K2HgP3_ES_2024
+124740000	solo_catalogo	205 A2 P3 R D REACTOR	EN 14387:2021; EN 14387:2004+A1:2008	205 A2 P3 R D REACTOR	Spasciani_Catalogo_2024_ENG_low
+124720000	solo_catalogo	205 A2B2E2K1 P3 R D FORMALDEHIDO	EN 14387:2021; EN 14387:2004+A1:2008	205 A2B2E2K1 P3 R D FORMALDEIDE	Spasciani_Catalogo_2024_ENG_low
+124730000	solo_catalogo	205 A2B2E2K1 P3 R D REAKTOR	EN 14387:2021; EN 14387:2004+A1:2008	205 A2B2E2K1 P3 R D REAKTOR	Spasciani_Catalogo_2024_ENG_low
+124600000	solo_catalogo	203 UP3	EN 14387:2021; EN 14387:2004+A1:2008; DIN 58620	203 UP3; ABEK2P3 según EN 14387:2021 (doble marcado)	Spasciani_Catalogo_2024_ENG_low
+118410000	sin_ficha	AC190 TUR 801 TUBO CORRUGADO EN 148-1			
+118100000	sin_ficha	CINTURON CON ALOJAMIENTO FILTRO RF 39/40			
+117050000	solo_catalogo	Máscara: M900 P3 sin caja		M900 P3	Spasciani_Catalogo_2024_ENG_low
+117060000	solo_catalogo	Máscara: M900 ABEK 15		Filtro ABEK15 de baja resistencia, protección contra gases durante al menos 15 minutos	Spasciani_Catalogo_2024_ENG_low
+117070000	solo_catalogo	Máscara: M900 ABEK P15		Filtro ABEKP15 (gases y partículas) de baja resistencia, al menos 15 minutos	Spasciani_Catalogo_2024_ENG_low
+117080000	con_ficha	Capuz: H 900 ABEK 15	DIN 58647-7:1997	Dispositivo de filtración para autorrescate contra gases ABEK, clase 15 minutos; A 15 (C6H12), B 15 (Cl2, H2S, HCN), E 15 (SO2), K 15 (NH3)	Cod_117080000_H900_ABEK_ES
+117090000	solo_catalogo	Capuz: H 900 ABEK P 15		H 900 ABEK P 15	Spasciani_Catalogo_2024_ENG_low
+117110000	solo_catalogo	Capuz: H 900 CO P		H 900 CO P (filtro CO P)	Spasciani_Catalogo_2024_ENG_low
+117100000	solo_catalogo	Capuz: H 900 ABEK CO P		H 900 ABEK CO P (filtro ABEK CO P)	Spasciani_Catalogo_2024_ENG_low
+117250000	solo_catalogo	Capuz: H 900 A2B2E2K2 P3		H 900 A2B2E2K2P3	Spasciani_Catalogo_2024_ENG_low
+117260000	solo_catalogo	Capuz: H 900 A2B2E2K2 Hg P3		H 900 A2B2E2K2HgP3	Spasciani_Catalogo_2024_ENG_low
+615300000	solo_catalogo	CAJA M900			Spasciani_Catalogo_2024_ENG_low
+779990000	sin_ficha	BANDOLERA			
+911020000	sin_ficha	CINTURON			
+130810000	solo_catalogo	SET TURBINA TM 172 2 con Máscara		Set Turbine TM 1702 con máscara TR 2002 CL2 (TPE)	ST_113020000_TR2002_CL2_ES
+130860000	solo_catalogo	SET TURBINA CFU con Casco Pantalla	EN 166; EN 397	Clase de protección TH2	Spasciani_Catalogo_2024_ENG_low
+130870000	solo_catalogo	SET TURBINA FU con Capuz Ligero	EN 166	Clase de protección TH2	Spasciani_Catalogo_2024_ENG_low
+130880000	sin_ficha	SET TURBINA H con CAPUZ			
+130890000	sin_ficha	SET TURBINE PARA AMIANTO			
+143000000	solo_catalogo	TURBINA 170			Spasciani_Catalogo_2024_ENG_low
+143030000	sin_ficha	TURBINA 170 MOTOR			
+156520000	solo_catalogo	CARGADOR DE BATERIA TURBINE 170 LI-IONE			Spasciani_Catalogo_2024_ENG_low
+143120000	sin_ficha	PACK BATERIA TURBINE			
+156580000	solo_catalogo	CINTURON CON ACOLCHADO PARA TURBINA 170			Spasciani_Catalogo_2024_ENG_low
+156780000	solo_catalogo	CINTURON EN PVC			Spasciani_Catalogo_2024_ENG_low
+231000000	solo_catalogo	FU Capuz Ligero	EN 166	Clase de protección TH2 (Turbine FU)	Spasciani_Catalogo_2024_ENG_low
+231000006	sin_ficha	H CAPUZ			
+133500100	solo_catalogo	CFU CASCO CON PANTALLA	EN 166; EN 397	Clase de protección TH2 (Turbine CFU)	Spasciani_Catalogo_2024_ENG_low
+118430000	solo_catalogo	TUBO CORRUGADO TUR 803 EN 148			Spasciani_Catalogo_2024_ENG_low
+118420000	solo_catalogo	TUBO CORRUGADO TUR 802 CFU			Spasciani_Catalogo_2024_ENG_low
+118450000	sin_ficha	TUBO CORRUGADO TUR 802 H/FU			
+157760000	sin_ficha	BANDA CONFORT/SUDADERA FU/H			
+157730000	sin_ficha	SET PANTALLA POLICARBONATO FY/H (conf. 5 piezas)			
+157750000	sin_ficha	SET DE AURICULARES Y BARBILLA FU			
+157740000	sin_ficha	SET H CAPUZ			
+13350010I	sin_ficha	CFU/FU - CUBRE TUBO TUR TH 2070 EN PROBAN			
+13350010G	sin_ficha	CFU/FU - TORICA A BAYONETA PARA TUBO TUR TH 2070			
+13350010H	sin_ficha	CFU/FU - FILM PROTECTOR VISOR (conf. 50 piezas)			
+13350010A	sin_ficha	CFU - ARNES			
+13350010E	sin_ficha	CFU - PANTALLA POLICARBONATO (conf. 5 piezas)			
+14000ECO0	solo_catalogo	RESPIRADOR AISLANTE DE AIRE FRESCO DUCT ECO (sin máscara)		DUCT ECO: no asistido (solo fuerza pulmonar)	Spasciani_Catalogo_2024_ENG_low
+14001ECO0	solo_catalogo	RESPIRADOR AISLANTE DE AIRE FRESCO ASISTIDO DUCT A ECO (sin máscara)		DUCT A ECO: asistido con soplante eléctrico	Spasciani_Catalogo_2024_ENG_low
+14017ECO0	solo_catalogo	TUBO DE ALIMENTACION - TRAMO 10 m			Spasciani_Catalogo_2024_ENG_low
+118440000	solo_catalogo	TUBO CORRUGADO TUR 900			Spasciani_Catalogo_2024_ENG_low
+911200000	sin_ficha	ARNES PARA DUCT			
+156790000	sin_ficha	CONECTOR CON TAPON PARA DUCT ECO			
+156840000	sin_ficha	CONECTOR CON VALVULA PARA DUCT A ECO			
+157610000	solo_catalogo	TURBINE ELECTRICA			Spasciani_Catalogo_2024_ENG_low
+140020000	sin_ficha	SET 2 PREFILTROS TURBINE ELECTRICA			
+156530000	sin_ficha	FILTRO PARA DUCT ECO			
+156560000	sin_ficha	PIQUETAS DE FIJACION			
+14016ECO0	sin_ficha	KIT 2nd USUARIO DUCT A ECO			
+945030000	sin_ficha	CAJA AZUL EN PLASTICO			
+157630000	sin_ficha	SET DE 5 FILTROS DUCT			
+103000000	solo_catalogo	RC4 RESPIRADOR CAPUZ CON SEMIMASCARA		Respirador filtrante con capuz y semimáscara	Spasciani_Catalogo_2024_ENG_low
+1310200CJ	solo_catalogo	SET ACS 951 MASCARA CON CAPUZ PROTECTOR		Respirador aislante de aire comprimido de flujo continuo para chorreado abrasivo con máscara y capuz	Spasciani_Catalogo_2024_ENG_low
+1315100CJ	solo_catalogo	SET ACS 952 CASCO CON PROTECTOR		Respirador aislante de aire comprimido de flujo continuo para chorreado abrasivo con casco y chaleco	Spasciani_Catalogo_2024_ENG_low
+1300000EC	solo_catalogo	AC 190 MASCARA TR 82		Equipo de línea de aire comprimido de flujo continuo con máscara completa TR 82 y regulador de caudal	Spasciani_Catalogo_2024_ENG_low
+1300100CJ	solo_catalogo	AC 190 MASCARA TR 2002		Equipo de línea de aire comprimido de flujo continuo con máscara completa TR 2002 y regulador de caudal	Spasciani_Catalogo_2024_ENG_low
+231000002	sin_ficha	AC FU Capuz Ligero			
+231000008	sin_ficha	AC H CAPUZ			
+156540000	sin_ficha	AC 190 VALVULA SOBRE PRESION			
+9321000CJ	solo_catalogo	AC/ACS AC95 REGULADOR DE CAUDAL			Spasciani_Catalogo_2024_ENG_low
+129000000	solo_catalogo	AC/ACS FILTRO SILENCIADOR EOD55 PARA AC/ACS			Spasciani_Catalogo_2024_ENG_low
+156850000	sin_ficha	AC/ACS CONECTOR RAPIDO HEMBRA A ROSCA R 3/8" EC			
+156500000	sin_ficha	ACS 952 SET VALVULAS			
+617600000	sin_ficha	ACS 951 PACK 20 LENTES INT. POLIC.D.65			
+901350000	sin_ficha	ACS 951 PACK 50 LENTES EXTERNAS CRISTAL			
+132050000	solo_catalogo	ACS 951 MASCARA CON CAPUZ PROTECTOR		Respirador aislante de aire comprimido de flujo continuo para chorreado abrasivo con máscara y capuz	Spasciani_Catalogo_2024_ENG_low
+156570000	sin_ficha	ACS 951 ARNES DE CABEZA R72			
+133600000	solo_catalogo	ACS 952 CASCO CON PROTECTOR		Respirador aislante de aire comprimido de flujo continuo para chorreado abrasivo con casco y chaleco	Spasciani_Catalogo_2024_ENG_low
+134520000	solo_catalogo	ACS 952 CHALECO PROTECTOR			Spasciani_Catalogo_2024_ENG_low
+617610000	sin_ficha	ACS 952/RC4 PACK 20 LENTES POLICARBONATO			
+901360000	sin_ficha	ACS 952/RC4 PACK 50 LENTES EXTERNAS CRISTAL			
+156210000	sin_ficha	ACS 952 SET MARCO VISOR (5 PCS)			
+156750000	sin_ficha	ACS 952 ARNES A CABEZA PARA CASCO			
+118400000	sin_ficha	ACS 951/952 TUBO CORRUGADO TUR 800			
+156550000	sin_ficha	ACS 951/952 CAUDALIMETRO			
+156510000	sin_ficha	ACS 951/RC4 SET VALVULAS			
+156090000	sin_ficha	RC4 ARNES DE CABEZA COMPLETO			
+156270000	sin_ficha	ACS 952/RC4 SET JUNTAS PARA VISOR			
+157770000	sin_ficha	BANDA CONFORT/SUDADERA ACS952			
+911010000	sin_ficha	CINTURON AC95			
+1393000CJ	solo_catalogo	TRAMO TUBO 10 m c/conectores			Spasciani_Catalogo_2024_ENG_low
+1393100CJ	solo_catalogo	TRAMO TUBO 20 m c/conectores			Spasciani_Catalogo_2024_ENG_low
+1393300CJ	solo_catalogo	TRAMO TUBO 30 m c/conectores			Spasciani_Catalogo_2024_ENG_low
+1393200CJ	solo_catalogo	TRAMO TUBO 50 m c/conectores			Spasciani_Catalogo_2024_ENG_low
+1512400CJ	sin_ficha	FILTRO PARA COMPRESOR DE AIRE UN OPERARIO			
+1512500EC	con_ficha	FILTRO PARA COMPRESOR DE AIRE DOS OPERARIOS		Unidad de filtrado de aire comprimido para dos operarios	Etapa_de_filtrado_1512500EC_ES
+1512600EC	sin_ficha	FILTRO PARA COMPRESOR DE AIRE 2/3 OPERARIOS			
+151240100	sin_ficha	CARTUCHO DE COALESCENCIA PARA UN FILTRANTE			
+151240200	sin_ficha	CARTUCHO DE CARBON PARA UN FILTRANTE			
+151250100	con_ficha	CARTUCHO COALESCENCIA PARA 2/3 OPERARIOS		Cartucho coalescente EAL1415SMA (recambio de la unidad de dos operarios)	Etapa_de_filtrado_1512500EC_ES
+151250200	con_ficha	CARTUCHO DE CARBON PARA 2/3 OPERARIOS		Cartucho de carbón activo EAL1415CA (recambio de la unidad de dos operarios)	Etapa_de_filtrado_1512500EC_ES
+403010000	con_ficha	EQUIPO DE ESCAPE SK 1203 15' AUTON.	EN 1146:2005; ISO 23269-1:2008; EN 12021 (calidad del aire de carga)	Equipo de clase 15 minutos según EN 1146:2005; EEBD autónomo de circuito abierto de aire comprimido con capuz, flujo continuo	403010000_SK_1203_es_1
+40301000C	con_ficha	EQUIPO ESCAPE SK 1203 C Composite	EN 1146:2005; ISO 23269-1:2008; EN 12021 (calidad del aire de carga)	Clase 15 según EN 1146	SK1203_Guia_tecnica_cliente
+403030000	solo_catalogo	FUGE TR 2002 BN CL3		Equipo de escape (EEBD) con máscara TR 2002 BN CL3	Spasciani_Catalogo_2024_ENG_low
+403050000	solo_catalogo	FUGE RESCUE TR 2002 BN CL3		Equipo de escape (EEBD) con máscara TR 2002 BN CL3	Spasciani_Catalogo_2024_ENG_low
+40302EC00	solo_catalogo	FUGE TAIL TR 2002 BN CL3		Equipo de escape (EEBD) con máscara TR 2002 BN CL3	Spasciani_Catalogo_2024_ENG_low
+40303000C	solo_catalogo	FUGE C TR 2002 BN CL3 Composite		Equipo de escape (EEBD) con máscara TR 2002 BN CL3	Spasciani_Catalogo_2024_ENG_low
+40305000C	solo_catalogo	FUGE RESCUE C TR 2002 BN CL3 Composite		Equipo de escape (EEBD) con máscara TR 2002 BN CL3	Spasciani_Catalogo_2024_ENG_low
+40302EC0C	solo_catalogo	FUGE TAIL C TR 2002 BN CL3 Composite		Equipo de escape (EEBD) con máscara TR 2002 BN CL3	Spasciani_Catalogo_2024_ENG_low
+911260000	sin_ficha	SK - CAPUZ			
+156430000	sin_ficha	SK - TUBO			
+9328400SB	sin_ficha	SK - REDUCTOR CON MANOMETRO			
+156760000	sin_ficha	SK - BOLSA DE ALMACENAMIENTO			
+780050000	sin_ficha	FUGE - SOPORTE INTERIOR			
+780050100	sin_ficha	SK - SOPORTE INTERIOR REDUCTOR			
+780050200	sin_ficha	SK - SOPORTE INTERIOR BOTELLA			
+780050400	sin_ficha	SK - SOPORTE INTERIOR BOTELLA ACERO			
+780050300	sin_ficha	SK - SOPORTE INTERIOR BOTELLA COMPOSITE			
+156770000	sin_ficha	FUGE - BOLSA DE ALMACENAMIENTO			
+113010000	solo_catalogo	MASCARA TR 2002 BN	EN 136:1998	Clase 2 o clase 3 según EN 136:1998 (versiones A y BN); TR 2002 BN CL3 (lista de máscaras de la serie industrial)	Spasciani_Catalogo_2024_ENG_low
+157930100	sin_ficha	FUGE/FUGE RESCUE - REGULADOR MK2 BN			
+157920100	sin_ficha	FUGE TAIL - REGULADOR MK2 BN			
+9324300EC	sin_ficha	FUGE TAIL - VALVULA AUTOMATICA DE 3 VIAS			
+9330000SB	sin_ficha	FUGE - REDUCTOR CON MANOMETRO			
+921120100	sin_ficha	SK/FUGE - BOTELLA 2 l 300 BAR			
+92222E00C	sin_ficha	SK/FUGE - BOTELLA 2 l 300 BAR COMPOSITE			
+WSB14250027	con_ficha	HEAD 30. Equipo de escape 30MIN	EN 13794; DIN 58639; DIN 58652-1	Equipo de escape de oxígeno químico (KO2) de circuito cerrado; tiempo de funcionamiento 30 minutos según EN 13794	HEAD_F_ES
+WSB14250011	con_ficha	HEAD 15. Equipo de escape 15MIN	EN 13794; DIN 58639; DIN 58652-1	Equipo de escape de oxígeno químico (KO2) de circuito cerrado; tiempo de funcionamiento 15 minutos según EN 13794	HEAD_F_ES
+WSB14250012	con_ficha	HEAD 10. Equipo de escape 10MIN	EN 13794; DIN 58639; DIN 58652-1	Equipo de escape de oxígeno químico (KO2) de circuito cerrado; tiempo de funcionamiento 10 minutos según EN 13794	HEAD_F_ES
+WSB14250017	sin_ficha	HEAD. Equipo de escape DEMO			
+WSB14250028	con_ficha	EEBD 15 MARINA. Equipo de escape 15 MIN	ISO 23269-1:2008	Tiempo de funcionamiento 15 minutos según ISO 23269-1:2008	SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES
+WSB14250029	con_ficha	EEBD 20 INDUSTRIAL. Equipo de escape 20 MIN	EN 13794:2002	Tiempo de funcionamiento 20 minutos según EN 13794; 60 minutos en reposo según EN 13794:2002	SEMMCO_15_MARINA_20_INDUSTRIAL_F_ES
+WSB14250040	con_ficha	HEAD 15. Equipo de Rescate & Trabajos Especiales 15 MIN	EN 13794; DIN 58639; DIN 58652-1	Equipo autónomo de oxígeno (KO2) de corta duración tipo rebreather; tiempo operativo 15 minutos según EN 13794	HEAD_15_RPE_CSRE_F_ES
+WSB14250019	no_aplica	Revisión Año 6. Equipo Oxigeno Quimico.			
+WSB14250020	no_aplica	Revisión Año 9. Equipo Oxigeno Quimico.			
+4015100KT	solo_catalogo	RN A T1 TR 82 SIN BOTELLA	EN 136:1998	ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»); Tipo 1 («T1» en la descripción de tarifa); EN 136:1998 Clase 3	Catalogo_Tarifas_2026_sin_precios_SIBOL
+4009200KT	solo_catalogo	RN A TR 2002 SIN BOTELLA	EN 136:1998	ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»); Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+4009300KT	solo_catalogo	RN BN TR 2002 SIN BOTELLA	EN 136:1998	ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»); Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+40155FRKT	solo_catalogo	RN A FR T2 TR 2002 SIN BOTELLA (MED)	EN 136:1998; EN 137; EN 137:2006 (máscara 11300FR00, ensayo de llama para ERA Tipo 2)	ERA de aire comprimido específico para extinción de incendios (serie FR); Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa); Máscara TR 2002 (A o BN) según EN 136:1998 / EN 137	Catalogo_Tarifas_2026_sin_precios_SIBOL
+40092FRKT	solo_catalogo	RN A FR TR 2002 SIN BOTELLA (MED)	EN 136:1998; EN 137	ERA de aire comprimido específico para extinción de incendios (serie FR); Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa); Máscara TR 2002 (A o BN) según EN 136:1998 / EN 137	Catalogo_Tarifas_2026_sin_precios_SIBOL
+40093FRKT	solo_catalogo	RN BN FR TR 2002 SIN BOTELLA (MED)	EN 136:1998; EN 137	ERA de aire comprimido específico para extinción de incendios (serie FR); Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa); Máscara TR 2002 (A o BN) según EN 136:1998 / EN 137	Catalogo_Tarifas_2026_sin_precios_SIBOL
+4014000KT	solo_catalogo	RN MINI A TR 2002 SIN BOTELLA	EN 136:1998	Tipo 1 (equipo de uso industrial), solo con botellas de 3 l; Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+4013500KT	solo_catalogo	BVF A TR 2002 SIN BOTELLA	EN 136:1998	ERA serie industrial (sección «ESPALDERA INDUSTRIAL»); Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+158750000	solo_catalogo	RN		ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+158730000	solo_catalogo	RN T1		ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»); Tipo 1 («T1» en la descripción de tarifa)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+158320000	solo_catalogo	RN MINI		Tipo 1 (equipo de uso industrial), solo con botellas de 3 l	Catalogo_Tarifas_2026_sin_precios_SIBOL
+1587100EC	solo_catalogo	RN BIBO		ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+158250000	solo_catalogo	BVF		ERA serie industrial (sección «ESPALDERA INDUSTRIAL»)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+158290000	solo_catalogo	BVF BU		ERA serie industrial (sección «ESPALDERA INDUSTRIAL»)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+15875FR00	solo_catalogo	RN FR (MED)		ERA de aire comprimido específico para extinción de incendios (serie FR); Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+15873FR00	solo_catalogo	RN FR T2 (MED)		ERA de aire comprimido específico para extinción de incendios (serie FR); Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+15871FREC	solo_catalogo	RN FR BIBO		ERA de aire comprimido específico para extinción de incendios (serie FR); Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+158800000	solo_catalogo	REGULADOR A (M45X3) T1/T2			Spasciani_Catalogo_2024_ENG_low
+158810000	solo_catalogo	REGULADOR BN T1/T2			Spasciani_Catalogo_2024_ENG_low
+1588500CJ	solo_catalogo	REGULADOR MK2 A (M45X3) CON TUBO DE MP			Catalogo_Tarifas_2026_sin_precios_SIBOL
+1579100CJ	solo_catalogo	REGULADOR MK2 BN CON TUBO DE MP			Catalogo_Tarifas_2026_sin_precios_SIBOL
+113040000	solo_catalogo	MASCARA TR 2002 A CL2	EN 136:1998	Clase 2 o clase 3 según EN 136:1998 (versiones A y BN); Clase 2 («CL2» en la descripción de tarifa)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+113050000	solo_catalogo	MASCARA TR 2002 BN CL2	EN 136:1998	Clase 2 o clase 3 según EN 136:1998 (versiones A y BN); Clase 2 («CL2» en la descripción de tarifa)	Catalogo_Tarifas_2026_sin_precios_SIBOL
+112300000	solo_catalogo	MASCARA TR 82 A	EN 136:1998	EN 136:1998 Clase 3	Spasciani_Catalogo_2024_ENG_low
+112310000	solo_catalogo	MASCARA TR 82 B	EN 136:1998	EN 136:1998 Clase 3	Spasciani_Catalogo_2024_ENG_low
+113000000	solo_catalogo	MASCARA TR 2002 A	EN 136:1998	Clase 2 o clase 3 según EN 136:1998 (versiones A y BN); TR 2002 A CL3 (lista de máscaras de la serie industrial)	Spasciani_Catalogo_2024_ENG_low
+11300FR00	con_ficha	MASCARA TR 2002 A FR	EN 136:1998; EN 137:2006 (ensayo de envolvimiento en llamas para uso con ERA Tipo 2)	Máscara de uso especial Clase CL3+ según EN 136:1998 y EN 137:2006	ST_TR_2002_A_CL3_11300FR_EN_2024
+11301FR00	solo_catalogo	MASCARA TR 2002 BN FR	EN 136:1998; EN 137	TR 2002 BN CL3+	Spasciani_Catalogo_2024_ENG_low
+11230FR00	solo_catalogo	MASCARA TR 82 A FR	EN 136:1998; EN 137	EN 136:1998 Clase 3+ / EN 137, para ERA de presión positiva; TR 82 A CL3+	Spasciani_Catalogo_2024_ENG_low
+11231FR00	solo_catalogo	MASCARA TR 82 B FR	EN 136:1998; EN 137	EN 136:1998 Clase 3+ / EN 137, para ERA de presión positiva; TR 82 B CL3+	Spasciani_Catalogo_2024_ENG_low
+112110000	solo_catalogo	MASCARA TR 82 E A FR -ENGANCHE PARA CASCOS-	EN 136:1998; EN 137	EN 136:1998 Clase 3+ / EN 137, para ERA de presión positiva; TR 82 A E CL3+	Spasciani_Catalogo_2024_ENG_low
+112120000	solo_catalogo	MASCARA TR 82 E B FR -ENGANCHE PARA CASCOS-	EN 136:1998; EN 137	EN 136:1998 Clase 3+ / EN 137, para ERA de presión positiva; TR 82 B E CL3+	Spasciani_Catalogo_2024_ENG_low
+1513300CJ	solo_catalogo	RC 2603 CARRO CON BOTELLAS 2x6 l 300 bar			Spasciani_Catalogo_2024_ENG_low
+1514100CJ	solo_catalogo	RC 4603 CARRO CON BOTELLAS 4x6 l 300 bar			Spasciani_Catalogo_2024_ENG_low
+1513700EC	solo_catalogo	RC 15002 CARRO PARA BOTELLA 1x50 l SIN BOT.			Spasciani_Catalogo_2024_ENG_low
+1513800CJ	solo_catalogo	RC 25002 CARRO PARA BOTELLAS 2x50 l SIN BOT.			Spasciani_Catalogo_2024_ENG_low
+981140000	sin_ficha	CAJA DE MADERA PARA CARRO ISPM15			
+1513600CJ	solo_catalogo	BUSS CON ETAPA FILTRADO 2 BOTELLAS 6 l 300 bar			Spasciani_Catalogo_2024_ENG_low
+1513900CJ	solo_catalogo	BUSS CON ETAPA FILTRADO 4 BOTELLAS 6 l 300 bar			Spasciani_Catalogo_2024_ENG_low
+1513500EC	solo_catalogo	BUSS CON ETAPA FILTRADO PARA 2x50 l SIN BOTELLA			Spasciani_Catalogo_2024_ENG_low
+4058000KT	solo_catalogo	KIT TR2002 A, REGULADOR, CINTURON	EN 136:1998	Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)	Spasciani_Catalogo_2024_ENG_low
+4058200KT	solo_catalogo	KIT TR2002 BN, REGULADOR, CINTURON	EN 136:1998	Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)	Spasciani_Catalogo_2024_ENG_low
+923030000	solo_catalogo	BOTELLA 3 l 300 bar 30' AUTON.			Catalogo_Tarifas_2026_sin_precios_SIBOL
+92303000C	solo_catalogo	BOTELLA 3 l 300 bar Composite			Spasciani_Catalogo_2024_ENG_low
+924630000	con_ficha	BOTELLA 6 l 300 bar	EN 144-1; EN 144-2		Botella_acero_92463E000_ENG
+92448000C	solo_catalogo	BOTELLA 9 l 300 bar Composite			Spasciani_Catalogo_2024_ENG_low
+92426000C	con_ficha	BOTELLA 6.8 l 300 bar Composite ilim.	EN 144-1; EN 144-2		Botella_composite_92426E000_nueva_ficha_1
+925600000	solo_catalogo	BOTELLA 50 l 300 bar DURACION 5 HORAS EN 144			Catalogo_Tarifas_2026_sin_precios_SIBOL
+926910100	con_ficha	FUNDA NOMEX SIN REFLECTANTE PARA BOTELLA (6 l /6.8 l)			FUNDA_BOTELLAS
+926910000	solo_catalogo	FUNDA NOMEX CON REFLECTANTE PARA BOTELLA (6 l /6.8 l)			Spasciani_Catalogo_2024_ENG_low
+9326200EC	sin_ficha	RB REDUCTOR EN 144+ALARMA+MANOMETROS+2SALIDAS			
+933140000	solo_catalogo	COMPROBADOR CARGA BOTELLAS 300 BAR EN 144			Spasciani_Catalogo_2024_ENG_low
+612230000	sin_ficha	ACOLCHADO LUMBAR PARA RN			
+612220000	sin_ficha	ACOLCHADO LUMBAR PARA FLASH OVER (TIPO 2)			
+9324400CJ	solo_catalogo	VALVULA AUTOMATICA DE 4 VIAS			Spasciani_Catalogo_2024_ENG_low
+151530000	solo_catalogo	ALARMA ADICIONAL RN			Spasciani_Catalogo_2024_ENG_low
+1574100EC	solo_catalogo	SET CAPUZ RESCATE SECUNDA PERSONA	EN 137:2006		Spasciani_Catalogo_2024_ENG_low
+7799500EC	solo_catalogo	CAPUZ RESCATE SECUNDA PERSONA	EN 137:2006		Spasciani_Catalogo_2024_ENG_low
+156190000	sin_ficha	CINTURON SOPORTE PARA ESTENSION TUBO RL			
+157780000	sin_ficha	CONECTOR EN Y			
+118210000	sin_ficha	WID 83 ARMARIO CON SOPORTE PARA BVF/FUGE			
+158450000	con_ficha	MALETA DE TRANSPORTE EN ABS PARA ERA			Cabinets_for_masks_and_BA
+158440000	solo_catalogo	MALETA DE TRANSPORTE EN ABS PARA ERA BI-BOTELLA			Spasciani_Catalogo_2024_ENG_low
+942310000	con_ficha	ARMARIO PARED EN ABS PARA ERA			ARMARIO_ABS_ERA
+4410000MB	con_ficha	ARMARIO METALICO PARA ERA			Cabinets_for_masks_and_BA
+1392800CJ	sin_ficha	TRAMO TUBO 2 m c/conectores			
+1392900CJ	sin_ficha	TRAMO TUBO 5 m c/conectores			
+157230000	sin_ficha	RN TUBO DE MEDIA PRESION PARA T1/T2			
+1572100EC	sin_ficha	RN TUBO DE MEDIA PRESION CON CONEXION HEMBRA			
+157200000	sin_ficha	RN TUBO DE ALTA PRESION (SIN MANOMETRO)			
+157400000	sin_ficha	BVF GRUPO SET MANOMETRO (FUNDA)			
+157220000	sin_ficha	RN GRUPO SET MANOMETRO (FUNDA)			
+157240000	sin_ficha	RN SET MANOMETRO + TUBO DE ALTA PRESION			
+158380000	sin_ficha	ESPALDAR RN CON ARNESES RNT1			
+15838FR00	sin_ficha	ESPALDAR RN CON ARNESES RN FR T2			
+158360000	sin_ficha	ESPALDAR RN CON ARNESES TIPO 1			
+15836FR00	sin_ficha	ESPALDAR RN TIPO 2 FR			
+9326800SC	sin_ficha	REDUCTOR DE PRESION EN 144 SIN TUBO MP T1/T2			
+93273FREC	sin_ficha	REDUCTOR RN TIPO 1 EN 144			
+9326300EC	sin_ficha	REDUCTOR RN MINI			
+1573900EC	sin_ficha	BVF TUBO DE MEDIA PRESION CON CONEXION HEMBRA			
+9326900EC	sin_ficha	BVF: REDUCTOR 3 BAR ROSCA EN 144			
+157490000	sin_ficha	VALVULA PARA 300 BAR EN 144 M18X1.5 CON TORICA			
+157480000	sin_ficha	VALVULA PARA 200 BAR EN 144 M18X1.5 CON TORICA			
+156890000	solo_catalogo	VALVULA PARA 300 BAR EN 144 CON VALVULA SOBREFLUJO			Spasciani_Catalogo_2024_ENG_low
+157430000	sin_ficha	VALVULA PARA 200 BAR 50l EN 144			
+156900000	sin_ficha	VALVULA PARA 300 BAR 50l EN 144			
+156880000	sin_ficha	TUBO CARGA PARA ROSCA EN144 300 BAR			
+169050000	solo_catalogo	ARAC MINI			Spasciani_Catalogo_2024_ENG_low
+169040000	solo_catalogo	ARAC MINI PLUS			Spasciani_Catalogo_2024_ENG_low
+180600000	solo_catalogo	ARAC 2.5 D PRUEBAS EQUIPOS AUTONOMOS (PRUEBA DINAMICA)			Spasciani_Catalogo_2024_ENG_low
+169090000	con_ficha	KIT FIT TEST CUALITATIVO NOVEDAD	EN 529:2005; OSHA 1910.134 (f)	Fit test cualitativo (pasa/no pasa) por sabor del agente de prueba	Fit_Test_Qualitativo_ita
+160070000	sin_ficha	KIT PARA MANTENIMIENTO EQUIPOS RN			
+169120000	sin_ficha	KIT TEST DE MASCARA TR 82 A			
+169150000	sin_ficha	KIT TEST DE MASCARA TR 82 40x1/7"			
+16910A000	sin_ficha	KIT PARA TEST DE MASCARA TR 2002 A			
+16910BN00	sin_ficha	KIT PARA TEST DE MASCARA TR 2002 BN			
+16910CL00	sin_ficha	KIT PARA TEST DE MASCARA TR 2002 EN 148-1			
+169130000	sin_ficha	KIT ADAPTADOR RR SPASCIANI - CONECTOR RR EURO			
+1691400EC	sin_ficha	KIT TEST REGULADOR PARA T1			
+159600000	no_aplica	PRUEBA Y MANTENIMIENTO ARAC TEST			
+159020000	no_aplica	LIMPIEZA Y CONTROL DE LA MASCARA			
+159100000	no_aplica	PRUEBA REGULADOR			
+159110000	no_aplica	PRUEBA REDUCTOR DE PRESION			
+159200000	no_aplica	6º AÑO REVISION DEL REDUCTOR DE PRESION			
+159090000	no_aplica	PRUEBA SK/FUGE			
+159300000	no_aplica	REVISION Y CERTIFICADO ERA			
+159040000	no_aplica	CARGA AIRE DE LA BOTELLA			
+159120000	no_aplica	VALOR DE LA MANO DE OBRA POR HORA PARA MANTENIMIENTO			
+WSB14570001	con_ficha	TETRA 4 gases: CH4 - H2S - CO - O2		Monitor personal de 4 gases: CO, H2S, gases inflamables y O2; Rangos: O2 0-30 % vol. (res. 0,1 %); inflamables 0-100 % LEL (1 %); H2S 0-100 ppm (1 ppm); CO 0-1000 ppm (1 ppm)	T4_es_ES
+WSB14550000	no_aplica	Servicio de calibración general			
+WSB14550020	no_aplica	Calibración + Cambio sensor O2 T4. Cada 2 Años			
+WSB14550021	no_aplica	Calibración + Cambio sensor CO T4. Cada 3 Años			
+WSB14550022	no_aplica	Calibración + Cambio sensor H2S T4.Cada 3 Años			
+WSB14550023	no_aplica	Calibración + Cambio sensor CH4 LEL T4. Cada 5 Años			
+WSB12802000	con_ficha	BASILE. Policarbonato Antirrayado Antiempañante incoloro	EN166	Montura: EN166 F CE; Ocular: PS 1 F CE	BASILE_SBL_esp_1
+WSB12902000	con_ficha	AKILES. Policarbonato Antirrayado Antiempañante incoloro	EN ISO 16321-1:2022	Montura: 16321 PS C 1-M CE; Ocular: PS 1 C K CE	AKILES_ES_03_2025
+WSB12602000	con_ficha	GALA rosa. Policarbonato Antirrayado Antiempañante incoloro Talla P	EN ISO 16321-1:2022	Montura: 16321 PS C 1-M CE; Ocular: PS 1 C K CE	GALA_ES_03_2025
+WSB12702000	con_ficha	GALA marrón. Policarbonato Antirrayado Antiempañante incoloro Talla M	EN ISO 16321-1:2022	Montura: 16321 PS C 1-M CE; Ocular: PS 1 C K CE	GALA_ES_03_2025
+WSB13904000	con_ficha	THEON. Trivex incoloro antirrayado	EN ISO 16321-1:2022	Montura: 16321 PS C 1-M CE; Ocular: PS 1 C K CE	THEON_ES_03_2025
+ESG7910DRX	con_ficha	THEON. Policarbonato incoloro Antirrayado	EN ISO 16321-1:2022	Montura: 16321 PS C 1-M CE; Ocular: PS UL1.2 1 C K CE	THEON_ES_03_2025
+WSB11814002	con_ficha	LUNA negra. Lateral transparente. Trivex incoloro antirrayado	EN166; EN 169; EN 171	Montura: PS EN166 F CE; Ocular: PS 1 F CE	LUNA_SBL_esp
+WSB11814004	con_ficha	LUNA azul. Lateral transparente. Trivex incoloro antirrayado	EN166; EN 169; EN 171	Montura: PS EN166 F CE; Ocular: PS 1 F CE	LUNA_SBL_esp
+WSB11811001	con_ficha	LUNA negra. Lateral transparente. Policarbonato Antirrayado Antiempañante incoloro	EN166; EN 169; EN 171	Montura: PS EN166 F CE; Ocular: PS 1 F CE	LUNA_SBL_esp
+WSB11811003	con_ficha	LUNA azul. Lateral transparente. Policarbonato Antirrayado Antiempañante incoloro	EN166; EN 169; EN 171	Montura: PS EN166 F CE; Ocular: PS 1 F CE	LUNA_SBL_esp
+WSB11521004	con_ficha	SAFE cristal CP. Trivex incoloro antirrayado	EN 166; EN169; EN171	Montura: PS EN166 F CE; Ocular: PS 1 F CE	SAFE_SBL_esp
+WSB11521014	con_ficha	SAFE Nylon negro CP. Trivex incoloro antirrayado	EN 166; EN169; EN171	Montura: PS EN166 F CE; Ocular: PS 1 F CE	SAFE_SBL_esp
+WSB11523000	con_ficha	SAFE cristal CP. Policarbonato Antirrayado Antiempañante incoloro	EN 166; EN169; EN171	Montura: PS EN166 F CE; Ocular: PS 1 F CE	SAFE_SBL_esp
+WSB11522010	con_ficha	SAFE Nylon negro CP. Policarbonato Antirrayado Antiempañante incoloro	EN 166; EN169; EN171	Montura: PS EN166 F CE; Ocular: PS 1 F CE	SAFE_SBL_esp
+WSB13952000	con_ficha	GAFA SEY II T-M Policarbonato	EN 166:2001	Montura: PS EN166 F CE; Ocular: PS 1 F CE	SEY_II_ES_04_2025
+WSB12954000	con_ficha	GAFA SEY II T-M Trivex	EN 166:2001	Montura: PS EN166 F CE; Ocular: PS 1 F CE	SEY_II_ES_04_2025
+WSB13962000	con_ficha	GAFA SEY II T-S Policarbonato	EN 166:2001	Montura: PS EN166 F CE; Ocular: PS 1 F CE	SEY_II_ES_04_2025
+WSB12964000	con_ficha	GAFA SEY II T-S Trivex	EN 166:2001	Montura: PS EN166 F CE; Ocular: PS 1 F CE	SEY_II_ES_04_2025
+ESB7010SDT	sin_ficha	I-FORCE Negro. Transparente AF			
+ESB7020SDT	sin_ficha	I-FORCE Negro. Gris AF			
+ESB7030SDT	sin_ficha	I-FORCE Negro. Ambar AF			
+ESB7010SDNT	sin_ficha	I-FORCE SLIM Negro. Transparente AF			
+ESB7020SDNT	sin_ficha	I-FORCE SLIM Negro. Gris AF			
+EGB6410SDT	sin_ficha	V2G Plus. Transparente			
+EGB6420SDT	sin_ficha	V2G Plus. Gris			
+RX6400	sin_ficha	V2G Plus Rx Injerto. Blank			
+RX1800	sin_ficha	V2G Rx Injerto Plateado. Transparente Blank Lens			
+EGB1810ST	sin_ficha	V2G Negro Correa/ Patillas. Transparente AF			
+EGB1820ST	sin_ficha	V2G Negro Correa/ Patillas. Gris AF			
+ESB7110ST	sin_ficha	PMXSLIM Negro. Transparente AF			
+ESB7120ST	sin_ficha	PMXSLIM Negro. Gris AF			
+ESB7138S	sin_ficha	PMXSLIM Negro. Bronce protector solar			
+ES2510S	con_ficha	ZTEK Transparente. Transparente	EN166	Lentes: 2C - 1.2 P 1 F CE; Patillas: CE P EN166 F	Ztek_Mini_Readers_F_SIBOL_ESP_1
+ES2510ST	con_ficha	ZTEK Transparente AF. Transparente AF	EN166	Lentes: 2C - 1.2 P 1 F N CE; Patillas: CE P EN166 F	Ztek_Mini_Readers_F_SIBOL_ESP_1
+ES2520ST	sin_ficha	ZTEK GRIS AF			
+ES2510SN	con_ficha	ZTEK MINI Transparente. Transparente	EN166	Lentes: 2C - 1.2 P 1 F CE; Patillas: CE P EN166 S H	Ztek_Mini_Readers_F_SIBOL_ESP_1
+ES2520SN	con_ficha	ZTEK MINI Gris. Gris	EN166	Lentes: 5 - 2.5 P 1 F CE; Patillas: CE P EN166 S H	Ztek_Mini_Readers_F_SIBOL_ESP_1
+ESB4950STP	sin_ficha	ONIX PLUS Negro.Transparente IR5 AF			
+EGG9910TM	sin_ficha	CAPPTURE Pro Goggle. Transparente H2MAX AF			
+EGG9920TM	sin_ficha	CAPPTURE Pro Goggle .Gris H2MAX AF			
+ES9910STMRG	sin_ficha	CAPPTURE c/ junta de goma Transparente. Transparente H2MAX AF			
+ES9910ST	sin_ficha	CAPPTURE Transparente . Transparente AF			
+EGB9410STM	sin_ficha	ISOTOPE Negro. Transparente H2MAX			
+ESB1810ST	sin_ficha	VENTURE II Negro. Transparente AF			
+ESB1820ST	sin_ficha	VENTURE II Negro. Gris AF			
+ESB5710DT	sin_ficha	VENTURE 3 Negro. Transparente AF			
+ESB5720DT	sin_ficha	VENTURE 3 Negro. Gris AF			
+EGB10010TM	sin_ficha	TORSER Negro. Transparente H2MAX AF			
+ESBB5010DT	sin_ficha	HIGHLANDER Negro. Transparente AF			
+ESBB5020DT	sin_ficha	HIGHLANDER Negro. Gris AF			
+ESBG5080DT	sin_ficha	HIGHLANDER PLUS Negro. I/O AF			
+ESBG10610DT	sin_ficha	CROSSOVER Negro. Transparente H2X			
+ESBG10620DT	sin_ficha	CROSSOVER Negro. Gris H2X			
+ESGL10610DT	sin_ficha	CROSSOVER Gris/Lima. Transparente H2X			
+ESGL10210STMFP	sin_ficha	FYXATE FOAM PADDED Gris/Lima. Transparente H2MAX AF			
+ESGL10210ST	sin_ficha	FYXATE Gris/Lima. Transparente AF			
+ESGL10220ST	sin_ficha	FYXATE Gris/Lima. Gris AF			
+ESB9310ST	sin_ficha	PROXIMITY Negro. Transparente AF			
+ESB9310STM	sin_ficha	PROXIMITY Negro. Transparente H2MAX AF			
+ESB9380ST	sin_ficha	PROXIMITY Negro. Indoor/Outdoor AF			
+ESB5621D	sin_ficha	GOLIATH Negro. Polarizado			
+ESB10420D	sin_ficha	VELAR Negro. Gris			
+ESB10465D	sin_ficha	VELAR Negro. Ice Azul Espejizado			
+ESBRF10445D	sin_ficha	VELAR Negro. Ice Naranja Espejizado			
+ESB2810ST	sin_ficha	RENDEZVOUS Negro. Transparente AF			
+ESB2820S	sin_ficha	RENDEZVOUS Negro. Gris			
+ESB2840S	sin_ficha	RENDEZVOUS Negro. Naranja			
+ESGL10110D	con_ficha	SITECORE Gris/Lima. Transparente	ANSI Z87.1+; EN 166; CSA Z94.3	Lentes: 2 C - 1.2 P 1 F CE; Patillas: CE P EN166 F	Sitecore_F_SIBOL_ES
+ESGL10110DTM	con_ficha	SITECORE Gris/Lima. Transparente H2MAX AF	ANSI Z87.1+; EN 166; CSA Z94.3	Lentes: 2 C - 1.2 P 1 F K N CE; Patillas: CE P EN166 F	Sitecore_F_SIBOL_ES
+ESGL10120DTM	con_ficha	SITECORE Gris/Lima. Gris H2MAX AF	ANSI Z87.1+; EN 166; CSA Z94.3	Lentes: 5 -2.5 P 1 F K N CE; Patillas: CE P EN166 F	Sitecore_F_SIBOL_ES
+ESGL10180D	con_ficha	SITECORE Gris/Lima. Indoor/Outdoor	ANSI Z87.1+; EN 166; CSA Z94.3	Lentes: 5 -1.7 P 1 F CE; Patillas: CE P EN166 F	Sitecore_F_SIBOL_ES
+ESB3310E	sin_ficha	ZONE II Negro. Transparente			
+ESB3320E	sin_ficha	ZONE II Negro. Gris			
+ESB3345E	sin_ficha	ZONE I Inegro. Naranja			
+ESB3375E	sin_ficha	ZONE II Negro. Azul Espejizado			
+ESB8610D	sin_ficha	EVER-LITE Negro. Transparente			
+ESB8610DT	sin_ficha	EVER-LITE Negro. Transparente AF			
+ESB8610DTM	sin_ficha	EVER-LITE Negro. Transparente H2MAX AF			
+ESB8620D	sin_ficha	EVER-LITE Negro. Gris			
+ESB8620DT	sin_ficha	EVER-LITE Negro. Gris AF			
+ESB8620DTM	sin_ficha	EVER-LITE Negro. Gris H2MAX AF			
+ESB8624D	sin_ficha	EVER-LITE Negro. Fotocromático			
+ESB8630D	sin_ficha	EVER-LITE Negro. Ambar			
+ESB8680D	sin_ficha	EVER-LITE Negro. Indoor/Outdoor			
+ESB8680DT	sin_ficha	EVER-LITE Negro. Indoor/Outdoor AF			
+ES5810S	sin_ficha	ITEK Transparente. Transparente			
+ES5810ST	sin_ficha	ITEK Transparente AF. Transparente AF			
+ES5820ST	sin_ficha	ITEK Gris AF.			
+ES5830S	sin_ficha	ITEK Ambar. Ambar			
+ES10910S	sin_ficha	LEGACY. Transparente			
+ES10910STM	sin_ficha	LEGACY. Transparente H2MAX AF			
+ES10920S	sin_ficha	LEGACY. Gris			
+ES10920STM	sin_ficha	LEGACY. Gris H2MAX AF			
+ES10960SF	sin_ficha	LEGACY. IR3			
+ES10950SF	sin_ficha	LEGACY. IR5			
+ES9710S	sin_ficha	NESHOBA. Transparente			
+ES9710ST	sin_ficha	NESHOBA. Transparente AF			
+ES9720S	sin_ficha	NESHOBA. Gris			
+ES9720ST	sin_ficha	NESHOBA. Gris AF			
+ESB9510S	sin_ficha	TRULOCK Negro. Transparente			
+ESB9510ST	sin_ficha	TRULOCK Negro. Transparente AF			
+ESB9520S	sin_ficha	TRULOCK Negro. Gris			
+ES4110S	sin_ficha	INTRUDER Transparente. Transparente			
+ES4110ST	sin_ficha	INTRUDER Transparente. Transparente AF			
+ES4120S	sin_ficha	INTRUDER Gris. Gris			
+ES4120ST	sin_ficha	INTRUDER Gris. Gris AF			
+ES4130S	sin_ficha	INTRUDER Ambar. Ambar			
+ES3210S	sin_ficha	ALAIR Transparente. Transparente			
+ES3210ST	sin_ficha	ALAIR Transparente. Transparente AF			
+ES3220S	sin_ficha	ALAIR Gris. Gris			
+ES3230S	sin_ficha	ALAIR Ambar. Ambar			
+ESN410S	sin_ficha	INTEGRA Azul.Transparente			
+ESB410S	sin_ficha	INTEGRA Negro. Transparente			
+ESB420S	sin_ficha	INTEGRA Negro. Gris			
+ES510S	sin_ficha	SOLO Transparente.			
+WSB12102107	con_ficha	BOGA Policarbonato KN incoloro	EN166; EN170	Montura: PS 166 3 4 BT CE; Ocular: 2C-1.2 PS 1 BT KN CE	BOGA_SBL_esp
+EGG504TSHIELD	sin_ficha	CAPSTONE + SHIELD (Pantalla) . Transparente AF			
+ECAPSHIELD	sin_ficha	SHIELD ( Pantalla ) y Correa			
+VPACK6	sin_ficha	6 x Viseras desprendibles desechables Transparente			
+EG604T2	sin_ficha	CAPSTONE Gris. Transparente AF			
+EGG504T	sin_ficha	CAPSTONE Gris. Transparente AF			
+EG704T	con_ficha	GOGGLE- salpicaduras de productos químicos Gris. Transparente AF	EN166	Lentes: 2C - 1.2 P 1 BT CE; Montura: P EN166 3 BT CE	EG704T_F_SIBOL_ESP_1
+EG205	sin_ficha	GOGGLE- salpicaduras de productos químicos			
+WSB10000647	sin_ficha	Cordón sujeta gafas negro			
+WSB10000621	sin_ficha	Funda limpiadora de gafas			
+WSB10000617	sin_ficha	Funda rígida de transporte			
+EVGSB88KIT	sin_ficha	VENTURE Gear Drop Zone Negro			
+WSB10000214	con_ficha	ADAPTADOR a cabeza TUCAN 2	EN 166; EN 1731:2006; EN166/EN169/EN170/EN171 según marcado (visores)	PS EN 166 3 BT CE/ PS EN 166 389 AT CE/PS EN 1731:2006 F	TUCAN_2_HOLDER_SBL_esp
+WSB10000194	con_ficha	VISOR Policarbonato incoloro. 200mm	EN166; EN169; EN170; EN171	PS 2 BT CE (ficha Tucan 2); PS 1 BT CE (ficha Screen Holder); PS 1 BT CE (ficha Universal Holder)	ALUM_UNIVERSAL_HOLDER_SBL_esp
+WSB10000198	con_ficha	VISOR Acetato incoloro. 200mm	EN166; EN169; EN170; EN171	PS 1 FT CE (ficha Tucan 2); PS 1 FT CE (ficha Screen Holder); PS 1 FT CE (ficha Universal Holder)	ALUM_UNIVERSAL_HOLDER_SBL_esp
+WSB10000204	con_ficha	VISOR Policarbonato incoloro rígido. Arco eléctrico	EN166; EN169; EN170; EN171	2C-1,2 PS 1 AT 89 CE (ficha Tucan 2); 2C-1,2 PS 1 AT 89 CE (ficha Screen Holder); 2C-1,2 PS 2 AT 9 CE (ficha Universal Holder)	ALUM_UNIVERSAL_HOLDER_SBL_esp
+WSB10000232	con_ficha	VISOR Policarbonato oro DIN 5 hornos	EN166; EN169; EN170; EN171	4-5 UHL 1 B 9 CE (ficha Tucan 2); 4-5 UHL 1 B 9 CE (ficha Screen Holder); 4-5 UHL 1 B 9 CE (ficha Universal Holder)	ALUM_UNIVERSAL_HOLDER_SBL_esp
+WSB10000227	con_ficha	VISOR Policarbonato soldadura T5	EN166; EN169; EN170; EN171	5 PS 2 AT 9 CE (ficha Tucan 2); 5 PS 2 AT 9 CE (ficha Screen Holder); 5 PS 2 AT 9 CE (ficha Universal Holder)	ALUM_UNIVERSAL_HOLDER_SBL_esp
+WSB10000203	con_ficha	ADAPTADOR a casco Screen Holder	EN 166; EN 1731:2006	PS EN 166 3 BT CE/ PS EN 166 389 AT CE/PS EN 1731:2006 F	SCREEN_HOLDER_SBL_esp
+WSB10000230	con_ficha	ADAPTADOR a casco universal de aluminio	EN 166	PS EN 166 39 AT CE	ALUM_UNIVERSAL_HOLDER_SBL_esp
+WSB10000210	con_ficha	ADAPTADOR Universal Aluminio 28772 a casco 3772	EN166/ EN171 según marcado	UHL 166 BT CE (ficha visor oro); UHL 166 BT 9 CE (ficha visor mixto); Aluminium visor carrier: UHL 166 BT CE	ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp
+WSB10000158	con_ficha	VISOR Policarbonato oro. DIN 5 horno a casco 3772	EN166/ EN171 según marcado; EN 166; EN 167; EN 168	4-5 UHL 1 BT 9 CE 0196; 4-5 UHL 1 BT 9 CE 0196	ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp
+WSB10000238	con_ficha	VISOR Mixto Incoloro+ Oro/ Verde	EN ISO 16321-1:2022	Visor incoloro: 16321 UHL UL 1,2 ET HM 9 CE; Visor oro/DIN 5: 16321 UHL R5 ET HM 9 CE	ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp
+EPM8010	con_ficha	Mod 8010. GRIS SNR 30 dB		SNR 30 dB (H 32 M 29 L 21); NRR 25 dB	EPM80_series_CE_F_SIBOL_ESP_1
+811004-10P	sin_ficha	Auricular Classic XLS Headband Black PVC 31dB			
+812004-10P	sin_ficha	Auricular Classic EXC Headband Black PVC 32dB			
+813004-10P	con_ficha	Auricular Classic HPE Headband Black PVC 34dB	EN 352-1:2020; EN 352-3:2020; EN 352-4/A1:2005; EN 352-8:2008	Diadema: SNR 34 dB (H 35 M 31 L 26); Diadema: NRR 26 dB	SIBOL_AURICULAR_CLASSIC_HPE_ESP_F
+51000-04-S	con_ficha	Auricular left/RIGHT CO Pro Med Headband Black PVC	EN 352-1:2002; EN 352-3:2002; EN 352-4/A1:2005; EN 352-8:2008	Diadema: SNR 27 dB (H 31 M 24 L 15); Casco: SNR 27 dB (H 31 M 24 L 16); Niveles de criterio diadema (dB): H 116 M 108 L 95	AURICULAR_ELECTRONICO_ESP_F
+84000-04-B-S	con_ficha	Auricular Sharp Headband Black TPE incl. Boom Mic	EN 352-1:2002; EN 352-3:2002; EN 352-4/A1:2005; EN 352-8:2008	Diadema, anillo de espuma: SNR 29 dB (H 35 M 26 L 19); Niveles de criterio diadema (dB): H 116,6 M 105,5 L 97,1	SIBOL_AURICULAR_SHARP_ESP_F
+WSB16102001	con_ficha	IRIS II, KARA, IDRA: Auricular a casco SILENTO: 24dB	EN 352-3	SNR 24 dB (H 27 M 21 L 14)	SILENTO_SBL_esp
+WSB16101005	con_ficha	Dispensador de tapones. Incluye tapones 500 pares: 34dB	EN 352-2:2002	SNR 34 dB (H 33 M 31 L 28)	DCMAX_Tapon_desechable_SBL_esp
+PD500R	sin_ficha	500 Pares Tapon Desechable			
+DP1000	con_ficha	200 Pares Tapon Desechable		SNR 38 dB	DP1000_SIBOL_ESP
+DP1001	con_ficha	100 Pares Tapon Desechable con cordón	ANSI S3.19-1974	SNR 37 dB; NRR 31 dB	DP1001_SBL_eng
+RP3001	con_ficha	50 Pares Tapon Reutilizable con cordón	ANSI S3.19; CE EN-352:2002 (según la ficha, «algunas opciones»)	SNR 30 dB; NRR 25 dB	RP3001_CE_F_ESP
+27171-08-S	sin_ficha	TAPON SmartEar Green (M/L)			
+27170-07-S	sin_ficha	TAPON SmartEar impulse orange (M/L)			
+EBP3000	con_ficha	Diadema 27 dB. Paquete de 10 Unidades. NOVEDAD	ANSI S3.19; EN 352-2:2002	SNR 27; NRR 22 dB	EBP3000_TAPON_DIADEMA_ENG
+WSB16101025	con_ficha	PAR TAPON A MEDIDA PASSTOP OS+. 27 dB	NF EN 352-2:2020	Passtop O.S+: SNR 30 dB (H 31 M 27 L 26)	2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1
+WSB16101025B	con_ficha	PAR TAPONES PASSTOP OS+ BM.27 dB	NF EN 352-2:2020	Passtop O.S+: SNR 30 dB (H 31 M 27 L 26)	2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1
+WSB16101025CO	con_ficha	PAR TAPON A MEDIDA PASSTOP OS+ CONQUE.27 dB	NF EN 352-2:2020	Passtop O.S+: SNR 30 dB (H 31 M 27 L 26)	2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1
+WSB16101025BCO	con_ficha	PAR TAPONES PASSTOP OS+ BM CONQUE.27 dB	NF EN 352-2:2020	Passtop O.S+: SNR 30 dB (H 31 M 27 L 26)	2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1
+WSB16101024OR	con_ficha	PAR TAPON A MEDIDA PASSTOP OR 1. 32 dB	NF EN 352-2:2020	Passtop O.R1: SNR 34 dB (H 35 M 32 L 29)	2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1
+WSB16101024BOR	con_ficha	PAR TAPONES PASSTOP OR 1 BM. 32 dB	NF EN 352-2:2020	Passtop O.R1: SNR 34 dB (H 35 M 32 L 29)	2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1
+WSB16101024ORCo	con_ficha	PAR TAPON A MEDIDA PASSTOP OR 1 CONQUE.32 dB	NF EN 352-2:2020	Passtop O.R1: SNR 34 dB (H 35 M 32 L 29)	2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1
+WSB16101024BORCO	con_ficha	PAR TAPONES PASSTOP OR 1 BM CONQUE.32 dB	NF EN 352-2:2020	Passtop O.R1: SNR 34 dB (H 35 M 32 L 29)	2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1
+WSB16101060	sin_ficha	FastMatrix (kit toma de improntas)			
+WSB10000102	con_ficha	Casco IDRA blanco	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365; NF EN 166:2002 (pantalla)	EN 397 opcionales: -20 °C; 440V~; EN 50365: clase 0 (doble triángulo), ensayo 5.000 V / rigidez 10.000 V; PREN 50365: ensayo 20.000 V / rigidez 30.000 V; Pantalla: clase óptica 2; UV 2-1,2; B; 3; 8; 9; K; N	IDRA_F_ES
+WSB10000197	con_ficha	Casco IDRA 2 blanco	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365; NF EN 166:2002 (pantalla)	EN 397 opcionales: -30 °C; 440V~; EN 50365: clase 0 (doble triángulo), ensayo 5.000 V / rigidez 10.000 V; PREN 50365: ensayo 20.000 V / rigidez 30.000 V; Pantalla: clase óptica 1; UV 2-1,2; B; 3; 8; 9; K; N	IDRA2_F_ES
+WSB10000240	con_ficha	Casco IRIS II blanco. C/Ventilación. Gafa incorporada	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365; NF EN 166:2002 (gafas)	EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); LD; EN 50365: clase 0 (solo modelo sin ventilación EBT); Gafas: clase óptica 1; incoloras 2-1,2; oscuras 5-3,1; F	IRIS_2_F_ES
+WSB10000241	con_ficha	Casco IRIS II blanco. S/Ventilación. Gafa incorporada	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365; NF EN 166:2002 (gafas)	EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); LD; EN 50365: clase 0 (solo modelo sin ventilación EBT); Gafas: clase óptica 1; incoloras 2-1,2; oscuras 5-3,1; F	IRIS_2_F_ES
+WSB10000242	con_ficha	Casco IRIS II blanco. C/Ventilación C/Porta Tarjetas. Gafa incorporada	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365; NF EN 166:2002 (gafas)	EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); LD; EN 50365: clase 0 (solo modelo sin ventilación EBT); Gafas: clase óptica 1; incoloras 2-1,2; oscuras 5-3,1; F	IRIS_2_F_ES
+WSB10000119	con_ficha	Casco KARA blanco. S/Ventilación S/Visera	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365	EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); EN 50365: clase 0 (solo modelo sin ventilación EBT)	KARA_F_ES
+WSB10000116	con_ficha	Casco KARA blanco. C/Ventilación S/Visera	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365	EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); EN 50365: clase 0 (solo modelo sin ventilación EBT)	KARA_F_ES
+WSB10000124	con_ficha	Casco KARA blanco. S/Ventilación C/Visera	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365	EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); EN 50365: clase 0 (solo modelo sin ventilación EBT)	KARA_F_ES
+WSB10000126	con_ficha	Casco KARA blanco. C/Ventilación C/Visera	NF EN 397+A1:2013; NF EN 50365:2002; PREN 50365	EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); EN 50365: clase 0 (solo modelo sin ventilación EBT)	KARA_F_ES
+WSB10000107	con_ficha	Casco 3772 blanco. Alta temperatura (Hasta 150ºC). Ajuste arnés ROTOR	DIN EN 397	Temperaturas hasta +150 °C (solo con equipamiento interno I/79 GW-R); Salpicaduras de metal (MM); Deformación lateral (LD)	3772_F_ES
+WSB10000239	con_ficha	Kit Casco Forestal completo	EN 397:2012+A1:2012 (casco); EN 352-3:2020 (auriculares); EN 166 (2001) (visor); EN 1731:2006 (visor)	Auriculares: SNR 25 dB	KIT_FORESTAL_F_ES
+WSB10000307	con_ficha	IRIS II, KARA, IDRA, IDRA 2: Lámpara 250 lúmenes			FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307
+WSB10000301	con_ficha	IRIS II: Gafa. Clase Óptica 1	NF EN 166:2002; NF EN 170:2003	Clase óptica 1; incolora 2-1,2; F (impacto baja energía 45 m/s)	IRIS_2_F_ES
+WSB10000303	con_ficha	KARA: Gafa de protección incolora	NF EN 166:2002; NF EN 170:2003	Clase óptica 1 (en curso); incolora 2-1,2; B (impacto media energía 120 m/s)	KARA_F_ES
+WSB10000312	con_ficha	KARA : Gafa de protección gris Solar	NF EN 166:2002; NF EN 172/A2:2001	Gafa oscura: filtro solar uso industrial 5-3,1 (filtro muy oscuro); B (impacto media energía 120 m/s); clase óptica 1 (en curso)	KARA_F_ES
+WSB10000302	con_ficha	IDRA:Visor Policarbonato Antirrayado Antiempañante incoloro. Arco eléctrico. Clase óptica 1	NF EN 166:2002; NF EN 170:2003	Clase óptica 2; UV 2-1,2; B; 3; 8 (arco eléctrico de cortocircuito); 9; K; N	IDRA_F_ES
+WSB10000313	con_ficha	IDRA 2: Visor Policarbonato Antirrayado Antiempañante incoloro. Arco eléctrico. Clase óptica 1	NF EN 166:2002; GS ET 29	Clase óptica 1; UV 2-1.2; B; 3; 8; K; Además 9 y N según la ficha del casco; GS ET 29 ensayo 4 kA (clase 1)	IDRA2_F_ES
+WSB35000114	con_ficha	IDRA 2: Barboquejo 4 puntos. C/Mentonera C/ Velcro gris	NF EN 397+A1:2013 (rotura de anclajes)		Barboquejos_2_et_4_points_EN
+WSB35000110	con_ficha	IRIS II, KARA: Barboquejo 2 puntos algodón S/Mentonera	NF EN 397+A1:2013 (rotura de anclajes)		Barboquejos_2_et_4_points_EN
+WSB35000103	con_ficha	IRIS II, KARA::Barboquejo 2 puntos algodón C/Mentonera	NF EN 397+A1:2013 (rotura de anclajes)		Barboquejos_2_et_4_points_EN
+WSB35000106	con_ficha	IDRA, IRIS II, KARA: Barboquejo 4 puntos. S/Mentonera S/Velcro	NF EN 397+A1:2013 (rotura de anclajes)		Barboquejos_2_et_4_points_EN
+WSB35000107	con_ficha	IDRA, IRIS II, KARA: Barboquejo 4 puntos. C/ Mentonera C/ Velcro negro	NF EN 397+A1:2013 (rotura de anclajes)		Barboquejos_2_et_4_points_EN
+WSB41102009	sin_ficha	IDRA 2: Arnés textil casco IDRA II			
+WSB41102010	sin_ficha	IRIS II: Arnés textil casco IRIS II			
+WSB41102006	sin_ficha	IDRA: Arnés textil casco IDRA I			
+WSB41102007	sin_ficha	KARA: Arnés textil casco KARA			
+WSB35000104	con_ficha	IRIS II, KARA, IDRA, IDRA 2: Banda anti sudor frente	NF EN 397 (ensayado según)		BANDA_ANTISUDOR_CASCO_KARA_ingles
+WSB10000314	sin_ficha	IRIS II, KARA, IDRA, IDRA 2: Porta-tarjetas			
+WSB35000115	sin_ficha	IRIS II, KARA, IDRA, IDRA 2: Juego de pegatinas reflectantes. Color gris (6 uds)			
+WSB15110001	con_ficha	CORTINA verde. 1.400 mm ancho x 1.800 mm alto. Ganchos incluidos	EN ISO 25980		CORTINAS_F_ES
+WSB15110002	con_ficha	CORTINA roja. 1.400 mm ancho x 1.800 mm alto. Ganchos incluidos	EN ISO 25980		CORTINAS_F_ES
+WSB15110003	con_ficha	CORTINA bronce . 1.400 mm ancho x 1.800 mm alto. Ganchos incluidos	EN ISO 25980		CORTINAS_F_ES
+WSB15120001	con_ficha	BIOMBO 1C verde . 1.400 mm ancho x 2.000 mm alto			BIOMBO_1C_F_ES
+WSB15130001	con_ficha	BIOMBO 3C verde . Estructura con ruedas y dos brazos plegables.			BIOMBO_3C_F_ES
+WSB15120002	con_ficha	BIOMBO 1C rojo. 1.400 mm ancho x 2.000 mm alto			BIOMBO_1C_F_ES
+WSB15130002	con_ficha	BIOMBO 3C rojo. Estructura con ruedas y dos brazos plegables.			BIOMBO_3C_F_ES
+WSB15302110	sin_ficha	Juego de ganchos para cortina estandar (7 unidades)			
+WSB90102206	sin_ficha	LAMA verde 570 mm ancho x 1 mm espesor			
+WSB90102215	sin_ficha	LAMA verde 300 mm ancho x 2 mm espesor			
+WSB90102217	sin_ficha	LAMA bronce 300 mm ancho x 2 mm espesor			
+WSB15119902	no_aplica	Corte y perforación de lamas			
+WSB99000010	con_ficha	GKPF. Tejido anticalórico. Ancho 1.000 mm			GKPF_F_ES
+WSB99000012	con_ficha	PKD .Tejido anticalórico. Ancho 1.000 mm	BS 476 parte 7; BS 476 parte 8; ISO 834 - NT Fire 005	BS 476-7: Clase 1 (propagación superficial de llama); BS 476-8: 1 hora; Cortina de humo ISO 834 - NT Fire 005: clase F60	PKD_F_ES
+300160000	con_ficha	MANTA APAGAFUEGO 1,5x1,5	EN 1869/97		MANTAS_APAGAFUEGOS_SP
+300170000	con_ficha	MANTA APAGAFUEGO 1x1	EN 1869/97		MANTAS_APAGAFUEGOS_SP
+300180000	con_ficha	MANTA APAGAFUEGO 1x2			MANTAS_APAGAFUEGOS_SP
+300190000	con_ficha	MANTA APAGAFUEGO 2x2			MANTAS_APAGAFUEGOS_SP
+340100000	sin_ficha	TRAJE ALUMINIZADO HOMOLOGACION SOLAS MED			
+ZB0000003	no_aplica	CURSO DE FORMACION SOBRE USO DE LOS EPIS			
+159050000	no_aplica	FIT TEST CUANTITATIVO (CNC/CNP)			
+ZB0000002	no_aplica	ASESORAMIENTO PARA LA ELECCION DEL EPI			
+ZB0000013	no_aplica	ESTUDIO DE VIALBILIDAD PARA NUEVOS PRODUCTOS			
+ZB0000026	no_aplica	USO DEL LABORATORIO PARA TEST QUIMICOS/FISICOS			
+GL406	con_ficha	Guante PU 13g poliéster · EN 388 3131X (ficha técnica)	EN 388; ANSI/ISEA 105; EN ISO 21420	EN 388: 3131X (abrasión 3, corte 1, desgarro 3, perforación 1, TDM-100 X); ANSI/ISEA 105: corte A1, abrasión 3, perforación 2	GL406_ProductSheet_ES
+GL601	con_ficha	Guante Microfoam Nitrile 15g · EN 388 4121X (folleto 2026)	EN 388; ANSI/ISEA 105; EN ISO 21420	EN 388: 4131X (abrasión 4, corte 1, desgarro 3, perforación 1, TDM-100 X); ANSI/ISEA 105: corte A1, abrasión 6, perforación 2	GL601_CE_HiRes_ES_pdf
+GL605	con_ficha	Guante Sandy/Smooth Nitrile 15g impermeable · EN 388 4?43X según folleto (confirmar ficha)	EN 388; ANSI/ISEA 105; EN ISO 21420	EN 388: 4131X (abrasión 4, corte 1, desgarro 3, perforación 1, TDM-100 X); ANSI/ISEA 105: corte A1, abrasión 6, perforación 2	GL605_V2_CE_HiRes_ES
+GL407C	con_ficha	Guante PU 18g Corte D táctil · EN 388 3X42D (folleto 2026)	EN 388; ANSI/ISEA 105; EN ISO 21420	EN 388: 3X42D (abrasión 3, corte X, desgarro 4, perforación 2, TDM-100 D); ANSI/ISEA 105: corte A4, abrasión 3, perforación 3	GL407C_CE_Product_Sheet_HiRes_ES
+GL608C	con_ficha	Guante Sandy Nitrile 13g Corte F · EN 388 4X43F (folleto 2026)	EN 388; ANSI/ISEA 105; EN ISO 21420	EN 388: 4X43F (abrasión 4, corte X, desgarro 4, perforación 3, TDM-100 F); ANSI/ISEA 105-2016: corte A6, abrasión 4, perforación 4	GL608C_ProductSheet_HiRes_ES
+GL613C	con_ficha	Guante Microfoam Nitrile 18g Corte D táctil · EN 388 4X42E/D (folleto; confirmar ficha)	EN 388; ANSI/ISEA 105; EN ISO 21420	EN 388: 4X42D (abrasión 4, corte X, desgarro 4, perforación 2, TDM-100 D); ANSI/ISEA 105: corte A4, abrasión 5, perforación 3	GL613C_Product_Sheet_HiRes_ES
+GL506C	con_ficha	Guante Full Dip Sandy Latex 13g Corte E forro polar · EN 388 3X43E + EN 511 frío contacto 2 (ficha técnica)	EN 388; ANSI/ISEA 105; EN 511; EN ISO 21420	EN 388: 3X43E (abrasión 3, corte X, desgarro 4, perforación 3, TDM-100 E); ANSI/ISEA 105: corte A5, abrasión 5, perforación 4; EN 511: X2X (frío convectivo X, frío por contacto 2, impermeabilidad al agua X)	GL506C_ProductSheet_ES
+GL610C	con_ficha	Guante Sandy Nitrile 3/4 Dip 13g Impacto Corte E velcro · EN 388 4X43EP (ficha técnica)	EN 388; ANSI/ISEA 105; ANSI/ISEA 138; EN ISO 21420	EN 388: 4X43EP (abrasión 4, corte X, desgarro 4, perforación 3, TDM-100 E, impacto P); ANSI/ISEA 105-2016: corte A6, abrasión 6, perforación 4; ANSI/ISEA 138-2019: impacto 2	GL610C_ProductSheet_ES
+GL609C	con_ficha	Guante Sandy Nitrile palma 13g Impacto Corte E · EN 388 4X43EP (ficha técnica)	EN 388; ANSI/ISEA 105; ANSI/ISEA 138; EN ISO 21420	EN 388: 4X43EP (abrasión 4, corte X, desgarro 4, perforación 3, TDM-100 E, impacto P); ANSI/ISEA 105-2016: corte A6, abrasión 6, perforación 4; ANSI/ISEA 138-2019: impacto 2	GL609C_ProductSheet_ES
+GL807CHT	sin_ficha	Guante sintético palma silicona Impacto Corte F			

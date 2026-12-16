@@ -1,0 +1,3873 @@
+{
+ "111200000": {
+  "descripcion_tarifa": "SEMIMASCARA ST85",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [
+   {
+    "v": "Dos válvulas de exhalación con membrana de goma protegidas por precámara",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 30
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 30
+   },
+   {
+    "v": "Arnés de cuatro anclajes con cinta elástica, apoyo de nuca en polietileno y cuatro hebillas de ajuste rápido",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 30
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1 para filtros de hasta 300 g",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 30
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Descontaminable y desmontable en todos sus componentes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 30
+   },
+   {
+    "v": "Compatible con filtros de rosca serie 100/200 (100, 200, 201, 202, 203)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos solo del catálogo Spasciani 2024 en inglés. El catálogo no cita norma (EN 140) ni certificación para la ST 85."
+ },
+ "WSB14051006": {
+  "descripcion_tarifa": "RESPIRATOR DIN. Goma negra. Arnés estándar",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "RESPIRATOR_DIN_SBL_esp_2024",
+   "RESPIRATOR_DIN_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 140:1998",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Semimáscara mono filtro",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación: ABS",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: goma",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 2
+   },
+   {
+    "v": "Cinta elástica: poliéster y caucho",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 2
+   },
+   {
+    "v": "Válvula de exhalación: ABS",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 2
+   },
+   {
+    "v": "Portafiltros: ABS",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 2
+   },
+   {
+    "v": "No produce alergias ni dermatosis",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "145 g aprox.",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Rosca de 40 mm para filtros rosca DIN EN 148 de peso inferior a 300 g",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Pérdida de hermeticidad hacia el interior menor del 2 %",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación: <0,5 mbar a 30 l/min; <1,3 mbar a 95 l/min; <2,0 mbar a 160 l/min; exhalación <3,0 mbar a 160 l/min",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   },
+   {
+    "v": "Atalaje a coronilla con puntos de sujeción integrados en el cuerpo",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -5 °C y +35 °C, HR máx. 75 %",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 1 unidad",
+    "f": "RESPIRATOR_DIN_SBL_esp_2024",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Hay dos fichas en español que discrepan en los filtros certificados: la de 2024 dice filtros rosca DIN EN 148 de menos de 300 g; la antigua (RESPIRATOR_DIN_SBL_esp p.1) limita la certificación a la serie 982 de Sibol (982 A2, 982 K2, 982 P3, 982 A2P3, 982 K2P3). Se usa la de 2024. La tarifa dice «Goma negra, arnés estándar»; la ficha solo dice «Goma»."
+ },
+ "113020000": {
+  "descripcion_tarifa": "MASCARA TR 2002 CL2 VISOR POLICARBONATO AZUL",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_113020000_TR2002_CL2_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara entera clase 2",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación (membrana) y válvula de inhalación en el grupo conector; semimáscara interna",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: TPE",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés de cabeza: EPDM, cinco brazos",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "580 g aprox.",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipos autónomos de sobrepresión",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo con racor EN 148-1",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   },
+   {
+    "v": "Admite cartuchos Spasciani serie 2000 a pares con adaptador DUPLA cód. 157900000",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (NaCl): máx. permitida 0,05 %, medida 0,003 %",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   },
+   {
+    "v": "Facial con doble borde de contacto; dispositivo fónico",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 250x190x140 mm; cajas de 6 unidades",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "113030000": {
+  "descripcion_tarifa": "MASCARA TR 2002 CL3 TALLA UNICA VISOR ANTIRAYADO NEGRA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_113030000_TR2002_CL3_antisfriso_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara entera clase 3",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación (membrana) y válvula de inhalación en el grupo conector; semimáscara interna",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato con tratamiento antidisolvente y antirrayado",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés de cabeza: EPDM, cinco brazos",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "630 g aprox.",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipos autónomos de sobrepresión",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo con racor EN 148-1",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Admite cartuchos Spasciani serie 2000 a pares con adaptador DUPLA cód. 157900000",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (NaCl): máx. permitida 0,05 %, medida 0,003 %",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Facial con doble borde de contacto; dispositivo fónico",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 250x190x140 mm; cajas de 6 unidades",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha no indica talla ni color (la tarifa dice talla única, negra)."
+ },
+ "1130300ML": {
+  "descripcion_tarifa": "MASCARA TR 2002 CL3 L/M VISOR ANTIRAYADO NEGRA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_113030000_TR2002_CL3_antisfriso_ES",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara entera clase 3",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación (membrana) y válvula de inhalación en el grupo conector; semimáscara interna",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [
+   {
+    "v": "TR 2002 CL3 FULL FACE MASK L/M",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 25
+   },
+   {
+    "v": "M/L (Medium/Large): distancia 120-130 mm",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 26
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato con tratamiento antidisolvente y antirrayado",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés de cabeza: EPDM, cinco brazos",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "630 g aprox.",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipos autónomos de sobrepresión",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo con racor EN 148-1",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Admite cartuchos Spasciani serie 2000 a pares con adaptador DUPLA cód. 157900000",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (NaCl): máx. permitida 0,05 %, medida 0,003 %",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Facial con doble borde de contacto; dispositivo fónico",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 250x190x140 mm; cajas de 6 unidades",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "organismo notificado"
+  ],
+  "aviso": "No hay ficha propia de esta talla: se repiten los datos de la ficha de la TR 2002 CL3 talla única (cód. 113030000). La talla sale del catálogo Spasciani 2024 (inglés); en la tabla de tallas de la p. 26 los códigos aparecen descolocados, compruébese. Tarifa dice «L/M»."
+ },
+ "1130300SM": {
+  "descripcion_tarifa": "MASCARA TR 2002 CL3 M/S VISOR ANTIRAYADO NEGRA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_113030000_TR2002_CL3_antisfriso_ES",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara entera clase 3",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación (membrana) y válvula de inhalación en el grupo conector; semimáscara interna",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [
+   {
+    "v": "TR 2002 CL3 FULL FACE MASK S/M",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 25
+   },
+   {
+    "v": "S/M (Small/Medium): distancia 105-120 mm",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 26
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato con tratamiento antidisolvente y antirrayado",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés de cabeza: EPDM, cinco brazos",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "630 g aprox.",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipos autónomos de sobrepresión",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo con racor EN 148-1",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Admite cartuchos Spasciani serie 2000 a pares con adaptador DUPLA cód. 157900000",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (NaCl): máx. permitida 0,05 %, medida 0,003 %",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Facial con doble borde de contacto; dispositivo fónico",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 250x190x140 mm; cajas de 6 unidades",
+    "f": "ST_113030000_TR2002_CL3_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "organismo notificado"
+  ],
+  "aviso": "No hay ficha propia de esta talla: se repiten los datos de la ficha de la TR 2002 CL3 talla única (cód. 113030000). La talla sale del catálogo Spasciani 2024 (inglés); en la tabla de tallas de la p. 26 los códigos aparecen descolocados, compruébese. Tarifa dice «M/S»."
+ },
+ "113080000": {
+  "descripcion_tarifa": "MASCARA TR 2002 CL3 SILICONA VISOR ANTIRAYADO",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_113080000_TR2002_CL3_Sil_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara entera clase 3",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación (membrana) y válvula de inhalación en el grupo conector; semimáscara interna",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: silicona",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato con tratamiento antidisolvente y antirrayado",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés de cabeza: EPDM, cinco brazos",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "630 g aprox.",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipos autónomos de sobrepresión",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo con racor EN 148-1",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 1
+   },
+   {
+    "v": "Admite cartuchos Spasciani serie 2000 a pares con adaptador DUPLA cód. 157900000",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (NaCl): máx. permitida 0,05 %, medida 0,003 %",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 1
+   },
+   {
+    "v": "Facial con doble borde de contacto; dispositivo fónico",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 250x190x140 mm; cajas de 6 unidades",
+    "f": "ST_113080000_TR2002_CL3_Sil_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "En la tabla de resistencia de la ficha (p.1) la medición de inspiración a 95 l/min figura como 1,9 mbar frente a 0,9 en las otras TR 2002 (posible errata). Ficha con título «SILICON» en p.2."
+ },
+ "112190000": {
+  "descripcion_tarifa": "MASCARA TR 82 VISOR POLICARBONATO",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_112190000_TR_82_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara clase 3",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación y válvula de inspiración en un solo cuerpo con el racor; semimáscara interna",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés: EPDM, cinco brazos",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "570 g aprox.",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento EPI (UE) 2016/425",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipo autónomo a sobrepresión",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo con racor EN 148-1",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (SF6): máx. permitida 0,05 %, medida <0,03 %",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia: inspiración 0,1 mbar a 30 l/min y 0,5 mbar a 95 l/min; expiración 2,2 mbar",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico; dispositivo fónico",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 230x175x125 mm; cajas de 6 unidades",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "112240000": {
+  "descripcion_tarifa": "MASCARA TR 82 VISOR ANTIRAYADO",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_112240000_TR_82_antisfriso_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara clase 3",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación y válvula de inspiración en un solo cuerpo con el racor; semimáscara interna",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato con tratamiento antirrayado y antidisolvente",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés: EPDM, cinco brazos",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "570 g aprox.",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento EPI (UE) 2016/425",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipo autónomo a sobrepresión",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo con racor EN 148-1",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (SF6): máx. permitida 0,05 %, medida <0,03 %",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia: inspiración 0,1 mbar a 30 l/min y 0,5 mbar a 95 l/min; expiración 2,2 mbar",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico; dispositivo fónico",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 230x175x125 mm; cajas de 6 unidades",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "112170000": {
+  "descripcion_tarifa": "MASCARA TR 82 SILICONA VISOR ANTIRAYADO",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_112170000_TR_82_S_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara clase 3",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación y válvula de inspiración en un solo cuerpo con el racor; semimáscara interna",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: silicona",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato con tratamiento antirrayado y antidisolvente",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés: EPDM, cinco brazos",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "580 g aprox.",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento EPI (UE) 2016/425",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipo autónomo a sobrepresión",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 con racor EN 148-1",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (SF6): máx. permitida 0,05 %, medida <0,03 %",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia: inspiración 0,1 mbar a 30 l/min y 0,5 mbar a 95 l/min; expiración 2,2 mbar",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico; dispositivo fónico",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 230x175x125 mm; cajas de 6 unidades",
+    "f": "ST_112170000_TR_82_S_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha no indica el color de la silicona."
+ },
+ "112220000": {
+  "descripcion_tarifa": "MASCARA TR 82 DE CRISTAL SEGURIDAD",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_112220000_TR_82_vetro_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara clase 3",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación y válvula de inspiración en un solo cuerpo con el racor; semimáscara interna",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: cristal segurizado",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés: EPDM, cinco brazos",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "650 g aprox.",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento EPI (UE) 2016/425",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipo autónomo a sobrepresión",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso con dispositivos a depresión dotados de racor roscado EN 148-1",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (SF6): máx. permitida 0,05 %, medida <0,03 %",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia: inspiración 0,1 mbar a 30 l/min y 0,5 mbar a 95 l/min; expiración 2,2 mbar",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico; dispositivo fónico",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 230x175x125 mm; cajas de 6 unidades",
+    "f": "ST_112220000_TR_82_vetro_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "En esta ficha el uso se limita a «dispositivos a depresión con racor EN 148-1» (no cita AC190 ni turbo); la tabla de resistencia titula dos veces «Inspiración»."
+ },
+ "112250000": {
+  "descripcion_tarifa": "MASCARA TR 82 SILICONA VISOR CRISTAL SEGURIDAD",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_112250000_TR_82_S_vetro_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara clase 3",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación y válvula de inspiración en un solo cuerpo con el racor; semimáscara interna",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: silicona",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: cristal - vidrio",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés: EPDM, cinco brazos",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "675 g aprox.",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento EPI (UE) 2016/425",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no usar con equipo autónomo a sobrepresión",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso con dispositivos a depresión dotados de racor roscado EN 148-1",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (SF6): máx. permitida 0,05 %, medida <0,03 %",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia: inspiración 0,1 mbar a 30 l/min y 0,5 mbar a 95 l/min; expiración 2,2 mbar",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico; dispositivo fónico",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 230x175x125 mm; cajas de 6 unidades",
+    "f": "ST_112250000_TR_82_S_vetro_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "En esta ficha el uso se limita a «dispositivos a depresión con racor EN 148-1» (no cita AC190 ni turbo)."
+ },
+ "112100000": {
+  "descripcion_tarifa": "MASCARA TR 82 VISOR POLICARBONATO -ENGANCHE PARA CASCOS-",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "DIN 58610",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 29
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara clase 3 (TR 82 E)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 29
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial exterior: EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 29
+   },
+   {
+    "v": "Visor: policarbonato con tratamiento antirrayado y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 29
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 25
+   },
+   {
+    "v": "Dos anclajes para fijar la máscara al casco",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 29
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Diseñada para engancharse a cascos de bomberos, policía y protección civil; palancas para ajustar la tensión de las cintas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 29
+   },
+   {
+    "v": "Alta resistencia a la llama y al calor",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 29
+   },
+   {
+    "v": "Cinta de cuello para transporte",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 29
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos solo del catálogo Spasciani 2024 en inglés (modelo TR 82 E). El catálogo no cita EN 136 para este modelo."
+ },
+ "156710000": {
+  "descripcion_tarifa": "TR 2002 SET ARNES DE CABEZA MASCARA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "118090000": {
+  "descripcion_tarifa": "TR 2002 BOLSA NYLON PARA MASCARA Y FILTRO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "118280000": {
+  "descripcion_tarifa": "TR 82/TR 2002 PACK 10 FILM DE PROTECCION VISOR",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "118290000": {
+  "descripcion_tarifa": "TR 82/TR 2002 MONTURA PARA GAFAS (SIN CRISTALES)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "118040000": {
+  "descripcion_tarifa": "TR 82 ESTUCHE PORTA MASCARA Y FILTRO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "118170000": {
+  "descripcion_tarifa": "TR 82 ARMARIO PLASTICO (VED) PARA 1 MASCARA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Cabinets_for_masks_and_BA"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "ABS con tapa Blindo Light® anti-UV",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   },
+   {
+    "v": "Cintas elásticas de cierre de EPDM",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Armario de pared VED 81 para máscaras y filtros",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   },
+   {
+    "v": "Protege la goma de la luz solar",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   },
+   {
+    "v": "Dimensiones: 400x250x170",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Folleto de Spasciani en italiano/inglés (sin año). No es EPI: no hay norma ni certificación."
+ },
+ "118200000": {
+  "descripcion_tarifa": "TR 82 ARMARIO PLASTICO (WID) PARA 3 MASCARAS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "156150000": {
+  "descripcion_tarifa": "TR 82 SET ARNES DE CABEZA (ARNES + CORREA)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "156870000": {
+  "descripcion_tarifa": "TR 82 VISOR DE CRISTAL SECURIZADO 20 PCS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "160090000": {
+  "descripcion_tarifa": "PACK 300 TOALLITAS HIGIENICAS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica; el catálogo Spasciani 2024 solo lo lista por nombre."
+ },
+ "124150000": {
+  "descripcion_tarifa": "100 P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 143:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 143:2004/A1:2006",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "100 P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Filter 100 P3 R",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Eficacia de filtración 99,99 % (en uso con Turbine, 170 l/min)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 43
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124200000": {
+  "descripcion_tarifa": "200 A2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "200 A2",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "123100000": {
+  "descripcion_tarifa": "201 B2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "201 B2",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "123110000": {
+  "descripcion_tarifa": "201 E2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "201 E2",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124210000": {
+  "descripcion_tarifa": "200 K2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "200 K2",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "123200000": {
+  "descripcion_tarifa": "201 A2B2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "201 A2B2",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "123220000": {
+  "descripcion_tarifa": "201 A2B2E2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "201_A2B2E2_3_filtro_DIN"
+  ],
+  "normas": [
+   {
+    "v": "EN14387:2004",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Filtro antigás clase 2 A2B2E2",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Envoltura: polipropileno",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   },
+   {
+    "v": "Material filtrante: carbón activo",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "220 g aprox.",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Rosca unificada EN 148-1",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Para vapores orgánicos con punto de ebullición >65 °C, gases y vapores inorgánicos y SO2",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 1
+   },
+   {
+    "v": "Compatible con máscaras TR82, TR2002 CL2 y TR2002 CL3 o similares con rosca EN 148-1",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: 1,1 mbar a 30 l/min; 4,7 mbar a 95 l/min",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 1
+   },
+   {
+    "v": "Capacidad a 5000 ppm/30 l/min: A2 C6H12 >40 min; B2 Cl2 >25, H2S >50, HCN 34; E2 SO2 26 min",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno <17 % en volumen; no protege frente a NH3, CO, polvo, humos ni nieblas",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 1
+   },
+   {
+    "v": "Etiqueta: marrón, amarillo y gris",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde fabricación en embalaje original",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   },
+   {
+    "v": "Caja de 4 piezas, 220x220x110 mm",
+    "f": "201_A2B2E2_3_filtro_DIN",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua (sin fecha): cita EN 14387:2004 sin la A1:2008 y sin la edición 2021 que el catálogo Spasciani 2024 (p.33) da para toda la gama. No indica organismo notificado."
+ },
+ "124410000": {
+  "descripcion_tarifa": "202 A2B2E2K2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "202 A2B2E2K2",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124430000": {
+  "descripcion_tarifa": "202 AX",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "202 AX",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124550000": {
+  "descripcion_tarifa": "203 AXP3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "203 AXP3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124450000": {
+  "descripcion_tarifa": "203 AXB2 P3*",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "203 AXB2 P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro. La tarifa marca este artículo con asterisco («203 AXB2 P3*»)."
+ },
+ "124420000": {
+  "descripcion_tarifa": "202 A2P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "202 A2P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "123300000": {
+  "descripcion_tarifa": "202 B2P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "202 B2P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "123310000": {
+  "descripcion_tarifa": "202 E2P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "202 E2P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124320000": {
+  "descripcion_tarifa": "202 K2P3",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_202_K2P3_EN_2024"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "EN 14387:2004+A1:2008 (requisitos de prestaciones)",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Filtro combinado clase 2 gas (K2) y P3 partículas",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Material filtrante: carbón activo y papel filtrante",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "210 g aprox.",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425, EPI de categoría III",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Marcado con organismo notificado 0426",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Para amoniaco (NH3) y derivados, polvos, humos y nieblas",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "Compatible con máscaras TR 82, TR 2002 CL2 y TR 2002 CL3 y semimáscara ST 85 o equivalentes con rosca EN 148-1",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: 1,3 mbar a 30 l/min; 5,2 mbar a 95 l/min",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "K2 NH3 5000 ppm: requerido 40 min, ensayado >50 min",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "P3: penetración NaCl 0,009 % / 0,0003 %; aceite de parafina 0,002 % / 0,0012 % (máx. 0,05 %)",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno <17 % en volumen",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Etiqueta: verde y blanco",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde fabricación en embalaje original",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Caja de 4 piezas, 220x220x105 mm",
+    "f": "ST_202_K2P3_EN_2024",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas"
+  ],
+  "aviso": "Ficha en inglés (Rev.01/2024). No indica marcado R/NR."
+ },
+ "123320000": {
+  "descripcion_tarifa": "202 A2B2P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "202 A2B2P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Filter 202 A2B2P3 R D",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "123350000": {
+  "descripcion_tarifa": "202 A2B2E2P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "202 A2B2E2P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Filter 202 A2B2E2P3 R D",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124530000": {
+  "descripcion_tarifa": "203 A2B2E2K2P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "203 A2B2E2K2P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124540000": {
+  "descripcion_tarifa": "203 A2B2E2K2HGP3",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_203_A2B2E2K2HgP3_ES_2024"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "EN 14387:2004+A1:2008 (requisitos de rendimiento)",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "EN 148-1:2018 (conexión)",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Filtro combinado clase 2 + Hg (A2B2E2K2Hg) y P3 partículas",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Caja: polipropileno",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Material filtrante: carbón activo y papel de filtro",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "aprox. 295 g",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Conexión estándar según EN 148-1:2018",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425, EPI de categoría III",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Marcado con organismo notificado 0426",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Para vapores orgánicos p.e. >65 °C, gases inorgánicos, gases ácidos (SO2), NH3 y derivados, vapores de mercurio y partículas",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Compatible con máscaras TR 82, TR 2002 CL2 y TR 2002 CL3 y semimáscara ST 85 o similares con rosca EN 148-1",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: 1,8 mbar a 30 l/min; 6,0 mbar a 95 l/min",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Duración medida a 5000 ppm: A2 50 min; B2 Cl2 38, H2S 46, HCN >35; E2 SO2 24; K2 NH3 47 min",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Hg: requerido 100 h, medido >120 h",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "P3: penetración NaCl 0,009 % / 0,0003 %; aceite de parafina 0,002 % / 0,0012 % (máx. 0,05 %)",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "El filtro es reutilizable",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "No usar con oxígeno <17 % en volumen",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Diámetro máx. aprox. 106 mm; altura con rosca aprox. 100 mm",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Etiqueta: marrón, gris, amarillo, verde, rojo, blanco",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde fabricación en embalaje original",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -20 °C y +50 °C, HR <80 %",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Caja de 4 piezas, 220x220x115 mm",
+    "f": "ST_203_A2B2E2K2HgP3_ES_2024",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas"
+  ],
+  "aviso": "Ficha Rev. 01-2024 en español."
+ },
+ "124740000": {
+  "descripcion_tarifa": "205 A2 P3 R D REACTOR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "205 A2 P3 R D REACTOR",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Tipo Reactor: CH3I + polvos, humos y nieblas radiactivos (tabla general de tipos)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124720000": {
+  "descripcion_tarifa": "205 A2B2E2K1 P3 R D FORMALDEHIDO",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "205 A2B2E2K1 P3 R D FORMALDEIDE",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro. El catálogo lo llama «FORMALDEIDE»; no da datos sobre formaldehído."
+ },
+ "124730000": {
+  "descripcion_tarifa": "205 A2B2E2K1 P3 R D REAKTOR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "205 A2B2E2K1 P3 R D REAKTOR",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Tipo Reactor: CH3I + polvos, humos y nieblas radiactivos (tabla general de tipos)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "124600000": {
+  "descripcion_tarifa": "203 UP3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "EN 14387:2004+A1:2008",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "DIN 58620",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "clase": [
+   {
+    "v": "203 UP3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "ABEK2P3 según EN 14387:2021 (doble marcado)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa: polipropileno",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Filtros de gas: carbón activo granular",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable más de un turno de trabajo; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carcasa antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Compatible con semimáscara ST 85 y máscaras TR 82 y TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   },
+   {
+    "v": "Uso solo con oxígeno ≥17 % en volumen",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 105
+   },
+   {
+    "v": "Elemento antipolvo: disco plisado filtrante clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Protección frente a CO (duración 20 min) y NO según DIN 58620",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 33
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha técnica propia; datos del catálogo Spasciani 2024 en inglés, que da las normas para toda la gama de filtros de rosca (p.33), no modelo a modelo; el catálogo no da peso, colores, caducidad ni capacidades por filtro."
+ },
+ "118410000": {
+  "descripcion_tarifa": "TUBO CORRUGADO TUR 801 EN 148-1 (AC190)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio sin ficha técnica; no aparece en el catálogo Spasciani 2024."
+ },
+ "118100000": {
+  "descripcion_tarifa": "CINTURON CON ALOJAMIENTO FILTRO RF 39/40",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio sin ficha técnica; no aparece en el catálogo Spasciani 2024."
+ }
+}

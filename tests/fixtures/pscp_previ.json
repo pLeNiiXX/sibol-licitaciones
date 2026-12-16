@@ -1,0 +1,262 @@
+{
+    "expedientId": "9003e0a6-70d6-4eaf-a1fd-151895d08daa",
+    "publicacioId": 300855844,
+    "fase": 1000039,
+    "placsp": false,
+    "accesExclusiu": false,
+    "publicacioAntiga": false,
+    "navegacioFases": [
+        {
+            "fase": 1000039,
+            "numeroLotsActius": null,
+            "publicacioId": 300855844,
+            "dataPublicacio": "2026-08-06T02:26:50.662Z",
+            "faseActiva": true
+        }
+    ],
+    "navegacioEsmenes": [
+        {
+            "publicacioId": 300855844,
+            "dataPublicacio": "2026-08-06T02:26:50.662Z",
+            "tipusEsmena": null
+        }
+    ],
+    "navegacioCpp": [],
+    "idiomaPerDefecte": 1000031,
+    "noAdmetrePreguntes": false,
+    "titol": "Subministrament de material de protecció i socorrisme, així com serveis per a esdeveniments esportius a les pistes d’esquí d’FGC Turisme (Ref.AP19/26)",
+    "esAgregada": false,
+    "motiuEsmena": null,
+    "codiExpedient": "AP19/26",
+    "potAfegirMevesLicitacions": false,
+    "licitacioAfegidaMevesLicitacions": false,
+    "dades": {
+        "versio": "1.0.0",
+        "codiExpedient": "AP19/26",
+        "idExpedient": "9003e0a6-70d6-4eaf-a1fd-151895d08daa",
+        "dataPublicacioPlanificada": "2026-08-05T10:01:19.281Z",
+        "dataPublicacioReal": "2026-08-06T02:26:50.662Z",
+        "organ": {
+            "nom": "Ferrocarrils de la Generalitat de Catalunya",
+            "unitat": null,
+            "nif": "Q0801576J",
+            "direccioPostal": "Carrer Carrer dels Vergós, 44",
+            "localitat": "Barcelona, Barcelona",
+            "codiPostal": "08017",
+            "nuts": "ES511",
+            "web": "http://www.fgc.cat/cat/licitacions.asp",
+            "telefon": "933664527",
+            "fax": null,
+            "email": "contractacio@fgc.cat",
+            "personesContacte": [
+                {
+                    "nom": "Estel",
+                    "cognom": "Ros",
+                    "carrec": null,
+                    "telefon": "933664527",
+                    "email": "contractacio@fgc.cat"
+                }
+            ],
+            "centralCompres": false,
+            "tipusPoderAdjudicador": 1500006,
+            "activitatPrincipal": null,
+            "observacions": null,
+            "horari": null,
+            "adrecesUnitat": null,
+            "personesContacteUnitat": null,
+            "organContractacioId": 203649,
+            "activitatPrincipalOrgan": {
+                "id": 1051258,
+                "text": "Serveis ferroviaris"
+            }
+        },
+        "publicacio": {
+            "id": null,
+            "fase": {
+                "id": 1000039,
+                "text": "Anunci previ"
+            },
+            "expedientId": "9003e0a6-70d6-4eaf-a1fd-151895d08daa",
+            "teLots": false,
+            "dadesBasiquesPublicacio": {
+                "fasePublicacio": {
+                    "id": 1000039,
+                    "text": "Anunci previ"
+                },
+                "normativaAplicable": {
+                    "id": 1008186,
+                    "text": "LCSP (contractes del sector públic)"
+                },
+                "codiExpedient": "AP19/26",
+                "denominacio": {
+                    "text": "Subministrament de material de protecció i socorrisme, així com serveis per a esdeveniments esportius a les pistes d’esquí d’FGC Turisme (Ref.AP19/26)"
+                },
+                "descripcio": {
+                    "text": "Subministrament de material de protecció i socorrisme, així com serveis per a esdeveniments esportius a les pistes d’esquí d’FGC Turisme (Ref.AP19/26)"
+                },
+                "observacions": {
+                    "text": "Informació addicional: Les estacions de muntanya de La Molina, Vall de Núria, Espot, Port Ainé, Vallter i Boí Taüll necessiten el subministrament anual dels elements de seguretat a les pistes (pals, xarxes, matalassos i material de competició) per tal de garantir una pràctica fiable i segura dels esports d’hivern."
+                },
+                "tipusPublicacioExpedient": {
+                    "id": 1000000,
+                    "text": "Contracte"
+                },
+                "tipusTramitacio": {
+                    "id": 470,
+                    "text": "Ordinària"
+                },
+                "racionalitzacioContractacio": null,
+                "unitatContractacio": null,
+                "tipusContracte": {
+                    "id": 394,
+                    "text": "Subministraments "
+                },
+                "modalitat": null,
+                "procedimentAdjudicacio": {
+                    "id": 401,
+                    "text": "Obert"
+                },
+                "tipusConcurs": null,
+                "publicacioAgregada": false,
+                "accesExclusiu": false,
+                "tipusOfertaElectronica": {
+                    "id": 413,
+                    "text": "Sobre digital"
+                },
+                "descripcioAltres": null,
+                "noAdmetLicitacioElectronica": null,
+                "compraPublicaInnovacio": false,
+                "compraPublicaPrecomercial": false,
+                "projecteFinancatFonsMecanismeRecuperacio": null,
+                "projecteFinancatFonsReact": null,
+                "contracteMixt": false,
+                "actuaCentralCompres": null,
+                "justificacioTramitacioUrgencia": null,
+                "regimEspecial": null,
+                "expedientIdReferencia": null,
+                "codiExpedientReferencia": null,
+                "denominacioExpedientReferencia": null,
+                "nomOrganContractacioReferencia": null,
+                "tipusSubministraments": {
+                    "id": 1008430,
+                    "text": "Adquisició o arrendament de productes i béns"
+                },
+                "metodologiaBim": false
+            },
+            "dadesPublicacio": {
+                "pressupostLicitacio": 287500.0,
+                "observacions": {
+                    "text": "Lloc d'entrega o execució: Estacions de muntanya de La Molina, Vall de Núria, Espot, Port Ainé, Vallter i Boí Taüll\nLot 1: subministrament pals de balisa, Lot 2: subministrament xarxes i material de competició, Lot 3: subministrament material de socorrisme, Lot 4: servei muntatge, manteniment i desmuntatge de material per esdeveniments esportius, Lot 5: subministrament senyalització fixa."
+                },
+                "contracteHarmonitzat": true,
+                "valorEstimatContracte": 345000.0,
+                "iva": 21,
+                "pressupostLicitacioAmbIva": 347875.0,
+                "durada": {
+                    "esDurada": null,
+                    "anys": null,
+                    "mesos": null,
+                    "dies": null,
+                    "iniciTermini": null,
+                    "fiTermini": null,
+                    "observacions": null
+                },
+                "llocExecucio": {
+                    "codiNuts": "ES51",
+                    "text": "Catalunya"
+                },
+                "dataTramesaDoue": null,
+                "indicadorReservaRocial": null,
+                "dataPrevistaProcesLicitacio": "2026-09-29T22:00:00.000Z",
+                "codisCpv": null,
+                "cpvPrincipal": {
+                    "codi": "34928410-5",
+                    "text": "Balises"
+                },
+                "cpvsSecundaris": [
+                    {
+                        "codi": "92600000-7",
+                        "text": "Serveis esportius"
+                    },
+                    {
+                        "codi": "39540000-9",
+                        "text": "Cordams, cordes, cordills i xarxes diversos"
+                    },
+                    {
+                        "codi": "35112000-2",
+                        "text": "Equip de salvament i emergència"
+                    },
+                    {
+                        "codi": "34928471-0",
+                        "text": "Materials de senyalització"
+                    }
+                ],
+                "documentacio": {
+                    "docs": []
+                },
+                "acpAplicable": false,
+                "solvenciaEconomicaFinanciera": [],
+                "solvenciaTecnicaProfessional": [],
+                "classificacioEmpresarial": [],
+                "seleccioLlenguesRedactarOfertes": {
+                    "ca": true,
+                    "es": true,
+                    "en": false,
+                    "oc": false
+                },
+                "condicionsPerParticipacio": {
+                    "contracteNomesExecutaEnMarcDeProgrames": null,
+                    "reservaPrestacioServeiAProfessio": null,
+                    "contracteRestringitACentresEspecials": null,
+                    "criterisRelatiusSituacioPersonalOperadorsEconomicsExecucio": null
+                },
+                "contractacioConjunta": false,
+                "divisioEnLots": true,
+                "contracteFinancatUe": false,
+                "tipusFinancament": null,
+                "tipusFinancaments": null,
+                "publicacionsOficials": null,
+                "tipusAcordMarc": null,
+                "peuRecurs": {
+                    "text": "Contra aquesta resolució, podrà interposar-se recurs especial en matèria de contractació presentant-lo davant del Tribunal Català de Contractes del Sector Públic, en el termini màxim de 15 dies hàbils, comptats a partir del dia següent a la recepció de la notificació o bé de la publicació a la Plataforma de Contractació Pública de la Generalitat de Catalunya, en les condicions previstes en l’article 44 i concordants de la Llei 9/2017"
+                }
+            },
+            "dadesPublicacioLot": null,
+            "dadesExpedient": {
+                "idiomaPerDefecte": {
+                    "id": 1000031,
+                    "text": "Català"
+                },
+                "expedientId": "9003e0a6-70d6-4eaf-a1fd-151895d08daa",
+                "dataFiPublicacioPerfil": null,
+                "dataFiGestio": null,
+                "lleiAssociada": "Llei 2017/2019",
+                "noAdmetrePreguntes": false,
+                "tenderingSpaceId": null,
+                "esPublicacioAntiga": false,
+                "tipusOfertaElectronica": null,
+                "dataVisiblePortalAccesExclusiu": null,
+                "esReduit": false
+            },
+            "publicacionsOficials": [
+                {
+                    "tipus": {
+                        "id": 35002,
+                        "text": "DOUE"
+                    },
+                    "url": "https://ted.europa.eu/en/notice/-/detail/545044-2026",
+                    "dataPublicacio": "2026-08-05T22:00:00.000Z",
+                    "dataTramesaTED": "2026-08-05T10:56:19.000Z",
+                    "procedureId": null,
+                    "noticeId": "d44e27f6-8b5c-433b-b2b2-33efc8bff875"
+                }
+            ],
+            "tipusEsmena": null,
+            "motiuEsmena": null
+        },
+        "pathPdf": "q9kVCcArXmPzy7QO6aSdJDq-zS69hQIjTbDb6D8OSe7FueKeObbIclP8XOuHQ69dPZvwrlmk3dSkJd01HBwrmzi7tMFmk6we-6ooDrb2DwOK6xFPwIn7iL6vzf42lU9bZYFuRSRzp5H_eIRhqrLTrpyf7YJsqJYtSZLZ49YFBPGOVUp8C3XWG44FgxNzb-lFZATTYB7BeuUNdoKU8GjQZEPMBkYS-LH-qTkCeNtQM6jbu7ZvRUkJG7slBonZpTK5ASI-FwubDsfuqjAFfpdREGYpHqJuchuFXYcCO4j1q_EwrVfXzW7t9AaZhj2XgOy-uroYznu3eQNIAqne-yhPag==",
+        "pathCertificacio": "bdP0VI_GRXRaR5mfD9YhKiHxQ74RtCOh1ID4YZw71ylXEQPb4e4pDD7LKgjU2P_QENXAiKqAGfXGnUtV7BsyQK0MJvXdQdjGyvlkq7I_MwXWvLLjE4HM6uATPWZJkEhyYliWZB07svUP-HXKtQ5SyUkGY6uJQULPVOgkuyRM8NZ_5yd_V-7cAfKUFleg_fPWLDdb46NJbhdR-vIuj89MyF31Q72ZqSntbr5FjlJS72vIVdaIQkOe7_IJ9Wp2fx6YiNVkvQb35xrbnRQXoA-pvStpcAxLhnXZ7CcNZlDiaiOJ8sKLeEqGtj-C8Izc0oFAjYu3ompl_JN5WkOZ6pxOMw==",
+        "dadesExpedientCpp": null,
+        "pathJson": "hfxNguAaNRaMRzt4Na5wsuCXGBMpd6aLSiqEBxsB5tMbXCM6KqcvxMsbjmmedvqm_whs0YF2SOT9LFeIMMStMLA18tx1fpdzHV5vJm-cbv_XVnSWiCbktTDQBt46qO6pyGJ4MeRmtRkeZrIKvfsZGb0cfQj_lZWsWQDCUl5p3KpNlh_ecOMVC3AMY2UhN0gkmSF7BZU5GqJid3r2lwZFXEKy7ntuQr1o0PdJqhnI9cQLEk3zgOaBhN0JwWk4dfkocsRqr4Nv1fh5lJD0aMydATcndjaLdO-oC8HH1MWGkxOhTERrsJifFxOzzhgHpzoST_OueIjtu7H-PiL3w-knIg=="
+    }
+}

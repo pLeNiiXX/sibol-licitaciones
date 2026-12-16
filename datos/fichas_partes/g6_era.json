@@ -1,0 +1,5129 @@
+{
+ "4015100KT": {
+  "descripcion_tarifa": "RN A T1 TR 82 SIN BOTELLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "Tipo 1 («T1» en la descripción de tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "EN 136:1998 Clase 3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM y visor panorámico; también disponible en silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148-3) o tipo BN (conector rápido y rosca EN148-1 para filtros; la máscara se ajusta sola a presión negativa con filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "TR 82 A: presión positiva con rosca EN 148-3 (M45x3)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 3 o 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Uso: mantenimiento en plantas químicas, ambientes muy contaminados o deficiencia de oxígeno; espacios confinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento coloreada de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante mientras baja la presión de la botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Arnés regulable y acolchado; anclaje de botella con cinta retrorreflectante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional; alarma suplementaria opcional en el reductor",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: datos de sus componentes (espaldera + máscara + regulador) en el catálogo; el P/N del kit no aparece en el catálogo. Máscara TR 82 A industrial: el catálogo solo da EN 136 Clase 3. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "4009200KT": {
+  "descripcion_tarifa": "RN A TR 2002 SIN BOTELLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148-3) o tipo BN (conector rápido y rosca EN148-1 para filtros; la máscara se ajusta sola a presión negativa con filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Versión A: conexión EN 148-3 (M45x3), presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   },
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 3 o 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Uso: mantenimiento en plantas químicas, ambientes muy contaminados o deficiencia de oxígeno; espacios confinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento coloreada de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante mientras baja la presión de la botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Arnés regulable y acolchado; anclaje de botella con cinta retrorreflectante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional; alarma suplementaria opcional en el reductor",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: datos de sus componentes (espaldera + máscara + regulador) en el catálogo; el P/N del kit no aparece en el catálogo. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "4009300KT": {
+  "descripcion_tarifa": "RN BN TR 2002 SIN BOTELLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dispositivo patentado que pasa solo de presión negativa (filtros) a positiva (ERA) precargando la válvula",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148-3) o tipo BN (conector rápido y rosca EN148-1 para filtros; la máscara se ajusta sola a presión negativa con filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Versión BN: bayoneta de enganche rápido DIN 58600 para regulador BN y rosca EN 148-1 para filtros",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   },
+   {
+    "v": "Regulador BN: conector rápido DIN 58600; se activa con la primera inhalación; dos pulsadores para soltarlo",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 3 o 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Uso: mantenimiento en plantas químicas, ambientes muy contaminados o deficiencia de oxígeno; espacios confinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento coloreada de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante mientras baja la presión de la botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Arnés regulable y acolchado; anclaje de botella con cinta retrorreflectante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional; alarma suplementaria opcional en el reductor",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: datos de sus componentes (espaldera + máscara + regulador) en el catálogo; el P/N del kit no aparece en el catálogo. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "40155FRKT": {
+  "descripcion_tarifa": "RN A FR T2 TR 2002 SIN BOTELLA (MED)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "ST_TR_2002_A_CL3_11300FR_EN_2024",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "EN 137:2006 (máscara 11300FR00, ensayo de llama para ERA Tipo 2)",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido específico para extinción de incendios (serie FR)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "Máscara TR 2002 (A o BN) según EN 136:1998 / EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 con facial de EPDM y visor muy amplio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148/3) o tipo BN (conector rápido y rosca EN148/1 para filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "MED (indicado como «RN FR T2 (MED)» / «RN FR (MED)»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Conexión opcional para segundo operario (tubo de media presión con conector rápido hembra; máscara con regulador o capuz de rescate)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Arnés regulable y acolchado; cinturón lumbar; anclaje de botella con cinta retrorreflectante; empuñadura de grifo que evita aperturas/cierres accidentales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Alarma suplementaria opcional en el reductor (silbato continuo además de la señal intermitente del regulador)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: datos de sus componentes (espaldera + máscara + regulador) en el catálogo; el P/N del kit no aparece en el catálogo. Se asume máscara TR 2002 A CL3+ (11300FR00), que sí tiene ficha (EN 136 CL3+ y EN 137:2006). Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "40092FRKT": {
+  "descripcion_tarifa": "RN A FR TR 2002 SIN BOTELLA (MED)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido específico para extinción de incendios (serie FR)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "Máscara TR 2002 (A o BN) según EN 136:1998 / EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 con facial de EPDM y visor muy amplio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148/3) o tipo BN (conector rápido y rosca EN148/1 para filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "MED (indicado como «RN FR T2 (MED)» / «RN FR (MED)»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Conexión opcional para segundo operario (tubo de media presión con conector rápido hembra; máscara con regulador o capuz de rescate)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Arnés regulable y acolchado; cinturón lumbar; anclaje de botella con cinta retrorreflectante; empuñadura de grifo que evita aperturas/cierres accidentales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Alarma suplementaria opcional en el reductor (silbato continuo además de la señal intermitente del regulador)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: datos de sus componentes (espaldera + máscara + regulador) en el catálogo; el P/N del kit no aparece en el catálogo. La tarifa no pone «T2» en este kit aunque es serie FR (MED); confirmar tipo. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "40093FRKT": {
+  "descripcion_tarifa": "RN BN FR TR 2002 SIN BOTELLA (MED)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido específico para extinción de incendios (serie FR)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "Máscara TR 2002 (A o BN) según EN 136:1998 / EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Máscara TR 2002 con facial de EPDM y visor muy amplio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148/3) o tipo BN (conector rápido y rosca EN148/1 para filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Regulador BN: conector rápido DIN 58600; se activa con la primera inhalación; dos pulsadores para soltarlo",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "MED (indicado como «RN FR T2 (MED)» / «RN FR (MED)»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Conexión opcional para segundo operario (tubo de media presión con conector rápido hembra; máscara con regulador o capuz de rescate)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Arnés regulable y acolchado; cinturón lumbar; anclaje de botella con cinta retrorreflectante; empuñadura de grifo que evita aperturas/cierres accidentales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Alarma suplementaria opcional en el reductor (silbato continuo además de la señal intermitente del regulador)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: datos de sus componentes (espaldera + máscara + regulador) en el catálogo; el P/N del kit no aparece en el catálogo. La tarifa no pone «T2» en este kit aunque es serie FR (MED); confirmar tipo. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "4014000KT": {
+  "descripcion_tarifa": "RN MINI A TR 2002 SIN BOTELLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "Tipo 1 (equipo de uso industrial), solo con botellas de 3 l",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [
+   {
+    "v": "Equipo completo 10,5 kg con máscara y botella de acero 3 l 300 bar cargada; 7,5 kg con botella composite 3 l 300 bar cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Certificado con todas las máscaras faciales Spasciani",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Versión A: conexión EN 148-3 (M45x3), presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   },
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "ERA de circuito abierto; espaldera pequeña y compacta para acceder a espacios confinados; intervenciones cortas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Botella 3 l 300 bar composite o acero",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Opción válvula automática de 4 vías: alimentar a un segundo operario (con alarma en su máscara) o conectar a fuente de aire alternativa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Regulador con tecnología AIS",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Manómetro fotoluminiscente hasta 360 bar (también PSI), zona de agotamiento 50-0 bar; reductor de pistón de salida constante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: datos de sus componentes (espaldera + máscara + regulador) en el catálogo; el P/N del kit no aparece en el catálogo. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "4013500KT": {
+  "descripcion_tarifa": "BVF A TR 2002 SIN BOTELLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "ERA serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara a elegir entre los modelos Spasciani (se destaca TR 2002 A)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Versión A: conexión EN 148-3 (M45x3), presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   },
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "ERA con botella de acero de 3 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Uso: intervenciones rápidas en plantas químicas o evacuación de zonas peligrosas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Regulador con tecnología AIS; posible uso con válvula de 4 vías",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Manómetro fotoluminiscente hasta 360 bar (también PSI), zona de agotamiento 50-0 bar; cinta de fijación de botella 3 l",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Sistema BU disponible como opción",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: datos de sus componentes (espaldera + máscara + regulador) en el catálogo; el P/N del kit no aparece en el catálogo. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "158750000": {
+  "descripcion_tarifa": "RN",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148-3) o tipo BN (conector rápido y rosca EN148-1 para filtros; la máscara se ajusta sola a presión negativa con filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 3 o 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Uso: mantenimiento en plantas químicas, ambientes muy contaminados o deficiencia de oxígeno; espacios confinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento coloreada de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante mientras baja la presión de la botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Arnés regulable y acolchado; anclaje de botella con cinta retrorreflectante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional; alarma suplementaria opcional en el reductor",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Espaldera sola (sin máscara ni regulador). La tarifa distingue «RN» y «RN T1» sin explicar la diferencia. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "158730000": {
+  "descripcion_tarifa": "RN T1",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "Tipo 1 («T1» en la descripción de tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148-3) o tipo BN (conector rápido y rosca EN148-1 para filtros; la máscara se ajusta sola a presión negativa con filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 3 o 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Uso: mantenimiento en plantas químicas, ambientes muy contaminados o deficiencia de oxígeno; espacios confinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento coloreada de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante mientras baja la presión de la botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Arnés regulable y acolchado; anclaje de botella con cinta retrorreflectante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional; alarma suplementaria opcional en el reductor",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Espaldera sola. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "158320000": {
+  "descripcion_tarifa": "RN MINI",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Tipo 1 (equipo de uso industrial), solo con botellas de 3 l",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [
+   {
+    "v": "Equipo completo 10,5 kg con máscara y botella de acero 3 l 300 bar cargada; 7,5 kg con botella composite 3 l 300 bar cargada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Certificado con todas las máscaras faciales Spasciani",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "ERA de circuito abierto; espaldera pequeña y compacta para acceder a espacios confinados; intervenciones cortas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Botella 3 l 300 bar composite o acero",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Opción válvula automática de 4 vías: alimentar a un segundo operario (con alarma en su máscara) o conectar a fuente de aire alternativa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Regulador con tecnología AIS",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Manómetro fotoluminiscente hasta 360 bar (también PSI), zona de agotamiento 50-0 bar; reductor de pistón de salida constante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 70
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "organismo notificado"
+  ],
+  "aviso": "Espaldera sola; el peso del catálogo es del equipo completo con máscara y botella. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "1587100EC": {
+  "descripcion_tarifa": "RN BIBO",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148-3) o tipo BN (conector rápido y rosca EN148-1 para filtros; la máscara se ajusta sola a presión negativa con filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 3 o 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Uso: mantenimiento en plantas químicas, ambientes muy contaminados o deficiencia de oxígeno; espacios confinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento coloreada de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante mientras baja la presión de la botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Arnés regulable y acolchado; anclaje de botella con cinta retrorreflectante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 69
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional; alarma suplementaria opcional en el reductor",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Bibotella: dos botellas composite de 6,8 l o 9 l unidas con conectores en T",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "RN BIBO: el catálogo solo lo lista (p. 68) y describe la opción bibotella. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "158250000": {
+  "descripcion_tarifa": "BVF",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "ERA serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara a elegir entre los modelos Spasciani (se destaca TR 2002 A)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "ERA con botella de acero de 3 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Uso: intervenciones rápidas en plantas químicas o evacuación de zonas peligrosas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Regulador con tecnología AIS; posible uso con válvula de 4 vías",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Manómetro fotoluminiscente hasta 360 bar (también PSI), zona de agotamiento 50-0 bar; cinta de fijación de botella 3 l",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Sistema BU disponible como opción",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Espaldera sola. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "158290000": {
+  "descripcion_tarifa": "BVF BU",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "ERA serie industrial (sección «ESPALDERA INDUSTRIAL»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara a elegir entre los modelos Spasciani (se destaca TR 2002 A)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "ERA con botella de acero de 3 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Sistema BU: con línea de aire externa, la alarma se activa de inmediato si falla el suministro principal (compresor o botella)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Uso: intervenciones rápidas en plantas químicas o evacuación de zonas peligrosas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Regulador con tecnología AIS; posible uso con válvula de 4 vías",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Manómetro fotoluminiscente hasta 360 bar (también PSI), zona de agotamiento 50-0 bar; cinta de fijación de botella 3 l",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 71
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Espaldera sola. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "15875FR00": {
+  "descripcion_tarifa": "RN FR (MED)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido específico para extinción de incendios (serie FR)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148/3) o tipo BN (conector rápido y rosca EN148/1 para filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "MED (indicado como «RN FR T2 (MED)» / «RN FR (MED)»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Conexión opcional para segundo operario (tubo de media presión con conector rápido hembra; máscara con regulador o capuz de rescate)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Arnés regulable y acolchado; cinturón lumbar; anclaje de botella con cinta retrorreflectante; empuñadura de grifo que evita aperturas/cierres accidentales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Alarma suplementaria opcional en el reductor (silbato continuo además de la señal intermitente del regulador)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Espaldera sola. La tarifa no pone «T2» en «RN FR (MED)» pero lo incluye en la sección ESPALDERA TIPO 2. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "15873FR00": {
+  "descripcion_tarifa": "RN FR T2 (MED)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido específico para extinción de incendios (serie FR)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148/3) o tipo BN (conector rápido y rosca EN148/1 para filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "MED (indicado como «RN FR T2 (MED)» / «RN FR (MED)»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   },
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Conexión opcional para segundo operario (tubo de media presión con conector rápido hembra; máscara con regulador o capuz de rescate)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Arnés regulable y acolchado; cinturón lumbar; anclaje de botella con cinta retrorreflectante; empuñadura de grifo que evita aperturas/cierres accidentales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Alarma suplementaria opcional en el reductor (silbato continuo además de la señal intermitente del regulador)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Espaldera sola. Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "15871FREC": {
+  "descripcion_tarifa": "RN FR BIBO",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "ERA de aire comprimido específico para extinción de incendios (serie FR)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Tipo 2 (sección «ESPALDERA TIPO 2» de la tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 14
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara y regulador tipo A (EN148/3) o tipo BN (conector rápido y rosca EN148/1 para filtros)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Autonomía según botella: acero 6 l 300 bar o composite 6,8 o 9 l 300 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Manómetro fotoluminiscente con escala también en PSI, hasta 360 bar, zona de agotamiento de 50 a 0 bar",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Reductor de pistón con presión de salida constante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Conexión opcional para segundo operario (tubo de media presión con conector rápido hembra; máscara con regulador o capuz de rescate)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Arnés regulable y acolchado; cinturón lumbar; anclaje de botella con cinta retrorreflectante; empuñadura de grifo que evita aperturas/cierres accidentales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 65
+   },
+   {
+    "v": "Opción bibotella con conectores en T (2 botellas composite de 6,8 l o 9 l)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Válvula de exceso de flujo EFV opcional",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "Alarma suplementaria opcional en el reductor (silbato continuo además de la señal intermitente del regulador)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   },
+   {
+    "v": "Disponible con certificación ATEX (opción EATEX0000: «todos los equipos autónomos RN, RN FR, BVF y RN MINI están disponibles certificado ATEX»)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Espaldera sola; la tarifa NO marca MED en el RN FR BIBO (solo en RN FR y RN FR T2). Ninguna fuente imprime «EN 137» ni el tipo EN 137 para el equipo completo: el tipo sale solo de la sección/descripción de la tarifa. ATEX: la tarifa y el catálogo (opción EATEX0000) lo ofrecen, pero la p. 113 del catálogo dice que la certificación ATEX voluntaria solo la tienen SK, H900 y M900; confirmar con Spasciani. "
+ },
+ "158800000": {
+  "descripcion_tarifa": "REGULADOR A (M45X3) T1/T2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "El P/N 158800000 no aparece en el catálogo (allí el regulador A es 1588500CJ, MK2): datos genéricos del regulador A."
+ },
+ "158810000": {
+  "descripcion_tarifa": "REGULADOR BN T1/T2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Regulador BN: conector rápido DIN 58600; se activa con la primera inhalación; dos pulsadores para soltarlo",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "El P/N 158810000 no aparece en el catálogo (allí el regulador BN es 1579100CJ, MK2): datos genéricos del regulador BN."
+ },
+ "1588500CJ": {
+  "descripcion_tarifa": "REGULADOR MK2 A (M45X3) CON TUBO DE MP",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1579100CJ": {
+  "descripcion_tarifa": "REGULADOR MK2 BN CON TUBO DE MP",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Regulador BN: conector rápido DIN 58600; se activa con la primera inhalación; dos pulsadores para soltarlo",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   },
+   {
+    "v": "Disponible con alarma suplementaria (todos los MK2 Tipo 1 y Tipo 2)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "113040000": {
+  "descripcion_tarifa": "MASCARA TR 2002 A CL2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   },
+   {
+    "v": "Clase 2 («CL2» en la descripción de tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Versión A: conexión EN 148-3 (M45x3), presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El P/N no aparece en el catálogo; datos genéricos de la familia. OJO: la ficha ST_113020000 (TR 2002 CL2) es la versión EN 148-1 de presión negativa y no vale para ERA de sobrepresión."
+ },
+ "113050000": {
+  "descripcion_tarifa": "MASCARA TR 2002 BN CL2",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   },
+   {
+    "v": "Clase 2 («CL2» en la descripción de tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 15
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dispositivo patentado que pasa solo de presión negativa (filtros) a positiva (ERA) precargando la válvula",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Versión BN: bayoneta de enganche rápido DIN 58600 para regulador BN y rosca EN 148-1 para filtros",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El P/N no aparece en el catálogo; datos genéricos de la familia. La ficha ST_113020000 es la versión EN 148-1 de presión negativa, no esta."
+ },
+ "112300000": {
+  "descripcion_tarifa": "MASCARA TR 82 A",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 136:1998 Clase 3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM y visor panorámico; también disponible en silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "TR 82 A: presión positiva con rosca EN 148-3 (M45x3)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo lo lista como «11230000 TR 82 A» (p. 68, código truncado). Las fichas ST_1121x/1122x de TR 82 son las versiones EN 148-1 de presión negativa: no valen."
+ },
+ "112310000": {
+  "descripcion_tarifa": "MASCARA TR 82 B",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 136:1998 Clase 3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM y visor panorámico; también disponible en silicona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "TR 82 B: presión positiva con conector de bayoneta",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo lo lista como «11231000 TR 82» (p. 68, código truncado). Las fichas TR 82 en español son la versión EN 148-1: no valen."
+ },
+ "113000000": {
+  "descripcion_tarifa": "MASCARA TR 2002 A",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   },
+   {
+    "v": "TR 2002 A CL3 (lista de máscaras de la serie industrial)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Versión A: conexión EN 148-3 (M45x3), presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo lo lista como «11300000 TR 2002 A CL3» (p. 68, código truncado). La ficha 11300FR es la versión FR CL3+, no esta."
+ },
+ "113010000": {
+  "descripcion_tarifa": "MASCARA TR 2002 BN",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   },
+   {
+    "v": "TR 2002 BN CL3 (lista de máscaras de la serie industrial)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dispositivo patentado que pasa solo de presión negativa (filtros) a positiva (ERA) precargando la válvula",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Versión BN: bayoneta de enganche rápido DIN 58600 para regulador BN y rosca EN 148-1 para filtros",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo lo lista como «11301000 TR 2002 BN CL3» (p. 68, código truncado)."
+ },
+ "11300FR00": {
+  "descripcion_tarifa": "MASCARA TR 2002 A FR",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_TR_2002_A_CL3_11300FR_EN_2024"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "EN 137:2006 (ensayo de envolvimiento en llamas para uso con ERA Tipo 2)",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara de uso especial Clase CL3+ según EN 136:1998 y EN 137:2006",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Presión positiva; grupo con membrana de exhalación, válvula de inhalación y grupo de válvula precargada",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "No utilizable con filtros ni dispositivos de presión negativa",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Talla única (11300FR00), S/M (11300FRSM) y M/L (11300FRML); S/M 105-120 mm nariz-barbilla, M/L 120-130 mm",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato resistente a rayado y disolventes",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Arnés: policloropreno",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Mascarilla interior: TPE",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Cinta de cuello: PES",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "630 g aprox.",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Rosca EN 148-3 (M45x3), tipo A, para ERA Spasciani de presión positiva Tipo 2",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425, EPI de categoría III",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "Marcado con organismo notificado 0426",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Fuga hacia el interior NaCl medida 0,0052 % (máx. 0,05 %)",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "CO2 en aire inhalado 0,46 % (máx. 1 %)",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "Campo visual efectivo 75 % (>70 %); superpuesto 89,9 % (>80 %)",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación 2,6 mbar (máx. 3,5) a 40 ciclos/min x 2,5 l",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento -20 a +50 °C, HR <80 %; bien almacenada no caduca",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 2
+   },
+   {
+    "v": "Arnés de 5 brazos; doble borde de estanqueidad; dispositivo fónico",
+    "f": "ST_TR_2002_A_CL3_11300FR_EN_2024",
+    "p": 1
+   }
+  ],
+  "no_consta": [],
+  "aviso": "Ficha en inglés (Rev.03/2024). Tallas S/M y M/L tienen otros P/N (11300FRSM, 11300FRML)."
+ },
+ "11301FR00": {
+  "descripcion_tarifa": "MASCARA TR 2002 BN FR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   },
+   {
+    "v": "EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "clase": [
+   {
+    "v": "TR 2002 BN CL3+",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dispositivo patentado que pasa solo de presión negativa (filtros) a positiva (ERA) precargando la válvula",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM y visor muy amplio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Versión BN: bayoneta de enganche rápido DIN 58600 para regulador BN y rosca EN 148-1 para filtros",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia (la de 11300FR00 es la versión A). Datos del catálogo."
+ },
+ "11230FR00": {
+  "descripcion_tarifa": "MASCARA TR 82 A FR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 136:1998 Clase 3+ / EN 137, para ERA de presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "TR 82 A CL3+",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM y visor panorámico de gran visibilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "TR 82 A: presión positiva con rosca EN 148-3 (M45x3)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "11231FR00": {
+  "descripcion_tarifa": "MASCARA TR 82 B FR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 136:1998 Clase 3+ / EN 137, para ERA de presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "TR 82 B CL3+",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM y visor panorámico de gran visibilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "TR 82 B: presión positiva con conector de bayoneta",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "112110000": {
+  "descripcion_tarifa": "MASCARA TR 82 E A FR -ENGANCHE PARA CASCOS-",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 136:1998 Clase 3+ / EN 137, para ERA de presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "TR 82 A E CL3+",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM y visor panorámico de gran visibilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "TR 82 A: presión positiva con rosca EN 148-3 (M45x3)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Versión E: soportes metálicos para enganchar a las ranuras de cascos de bomberos y policía",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Catálogo: «TR 82 A E CL3+». No confundir con 112100000 TR 82 E (versión EN 148-1 del catálogo p. 25)."
+ },
+ "112120000": {
+  "descripcion_tarifa": "MASCARA TR 82 E B FR -ENGANCHE PARA CASCOS-",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "EN 137",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 136:1998 Clase 3+ / EN 137, para ERA de presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   },
+   {
+    "v": "TR 82 B E CL3+",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 64
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM y visor panorámico de gran visibilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "TR 82 B: presión positiva con conector de bayoneta",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Versión E: soportes metálicos para enganchar a las ranuras de cascos de bomberos y policía",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 66
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Catálogo: «TR 82 B E CL3+»."
+ },
+ "1513300CJ": {
+  "descripcion_tarifa": "RC 2603 CARRO CON BOTELLAS 2x6 l 300 bar",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Carro con 2 botellas de acero 6 l 300 bar; autonomía aprox. 120 min para un usuario",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 78
+   },
+   {
+    "v": "Válvulas de liberación y retención para cambiar la botella en uso",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 78
+   },
+   {
+    "v": "Reductor con control de alta y media presión; silbato de alarma cuando se agota la reserva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 78
+   },
+   {
+    "v": "Carrete de manguera de 50 m",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 78
+   },
+   {
+    "v": "Unidades móviles para línea de aire: alimentan a uno o dos hombres con tramos de 10, 20, 30 o 50 m; usables con kits RL o con cualquier ERA Spasciani con válvula de 4 vías",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1514100CJ": {
+  "descripcion_tarifa": "RC 4603 CARRO CON BOTELLAS 4x6 l 300 bar",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Carro con 4 botellas 6 l 300 bar; duración aprox. 4 horas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   },
+   {
+    "v": "Unidades móviles para línea de aire: alimentan a uno o dos hombres con tramos de 10, 20, 30 o 50 m; usables con kits RL o con cualquier ERA Spasciani con válvula de 4 vías",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo lo llama «Single Cylinder Trolley» aunque lleva 4 botellas: errata del catálogo."
+ },
+ "1513700EC": {
+  "descripcion_tarifa": "RC 15002 CARRO PARA BOTELLA 1x50 l SIN BOT.",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Carro monobotella EN 144, sin botella",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Para botellas de 50 l 300 bar; duración de las unidades móviles de 120 min a 15 h aprox.",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   },
+   {
+    "v": "Unidades móviles para línea de aire: alimentan a uno o dos hombres con tramos de 10, 20, 30 o 50 m; usables con kits RL o con cualquier ERA Spasciani con válvula de 4 vías",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1513800CJ": {
+  "descripcion_tarifa": "RC 25002 CARRO PARA BOTELLAS 2x50 l SIN BOT.",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Carro bibotella EN 144, sin botellas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Admite 2 botellas de 50 l 300 bar; autonomía indicada aprox. 120 min para un usuario",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 78
+   },
+   {
+    "v": "Lo desplaza un solo hombre; caja para los accesorios RL; carrete de 50 m; conexión de línea de respaldo; silbato de alarma externo; manómetros de AP y MP",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 78
+   },
+   {
+    "v": "Unidades móviles para línea de aire: alimentan a uno o dos hombres con tramos de 10, 20, 30 o 50 m; usables con kits RL o con cualquier ERA Spasciani con válvula de 4 vías",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo dice ~120 min con 2 botellas de 50 l, la misma cifra que con 2x6 l: parece errata."
+ },
+ "981140000": {
+  "descripcion_tarifa": "CAJA DE MADERA PARA CARRO ISPM15",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Embalaje (caja de madera ISPM15)."
+ },
+ "1513600CJ": {
+  "descripcion_tarifa": "BUSS CON ETAPA FILTRADO 2 BOTELLAS 6 l 300 bar",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Unidad de botellas y filtro 2x6 l 300 bar (BUSS)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   },
+   {
+    "v": "Sistema BUSS: se conecta a una línea de aire como respaldo; si se corta el aire principal pasa solo a las botellas y vuelve a la normalidad al restablecerse",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 79
+   },
+   {
+    "v": "Permite cambiar botellas durante el uso; segunda conexión de línea; carrete de 50 m; grupo filtrante para conectar a la línea",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 79
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1513900CJ": {
+  "descripcion_tarifa": "BUSS CON ETAPA FILTRADO 4 BOTELLAS 6 l 300 bar",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Unidad de botellas y filtro 4x6 l 300 bar (BUSS); usado solo rinde como el RC 4603",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   },
+   {
+    "v": "Sistema BUSS: se conecta a una línea de aire como respaldo; si se corta el aire principal pasa solo a las botellas y vuelve a la normalidad al restablecerse",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 79
+   },
+   {
+    "v": "Permite cambiar botellas durante el uso; segunda conexión de línea; carrete de 50 m; grupo filtrante para conectar a la línea",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 79
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1513500EC": {
+  "descripcion_tarifa": "BUSS CON ETAPA FILTRADO PARA 2x50 l SIN BOTELLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "EN 144; sin botellas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Unidad filtrante para 2 botellas de 50 l 200 bar (BUSS); sistema «cascade»",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   },
+   {
+    "v": "Sistema BUSS: se conecta a una línea de aire como respaldo; si se corta el aire principal pasa solo a las botellas y vuelve a la normalidad al restablecerse",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 79
+   },
+   {
+    "v": "Permite cambiar botellas durante el uso; segunda conexión de línea; carrete de 50 m; grupo filtrante para conectar a la línea",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 79
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo dice «2x50 l 200 bar» para este P/N, mientras el resto de la gama es 300 bar; la tarifa no indica presión. Confirmar."
+ },
+ "4058000KT": {
+  "descripcion_tarifa": "KIT TR2002 A, REGULADOR, CINTURON",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Versión A: conexión EN 148-3 (M45x3), presión positiva",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   },
+   {
+    "v": "Regulador A: conexión estándar EN 148-3 (M45x3), fácil de roscar con guantes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Kit RL para un operario: máscara TR 2002 A, regulador y cinturón, para unidades móviles/línea de aire",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha; datos de la máscara y regulador A del catálogo."
+ },
+ "4058200KT": {
+  "descripcion_tarifa": "KIT TR2002 BN, REGULADOR, CINTURON",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase 2 o clase 3 según EN 136:1998 (versiones A y BN)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dispositivo patentado que pasa solo de presión negativa (filtros) a positiva (ERA) precargando la válvula",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial de EPDM o TPE; también disponible en silicona; visor panorámico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Versión BN: bayoneta de enganche rápido DIN 58600 para regulador BN y rosca EN 148-1 para filtros",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   },
+   {
+    "v": "Regulador BN: conector rápido DIN 58600; se activa con la primera inhalación; dos pulsadores para soltarlo",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 72
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III (protección respiratoria) según Reglamento (UE) 2016/425; certificación módulo B + control de producción módulo D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 112
+   }
+  ],
+  "otros": [
+   {
+    "v": "Kit RL para un operario: máscara TR 2002 BN, regulador y cinturón, para unidades móviles/línea de aire",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   },
+   {
+    "v": "Alarma acústica AIS patentada integrada en el regulador, activada por la inhalación sin pérdida de aire; amplía hasta un 30 % el tiempo para salir",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 63
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha; datos de la máscara y regulador BN del catálogo."
+ },
+ "923030000": {
+  "descripcion_tarifa": "BOTELLA 3 l 300 bar 30' AUTON.",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Equipos a presión: Directiva 2014/68/UE (PED), categoría III, procedimiento B+D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 113
+   }
+  ],
+  "otros": [
+   {
+    "v": "Botella de acero 3 l 300 bar, vida ilimitada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Autonomía 30' (descripción de tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 16
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Autonomía «30'» solo en la descripción de tarifa."
+ },
+ "92303000C": {
+  "descripcion_tarifa": "BOTELLA 3 l 300 bar Composite",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Equipos a presión: Directiva 2014/68/UE (PED), categoría III, procedimiento B+D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 113
+   }
+  ],
+  "otros": [
+   {
+    "v": "Botella composite 3 l 300 bar, vida ilimitada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "924630000": {
+  "descripcion_tarifa": "BOTELLA 6 l 300 bar",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Botella_acero_92463E000_ENG",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 144-1",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   },
+   {
+    "v": "EN 144-2",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Acero ligero",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Vacía (sin grifo): aprox. 7,20 kg",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Rosca del grifo según EN 144-1: cilíndrica M18x1,5",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   },
+   {
+    "v": "Se suministra con grifo de volante con conexión estándar EN 144-2 para el reductor",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Según directiva PED 97/23/CE y marcado CE",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Capacidad 6 l; presión de servicio 300 bar",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   },
+   {
+    "v": "Diámetro exterior 140 mm; longitud 510 mm sin grifo y 595 mm con grifo",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   },
+   {
+    "v": "Temperatura de servicio -50 a +65 °C",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   },
+   {
+    "v": "Etiqueta inamovible con los datos de la botella",
+    "f": "Botella_acero_92463E000_ENG",
+    "p": 1
+   },
+   {
+    "v": "Vida ilimitada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en inglés; el nombre del fichero dice 92463E000 pero la ficha imprime P/N 924630000. Cita aún la directiva PED 97/23/CE (derogada)."
+ },
+ "92448000C": {
+  "descripcion_tarifa": "BOTELLA 9 l 300 bar Composite",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Equipos a presión: Directiva 2014/68/UE (PED), categoría III, procedimiento B+D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 113
+   }
+  ],
+  "otros": [
+   {
+    "v": "Botella composite 9 l 300 bar, vida ilimitada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "92426000C": {
+  "descripcion_tarifa": "BOTELLA 6.8 l 300 bar Composite ilim.",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Botella_composite_92426E000_nueva_ficha_1"
+  ],
+  "normas": [
+   {
+    "v": "EN 144-1",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   },
+   {
+    "v": "EN 144-2",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 2
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Liner interior de PET envuelto en composite de fibra de carbono y vidrio (Tipo 4); funda termoplástica y protectores de ojiva sustituibles",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Vacía (sin grifo): 2,900 kg",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Rosca del grifo según EN 144-1: cilíndrica M18x1,5",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   },
+   {
+    "v": "Grifo de volante con conexión estándar EN 144-2",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 2
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Según directiva PED 97/23/CE y marcado CE",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Capacidad 6,8 l; presión de servicio 300 bar",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   },
+   {
+    "v": "Diámetro exterior 157 mm; longitud 515 mm sin grifo",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   },
+   {
+    "v": "Temperatura de servicio -50 a +60 °C",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   },
+   {
+    "v": "Presión de rotura superior a 1000 bar",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   },
+   {
+    "v": "Vida ilimitada (NLL)",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   },
+   {
+    "v": "Un 25 % más ligera que una botella Tipo 3; liner sin oxidación",
+    "f": "Botella_composite_92426E000_nueva_ficha_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha es del P/N 92426E000 (tarifa: 92426000C); mismo producto por descripción (6,8 l 300 bar composite, vida ilimitada), confirmar. Ficha en inglés; cita PED 97/23/CE (derogada)."
+ },
+ "925600000": {
+  "descripcion_tarifa": "BOTELLA 50 l 300 bar DURACION 5 HORAS EN 144",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "Catalogo_Tarifas_2026_sin_precios_SIBOL"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "EN 144",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Equipos a presión: Directiva 2014/68/UE (PED), categoría III, procedimiento B+D (nota general del catálogo)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 113
+   }
+  ],
+  "otros": [
+   {
+    "v": "Botella 50 l 300 bar, vida ilimitada",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   },
+   {
+    "v": "Duración 5 horas (descripción de tarifa)",
+    "f": "Catalogo_Tarifas_2026_sin_precios_SIBOL",
+    "p": 16
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "organismo notificado"
+  ],
+  "aviso": "La duración de 5 horas solo consta en la descripción de tarifa."
+ },
+ "926910100": {
+  "descripcion_tarifa": "FUNDA NOMEX SIN REFLECTANTE PARA BOTELLA (6 l /6.8 l)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "FUNDA_BOTELLAS",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Nomex, sin reflectantes",
+    "f": "FUNDA_BOTELLAS",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Funda ignífuga para botellas de 6 l / 6,8 l",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha FUNDA_BOTELLAS imprime P/N 93229000 (en catálogo/tarifa SIBOL «932290000 funda sin reflectante»), no 926910100: es el mismo concepto (Nomex sin reflectantes) pero confirmar el código. Ficha en inglés, sin más datos técnicos."
+ },
+ "926910000": {
+  "descripcion_tarifa": "FUNDA NOMEX CON REFLECTANTE PARA BOTELLA (6 l /6.8 l)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Nomex®",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Funda ignífuga para botella; protege botellas de distintas medidas en condiciones extremas",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "9326200EC": {
+  "descripcion_tarifa": "RB REDUCTOR EN 144+ALARMA+MANOMETROS+2SALIDAS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Solo nombrado en el catálogo («9326200CJ RB Pressure reducer», p. 77), sin datos."
+ },
+ "933140000": {
+  "descripcion_tarifa": "COMPROBADOR CARGA BOTELLAS 300 BAR EN 144",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conexión EN 144 macho y hembra",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Comprueba la presión de las botellas y la exactitud del manómetro del ERA",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo describe el «High pressure test group» sin imprimir el P/N."
+ },
+ "612230000": {
+  "descripcion_tarifa": "ACOLCHADO LUMBAR PARA RN",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "612220000": {
+  "descripcion_tarifa": "ACOLCHADO LUMBAR PARA FLASH OVER (TIPO 2)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "9324400CJ": {
+  "descripcion_tarifa": "VALVULA AUTOMATICA DE 4 VIAS",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Dos entradas de media presión con conector rápido macho y dos salidas con conector rápido hembra",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Válvula automática de 4 vías: une el RN o BVF a una línea de aire comprimido (5-6 bar); si se corta la línea pasa sola al ERA; permite alimentar a dos operarios",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   },
+   {
+    "v": "Soporte con dos ranuras para el cinturón del RN/BVF o del sistema RC/RL",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "151530000": {
+  "descripcion_tarifa": "ALARMA ADICIONAL RN",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Alarma suplementaria montada en el reductor: añade un silbato continuo a la alarma intermitente del regulador",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 73
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1574100EC": {
+  "descripcion_tarifa": "SET CAPUZ RESCATE SECUNDA PERSONA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 137:2006",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Capuz de flujo constante para rescatar a una segunda persona; se conecta a la salida para segundo hombre de cualquier equipo Spasciani",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   },
+   {
+    "v": "Talla universal (sirve a cualquier forma y tamaño de cara)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   },
+   {
+    "v": "Kit en bolsa ignífuga que se cuelga del cinturón con velcro; incluye capuz y tubo de respiración de 1200 mm",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo no da P/N del set; se asume que es el kit descrito (bolsa + capuz + tubo)."
+ },
+ "7799500EC": {
+  "descripcion_tarifa": "CAPUZ RESCATE SECUNDA PERSONA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 137:2006",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Capuz de flujo constante para rescatar a una segunda persona; se conecta a la salida para segundo hombre de cualquier equipo Spasciani",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   },
+   {
+    "v": "Talla universal (sirve a cualquier forma y tamaño de cara)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 75
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "En el catálogo el capuz es 7799500CJ (sufijo distinto)."
+ },
+ "156190000": {
+  "descripcion_tarifa": "CINTURON SOPORTE PARA ESTENSION TUBO RL",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio; el catálogo cita otro P/N de cinturón (148130000)."
+ },
+ "157780000": {
+  "descripcion_tarifa": "CONECTOR EN Y",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "118210000": {
+  "descripcion_tarifa": "WID 83 ARMARIO CON SOPORTE PARA BVF/FUGE",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "No aparece en el catálogo ni en la ficha de armarios."
+ },
+ "158450000": {
+  "descripcion_tarifa": "MALETA DE TRANSPORTE EN ABS PARA ERA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Cabinets_for_masks_and_BA",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "ABS robusto",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Dimensiones 760x400x270",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   },
+   {
+    "v": "Maleta de transporte y conservación del ERA",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   },
+   {
+    "v": "Color naranja de alta visibilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en italiano/inglés, antigua (rev. 01/05)."
+ },
+ "158440000": {
+  "descripcion_tarifa": "MALETA DE TRANSPORTE EN ABS PARA ERA BI-BOTELLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "ABS ligero",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Maleta disponible para una o dos botellas (ERA bibotella o botella de repuesto); naranja de alta visibilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "942310000": {
+  "descripcion_tarifa": "ARMARIO PARED EN ABS PARA ERA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ARMARIO_ABS_ERA",
+   "Cabinets_for_masks_and_BA"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "ABS; tapa transparente, flexible y resistente a golpes",
+    "f": "ARMARIO_ABS_ERA",
+    "p": 1
+   },
+   {
+    "v": "Fondo ABS y tapa Blindo Light® transparente antiimpactos que protege de UV, salitre y oxidación; cierres de EPDM",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "1,7 kg",
+    "f": "ARMARIO_ABS_ERA",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Certificado CSI para uso interior y exterior",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Armario mural para ERA; 2 piezas metálicas atornilladas a la pared con 3 tacos cada una, que soportan el peso",
+    "f": "ARMARIO_ABS_ERA",
+    "p": 1
+   },
+   {
+    "v": "Dimensiones 370 x 835 x 245",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   },
+   {
+    "v": "Fijación a pared por 4 puntos de anclaje; ERA listo para uso rápido",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Las medidas no cuadran: la ficha española pone «84x37x25cm» y «370cmX835cmx241cm» (unidades erróneas) y la ficha de armarios 370 x 835 x 245."
+ },
+ "4410000MB": {
+  "descripcion_tarifa": "ARMARIO METALICO PARA ERA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "armario_metalico_ERA",
+   "Cabinets_for_masks_and_BA",
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Metálico, con soporte metálico para el peso de la botella",
+    "f": "armario_metalico_ERA",
+    "p": 1
+   },
+   {
+    "v": "Acero de 10/10 pintado con epoxi en polvo rojo (P/N 4410001MB)",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Instalación en pared, ideal para instalaciones fijas; permite guardar otros EPI",
+    "f": "armario_metalico_ERA",
+    "p": 1
+   },
+   {
+    "v": "Dimensiones 500x850x280",
+    "f": "armario_metalico_ERA",
+    "p": 1
+   },
+   {
+    "v": "Cerradura con dos llaves y etiqueta identificativa (P/N 4410001MB)",
+    "f": "Cabinets_for_masks_and_BA",
+    "p": 2
+   },
+   {
+    "v": "Ideal también para exterior",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 74
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha española da 500x850x280 con «cm» (serán mm). La ficha de armarios lo trae con P/N 4410001MB (distinto)."
+ },
+ "1392800CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 2 m c/conectores",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo solo lista tramos de 10, 20, 30 y 50 m."
+ },
+ "1392900CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 5 m c/conectores",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo solo lista tramos de 10, 20, 30 y 50 m."
+ },
+ "1393000CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 10 m c/conectores",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de manguera de 10 m de 8 x 17 con conectores",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1393100CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 20 m c/conectores",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de manguera de 20 m de 8 x 17 con conectores",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1393300CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 30 m c/conectores",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de manguera de 30 m de 8 x 17 con conectores",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "1393200CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 50 m c/conectores",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de manguera de 50 m de 8 x 17 con conectores",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 77
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "157230000": {
+  "descripcion_tarifa": "RN TUBO DE MEDIA PRESION PARA T1/T2",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "1572100EC": {
+  "descripcion_tarifa": "RN TUBO DE MEDIA PRESION CON CONEXION HEMBRA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "157200000": {
+  "descripcion_tarifa": "RN TUBO DE ALTA PRESION (SIN MANOMETRO)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "157400000": {
+  "descripcion_tarifa": "BVF GRUPO SET MANOMETRO (FUNDA)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "157220000": {
+  "descripcion_tarifa": "RN GRUPO SET MANOMETRO (FUNDA)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "157240000": {
+  "descripcion_tarifa": "RN SET MANOMETRO + TUBO DE ALTA PRESION",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "158380000": {
+  "descripcion_tarifa": "ESPALDAR RN CON ARNESES RNT1",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "15838FR00": {
+  "descripcion_tarifa": "ESPALDAR RN CON ARNESES RN FR T2",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "158360000": {
+  "descripcion_tarifa": "ESPALDAR RN CON ARNESES TIPO 1",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "15836FR00": {
+  "descripcion_tarifa": "ESPALDAR RN TIPO 2 FR",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "9326800SC": {
+  "descripcion_tarifa": "REDUCTOR DE PRESION EN 144 SIN TUBO MP T1/T2",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "93273FREC": {
+  "descripcion_tarifa": "REDUCTOR RN TIPO 1 EN 144",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "9326300EC": {
+  "descripcion_tarifa": "REDUCTOR RN MINI",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "1573900EC": {
+  "descripcion_tarifa": "BVF TUBO DE MEDIA PRESION CON CONEXION HEMBRA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "9326900EC": {
+  "descripcion_tarifa": "BVF: REDUCTOR 3 BAR ROSCA EN 144",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "157490000": {
+  "descripcion_tarifa": "VALVULA PARA 300 BAR EN 144 M18X1.5 CON TORICA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "157480000": {
+  "descripcion_tarifa": "VALVULA PARA 200 BAR EN 144 M18X1.5 CON TORICA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "157430000": {
+  "descripcion_tarifa": "VALVULA PARA 200 BAR 50l EN 144",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "156900000": {
+  "descripcion_tarifa": "VALVULA PARA 300 BAR 50l EN 144",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "156880000": {
+  "descripcion_tarifa": "TUBO CARGA PARA ROSCA EN144 300 BAR",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece/recambio."
+ },
+ "156890000": {
+  "descripcion_tarifa": "VALVULA PARA 300 BAR EN 144 CON VALVULA SOBREFLUJO",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "EN 144",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 68
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Grifo de botella 300 bar con válvula de exceso de flujo (EFV): limita la salida incontrolada de aire si se rompe el grifo o se abre de golpe",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 67
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Despiece; datos de la EFV del catálogo."
+ }
+}

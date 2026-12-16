@@ -1,0 +1,103 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FICHAS SPASCIANI_FUERA DE WEB/ST_TR 2002 A CL3+ 11300FR_EN 2024.pdf
+# Tipo: ficha
+
+=== página 1 ===
+FULL FACE MASK
+Mod. TR 2002 A CL3+
+
+Full face mask, positive pressure, with threaded connector to EN
+148-3 (M45x3) made of:
+• Face blank with double revert seal, ergonomic and bellows-like
+• Wide visibility panoramic visor
+• Group that holds in one single body the exhalation membrane,
+the speech device, the gasket-valve holder, the inhalation valve, the
+thread connector, the pre-loaded valve group
+• Inner nose cup
+• Head harness five straps
+• Neck tape
+
+The mask can be used with SPASCIANI positive pressure SCBAs Type
+2 provided with type A threaded connector to EN 148-3.
+
+The mask is available in 2 different sizes: S/M and M/L.
+One size is also available.
+
+
+TECHNICAL DATA
+
+Breathing Resistance
+     Test flow		                     Inhalation (mbar)			 Exhalation (mbar)
+		                           Standard Max		          Measured Standard Max		 Measured
+40 cycles/min x 2.5 l/stroke     3.5		                 2.6        10.0		       7.2
+25 cycles/min x 2 l/stroke				                                     7.0		       6.1
+      10 l/min				                                                 4.2		4.9
+
+Inward Leakage
+ Test Aerosol                             Max admitted                            Measured Penetration (%)
+		                                      inw. leakage (%)                           (10 subjects average)
+     NaCl                                      0.05                                       0.0052
+
+CO2 content of the inhalation air
+Maximum admitted value: 1%. Measured value: 0.46 %
+
+Field of vision
+The effective field of vision shall be >70% of the natural field of vision. Measured value: 75 %
+The overlapped field of vision shall be >80% of the natural ovelapped field of vision. Measured value: 89.9 %
+
+Limitations for use
+The mask cannot be used with filters and other negative pressure devices.
+
+CLASSIFICATION
+Full-face mask complying with the provisions of Regulation (EU) 2016/425, as III Category PPE.
+Full-face mask for special use Class CL3+ according to EN 136:1998 and EN 137:2006 (Flame Engulfment test for use
+with Type 2 SCBAs).
+
+
+www.spasciani.com                                                                                               1/2
+
+=== página 2 ===
+FULL FACE MASK
+Mod. TR 2002 A CL3+
+
+MARKING
+         0426
+MATERIALS
+Face Blank:                                  EPDM
+Visor:                                       Polycarbonate, scratch and solvent resistant
+Head harness:                                Polychloroprene
+Nose Cup:                                    TPE
+Neck strap:                                  PES
+
+STORAGE
+Store at temperatures between -20 and +50 °C and R.H. <80%. If properly stored, masks have no expiration date
+
+WEIGHT
+630 g (1,39 lb) approx.
+
+PACKAGING
+The mask is delivered in a PE bag into a single carton, dimensions 250 x 190 x 140 mm.
+
+P/N for orders
+  P/N (one size)             P/N (S/M size)             P/N (M/L size)
+     11300FR00                 11300FRSM                  11300FRML
+
+
+CHOICE OF SIZE
+To choose the most suitable size we recommend proceeding based on the Nose/chin measurement as per the attached
+example:
+                                                   The distance from the bridge of the nose to the tip of the chin can
+                                                   be measured with a ruler or a rigid tape measure; Do not follow
+                                                   the contour of your nose as it may provide incorrect measure-
+                                                   ments.
+                                                         Distance          Recommended size
+                                                   from 105 to 120 mm S/M (Small/Medium)
+                                                   from 120 to 130 mm M/L (Medium/Large)
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+NOTA: SPASCIANI SpA does not take any responsibility for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics of its
+products at any time and without any notice. The pictures are purely indicative and may not represent the actual product described in the text.
+www.spasciani.com                                                                                                                                                          2/2
+                                                                                                                                            Rev.03/2024

@@ -1,0 +1,305 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/BIOMBOS Y CORTINAS/CEPRO_PFS_PVC_Welding_curtains_2EN.pdf
+# Tipo: ficha
+
+=== página 1 ===
+DATASHEET
+                                      INFOSHEET
+CEPRO PVC WELDING CURTAIN
+ CEPRO ORANGE-CE DIN CERTIFICATE
+
+
+
+
+                                                                        Version 002 - Check our website for the latest version.
+
+
+
+
+                                                                        CEPRO_PFS_PVC_Welding_curtains_2EN.indd
+
+
+
+
+                                                      Technical
+ Commercial 1/1   Certification 1/4   Safety 1/2
+                                                   Specifications 1/1
+
+=== página 2 ===
+DATASHEET
+                                      INFOSHEET
+CEPRO PVC WELDING CURTAIN
+ CEPRO GREEN-9 DIN CERTIFICATE
+
+
+
+
+                                                                        Version 002 - Check our website for the latest version.
+
+
+
+
+                                                                        CEPRO_PFS_PVC_Welding_curtains_2EN.indd
+
+
+
+
+                                                      Technical
+ Commercial 1/1   Certification 2/4   Safety 1/2
+                                                   Specifications 1/1
+
+=== página 3 ===
+DATASHEET
+                                      INFOSHEET
+CEPRO PVC WELDING CURTAIN
+ CEPRO GREEN-6 DIN CERTIFICATE
+
+
+
+
+                                                                        Version 002 - Check our website for the latest version.
+
+
+
+
+                                                                        CEPRO_PFS_PVC_Welding_curtains_2EN.indd
+
+
+
+
+                                                      Technical
+ Commercial 1/1   Certification 3/4   Safety 1/2
+                                                   Specifications 1/1
+
+=== página 4 ===
+DATASHEET
+                                      INFOSHEET
+CEPRO PVC WELDING CURTAIN
+ CEPRO BRONZE-CE DIN CERTIFICATE
+
+
+
+
+                                                                        Version 002 - Check our website for the latest version.
+
+
+
+
+                                                                        CEPRO_PFS_PVC_Welding_curtains_2EN.indd
+
+
+
+
+                                                      Technical
+ Commercial 1/1   Certification 4/4   Safety 1/2
+                                                   Specifications 1/1
+
+=== página 5 ===
+DATASHEET
+                                                          INFOSHEET
+CEPRO PVC WELDING CURTAIN
+ 1. IDENTIFICATION OF THE SUBSTANCE / PREPARATION AND COMPANY
+
+Product description           Cepro transparent welding curtains
+
+Manufacturer / Supplier       Cepro International BV                    Date of issue     December 2011
+                              P.O. Box 183				
+                              5120 AD Rijen
+                              The Netherlands
+
+                              Tel. no. for information / emergency      +31 (0)161 22 64 72
+                              Fax no. for information / emergency       +31 (0)161 22 49 73
+
+Chemical name and synonyms Plasticized Polyvinyl Chloride film
+
+Chemical family               PVC resin, plasticizer, stabilizer, pigment
+
+
+ 2. HAZARDOUS INGREDIENTS
+
+
+
+
+                                                                                                             Version 002 - Check our website for the latest version.
+Paints preservatives & solvents			 Alloys and metallic coatings
+                  %		TLV (units)					%                          TLV (units)
+Pigments          Trace				Base metal		0
+Catalyst          0					Alloys			0
+Vehicle           0					Metallic coatings                 0
+Solvents          0					Filler metal plus
+Additives						coating or coreflux                        0
+Ba-Zn stabilizer  1-3					Others			0
+Others            0
+
+Hazardous mixtures of other liquids, solids, or gases				                      %         TLV (units)
+                n/a
+
+ 3. PHYSICAL DATA
+
+Boiling point                 n/a		            Specific gravity (H2O=1)			1.20-1.33
+Vapor pressure (mm hg)        n/a		            Percent, volatile by volume (%)		 7% max.
+Vapor density (air=1)         n/a		            Evaporation rate			               n/a/
+Solubility in water           slight		         Decomposition temp.			            260 °C
+
+Appearance and odour          transparent sheet
+
+
+
+
+                                                                                                             CEPRO_PFS_PVC_Welding_curtains_2EN.indd
+ 4. FIRE AND EXPLOSION HAZARD DATA
+
+Flash point (method used)		 320 °C - 390 °C (ASSTM D-1929)
+Flammable limits			n/a
+
+Extinguishing media			                water, dry chemical foam, CO2
+
+Special fire fighting procedures      wear self-contained breating apparatus and protective clothing to
+					                                 prevent contact with skin and eyes.
+
+Unsual fire and explosion hazards Any vinyl can be forced to burn by continuous application of
+					intense heat
+
+
+
+                                                                                           Technical
+  Commercial 1/1              Certification 1/4               Safety 1/2
+                                                                                        Specifications 1/1
+
+=== página 6 ===
+DATASHEET
+                                                          INFOSHEET
+CEPRO PVC WELDING CURTAIN
+5. HEALTH HAZARD DATA
+
+ Treshhold limit value			           not established
+ Effects of overexposure		          not established
+ Emergency and first aid procedures If irritation from processing vapors or decomposition products,
+ 					remove individual from area
+
+
+ 6. REACTIVITY DATA
+
+ Stability                      unstable			                     conditions to avoid
+                                stable		 X
+ Incompatability (materials to avoid)
+
+ Hazardous decomposition products
+ Hazardous polymerization   may occur			                        conditions to avoid
+                            will not occur X
+
+
+
+
+                                                                                                                Version 002 - Check our website for the latest version.
+ 7. SPILL OR LEAK PROCEDURES
+
+ Steps to be taken in case material is released or spilled		            n/a
+
+ Waste disposal method          Use approved disposal methods as recommended by state and local
+                                agencies
+
+ 8. SPECIAL PROTECTION INFORMATION
+
+ Respiratory protection (specific type)		       none should be needed
+
+ Ventilation                    Local exhaust			Special
+                                none should be needed		 none known
+
+ Protective gloves              When material is heated
+
+ Eye protection                 recommended for all industrial workplaces
+
+ Other protective equipment     none should be needed
+
+
+
+
+                                                                                                                CEPRO_PFS_PVC_Welding_curtains_2EN.indd
+ 9. SPECIAL PRECAUTIONS
+
+ Precautions to be taken in handling and storing
+ The product should be stored in cool, dry, well-ventilated area, away from flammable materials or sources of
+ heat and flame
+
+ Other precautions
+ Always wear rubber gloves when cleaning exhaust equipment or other surfaces
+
+
+
+
+                                                                                         Technical
+   Commercial 1/1               Certification 1/4            Safety 2/2
+                                                                                      Specifications 1/1
+
+=== página 7 ===
+DATASHEET
+                                                                                                                 INFOSHEET
+CEPRO PVC WELDING CURTAIN
+    COMPOSITION
+ •                                  PVC resin 64,10 %
+ •                                  Plasticizer 32,05 %
+ •                                  Other additive 3,85 %
+
+ Remarks		                                            The percentage of monomer polyvinyl chloride is under 0.1 ppm (part per million), and Cd (Cadmium) under
+ 		                                                   100 ppm in the percentage less than 0.00000001 % (while the order with low-toxic formula) which is within the
+                                                      limit specified by the European Union regulation authority.
+
+ TECHNICAL SPECIFICATIONS
+
+ Weight			± 530 gr/m²			
+ Standard width		       1.400 mm
+ Temperature resistance  5°C					             EN ISO 25980 (EN-1598)
+ 				80°C
+ Fire resistance		      according to B1/M1			 EN ISO 25980 (EN-1598)
+
+
+
+
+                                                                                                                                                                      Version 002 - Check our website for the latest version.
+ UV- resistant			UV Stabil				DIN 53387
+ Light transmission		   Approved				          EN ISO 25980 (EN-1598)
+
+
+
+ GRAPHIC WELDING ARC
+
+                                          U.V.        BLUE LIGHT                VISIBLE LIGHT                    INFRA RED
+                                  100
+
+                                  90
+
+
+
+
+ LI GH T TR ANSMI SS I ON I N %
+                                  80
+
+                                  70
+
+                                  60
+
+                                  50
+
+                                  40
+                                                                                                                   WELDING ARC
+                                  30
+
+                                  20
+
+                                  10
+
+
+
+
+                                                                                                                                                                      CEPRO_PFS_PVC_Welding_curtains_2EN.indd
+                                   0
+                                    200                    400                       600                   800               1000
+                                                                 WAV ELEN G TH A REA IN N ANOME TRE S
+                                        CEPRO ORANGE-CE            CEPRO BRONZE-CE              CEPRO GREEN-6         CEPRO GREEN-9
+
+
+
+
+                                                                                                                                             Technical
+                     Commercial 1/1                                        Certification 1/4                       Safety 1/2
+                                                                                                                                          Specifications 1/1

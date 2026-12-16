@@ -1,0 +1,124 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ESP/PIANISSIMO_Fiche Atténuation linéaire.pdf
+# Tipo: ficha
+
+=== página 1 ===
+®
+                                                 PianisSimo
+           Antibruit : atténuation sans déformation de l'environnement sonore
+
+   Pianissimo                                             -15 dB                                  cordon de liaison
+                                                          -25 dB
+                                                          -30 dB                      gravure personnalisée
+ Protection
+ Efficacité                                                                                                 droite /gauche
+ Confort
+                                                                                                      produit français
+ Garantie 6 ans
+
+Le Pianissimo® est un EPI antibruit de type bouchon d’oreille réalisé sur mesure qui atténue le niveau sonore
+environnant sans déformer le son.
+Cette protection auditive est particulièrement recommandée pour les personnes ayant besoin de
+communiquer dans des environnements astreints à un bruit de fond constant (plateformes téléphoniques,
+bureaux, open spaces, etc).
+
+Descriptif
+La forme canule ou conduit du Pianissimo® associe                                     TABLEAU DES VALEURS D’ATTENUATIONS
+fonctionnalité et discrétion.                                          F HZ            63      125          250     500         1000      2000       4000      8000
+Il est muni d’une poignée pour faciliter son retrait et d’un           Mf dB          18,8     19,1         17,6    17,4        18,9      15,5       16,3      21,0
+cordon amovible.
+                                                                       Pianissimo -15
+
+                                                                       Sf dB           4,3     4,9          3,4     3,7         3,2       3,3        3,3       4,8
+
+Un marquage gauche/bleu & droite/rouge aide à
+                                                                       APVf dB        14,5     14,2         14,2    13,7        15,7      12,2       13,0      16,2
+
+
+l’identification.                                                      Mf dB          25,3     24,1         24,8    23,5        24,9      25,6       21,9      33,2
+                                                                       Pianissimo -25
+
+                                                                       Sf dB           3,7      4           3,7     3,6         4,1       3,7        2,8       4,2
+                                                                       APVf dB        21,6     20,1         21,1    19,9        20,8      21,9       19,1      29,0
+
+Fabrication                                                            Mf dB          27,5     29,4     28,4        28,3        28,1      31,2       25,7      40,8
+Le Pianissimo® est réalisé en silicone, ultra souple, pour
+                                                                       Pianissimo -30
+
+                                                                       Sf dB           3,8     4,8      5,4         6,4         5,7       4,6        4,5       5,7
+                                                                       APVf dB        23,7     24,6     23,0        21,9        22,4      26,6       21,2      35,1
+garantir un confort exceptionnel. Il est également
+
+
+                                                                       __
+disponible en couleur bleue pour les secteurs agro-
+
+
+
+                                                                        _
+alimentaires.                                                                                  COURBES D’ATTENUATIONS
+                                                                                                      SNR          H       M       L      N°CE
+                                                                                 Pianissimo -15        15          13      14     14
+Filtres                                                                          Pianissimo -25        23          21      21     21      2754/2840/159/04/19/0962
+
+Les filtres du Pianissimo® atténuent de manière linéaire
+                                                                                 Pianissimo -30        25          24      23     23
+                                                                         FHZ
+votre environnement sonore.                                            dB 10 63
+                                                                                                                                                        4000          8000
+                                                                                         125          250           500          1K          2K          4K           8K
+
+
+
+
+Ils sont disponibles en -15dB, -25dB et -30dB.
+                                                                            15
+
+                                                                            20
+
+                                                                            25
+
+
+
+
+Traçabilité
+                                                                            30
+
+                                                                            35
+
+
+
+
+Le Pianissimo® est personnalisé par un marquage laser (n°
+                                                                            40
+
+                                                                            45
+
+
+
+
+de série) permettant sa traçabilité. Ce numéro d’attribution
+                                                                        Légende des tableaux
+                                                                        F Hz :        fréquence en hertz                    SNR : indice global d’affaiblissement
+
+
+
+unique permet de retrouver la date de fabrication, le nom
+                                                                        Mf dB :       atténuation moyenne en dB             H : moyenne d’atténuation, F Hz > 2000
+                                                                        Sf dB :       écart type correspondant en dB        M : moyenne d’atténuation, 500 > F Hz > 2000
+
+
+
+du propriétaire, la matière utilisée (n° lot) et les techniciens
+                                                                        APVf dB : = (Mf-Sf)                                 L : moyenne d’atténuation, F Hz < 500
+
+
+
+
+intervenus dans l’élaboration du produit.
+
+Norme NF EN 352-2:2003, norme applicable à ce type d’EPI. La                                                 1 Route d'Aubais - CS 30255
+certification CE, conformément à cette norme est obligatoire.                                                30111 CONGENIES
+                                                                                                             Tél. : 33 (0) 466.80.22.89
+Rapport d’homologation disponible sur simple demande.                                                        Fax : 33 (0) 466.80.22.81
+                                                                                                             http://www.protacbyprodways.com
+                                                                                                             E-mail : indu@interson-protac.com

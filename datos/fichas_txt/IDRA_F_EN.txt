@@ -1,0 +1,73 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HELMETS_EN/IDRA_F_EN.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+    ELECTRIC HELMET
+    Model: IDRA
+    Cod.: WSB10000102
+
+
+
+Area of use
+A protective helmet with a built-in screen to protect
+the user against the risk of arching short circuits in
+Low Voltage Electricity.
+                                                                         double triangle symbol - class 0
+Features
+The IDRA helmet consists of :
+• an outer skullcap made from die-cast polyamide (with an
+integrated lamp holder)                                                  The protective helmet complies with the PREN 50365
+• an inner skullcap made from die-cast polyamide                         standard, the tests are as follows:
+• a harness comprising                                                   • 20,000 V dielectric strength test and 30,000 V pot test.
+- textile covering braids
+                                                                         The screen complies with the NF EN 166 : 2002
+- a headband made from low density polyethylene, with                    European standard, the main tests of which are as
+a rack and pinion nape strap which is detachable and                     follows:
+adjustable from 49 to 63 cm                                              • optical power of the eyepieces, optical class 2
+• a polycarbonate built-in screen with a thickness of                    • transmission factor, filter for ultraviolet light: grade
+                                                                         number: 2-1.2, according to NF EN 170 : 2003
+1.7 mm, optical class 2, with internal anti-fog treatment
+                                                                         • protection against particles launched at high speed,
+and a scratch-resistant exterior                                         medium energy impact 120m/s, symbol B
+• the standard helmet comes with a 4-point chin strap                    • protection against droplets and splashes, symbol 3
+with a chin guard                                                        • protection against short circuit electric arc, symbol 8
+Screen size: 310 x 170 mm                                                • protection against molten metal and hot solids,
+                                                                         symbol 9
+Colour: white                                                            • resistance to surface damage caused by fine particles,
+Weight: 620 g                                                            symbol K
+Duration of use: helmet + screen 48 months                               • eyepiece mist resistance, symbol N
+
+
+Tests                                                                    Accessories
+The protective helmet complies with the                                  A 4-point chin strap with ear protectors, a Nomex hood,
+NF EN 397+A1 : 2013 standard and the following                           a kit with 6 high visibility stickers, an engraved name tag,
+optional requirements:                                                   cleanliness cap, headlamp and anti-noise devices.
+• resistant to very low temperatures, -20°C
+• electrical isolation, 440V~ symbol
+The protective helmet complies with the NF                               Markings
+EN 50365 : 2002 standard:                                                The helmet can have front (70 x 35 mm), side (70 x 16 mm)
+                                                                         or rear (50 x 40 mm) marking through hot stamping or
+• 5,000 V dielectric strength test and 10,000 V pot test,                transferring your initials or company name..
+
+
+
+
+                                              AET 2754/0090/158/06/19/0384/ALIENOR
+                                                 PV PR EN50365 14/05125/UTAC
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI   SpA does not take any responsability for any possible and unintentional mistake and reserVe the faculty of modify
+      www.spasciani.co
+materials
+      m and technical characteristics of its products at any time and without any notice.
+
+ www.spasciani.com

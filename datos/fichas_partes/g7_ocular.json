@@ -1,0 +1,6269 @@
+{
+ "WSB12802000": {
+  "descripcion_tarifa": "BASILE. Policarbonato Antirrayado Antiempañante incoloro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "BASILE_SBL_esp_1"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "BASILE_SBL_esp_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: EN166 F CE",
+    "f": "BASILE_SBL_esp_1",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "BASILE_SBL_esp_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "BASILE_SBL_esp_1",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: policarbonato",
+    "f": "BASILE_SBL_esp_1",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato",
+    "f": "BASILE_SBL_esp_1",
+    "p": 2
+   },
+   {
+    "v": "0 % metal",
+    "f": "BASILE_SBL_esp_1",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "36 gr aprox.",
+    "f": "BASILE_SBL_esp_1",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "BASILE_SBL_esp_1",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "BASILE_SBL_esp_1",
+    "p": 1
+   },
+   {
+    "v": "Tecnología Forceflex; patillas antideslizantes; disponible con lente graduada",
+    "f": "BASILE_SBL_esp_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha de revisión, aún EN166 (no hay versión EN ISO 16321 de BASILE); no indica categoría EPI. El marcado del ocular no lleva símbolo antiempañante (N), aunque la tarifa dice «Antiempañante»."
+ },
+ "WSB12902000": {
+  "descripcion_tarifa": "AKILES. Policarbonato Antirrayado Antiempañante incoloro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "AKILES_ES_03_2025",
+   "AKILES_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 16321-1:2022",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: 16321 PS C 1-M CE",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 C K CE",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1-M según ISO 18526-4 (circunferencia de cabeza 540-580 mm)",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: policarbonato",
+    "f": "AKILES_ES_03_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato",
+    "f": "AKILES_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "48 gr aprox.",
+    "f": "AKILES_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "AKILES_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "C: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "K: resistente a daños superficiales por partículas finas",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "1: rendimiento óptico mejorado",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Puente integrado Flex Finger, patillas antideslizantes, protección lateral y sellado extraíble contra polvo y suciedad; 0 % metal",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Disponible con lente graduada",
+    "f": "AKILES_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Hay ficha anterior en GRADUADO_ESP (AKILES_SBL_esp) con marcado EN166 «EN166 F CE / PS 1 F CE»: superada por la de 03-2025 (EN ISO 16321). El marcado del ocular no lleva símbolo antiempañante (N), aunque la tarifa dice «Antiempañante»."
+ },
+ "WSB12602000": {
+  "descripcion_tarifa": "GALA rosa. Policarbonato Antirrayado Antiempañante incoloro Talla P",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GALA_ES_03_2025",
+   "GALA_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 16321-1:2022",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: 16321 PS C 1-M CE",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 C K CE",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1-M según ISO 18526-4 (circunferencia de cabeza 540-580 mm)",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: policarbonato",
+    "f": "GALA_ES_03_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato",
+    "f": "GALA_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "36 gr aprox. (GALA P)",
+    "f": "GALA_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "GALA_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "C: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "K: resistente a daños superficiales por partículas finas",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "1: rendimiento óptico mejorado",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Puente integrado Flexfinger, protección lateral, foam frontal superior y nose pad reemplazable; 0 % metal",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Disponible con lente graduada",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha 03-2025 llama «GALA marrón» a las dos tallas (la tarifa dice rosa para la P); la ficha antigua GALA_SBL_esp asignaba 35 g a la rosa y 36 g a la marrón: pesos invertidos entre fichas. Hay ficha anterior en GRADUADO_ESP (GALA_SBL_esp) con marcado EN166 «EN166 F CE / PS 1 F CE»: superada por la de 03-2025 (EN ISO 16321). El marcado del ocular no lleva símbolo antiempañante (N), aunque la tarifa dice «Antiempañante»."
+ },
+ "WSB12702000": {
+  "descripcion_tarifa": "GALA marrón. Policarbonato Antirrayado Antiempañante incoloro Talla M",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GALA_ES_03_2025",
+   "GALA_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 16321-1:2022",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: 16321 PS C 1-M CE",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 C K CE",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1-M según ISO 18526-4 (circunferencia de cabeza 540-580 mm)",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: policarbonato",
+    "f": "GALA_ES_03_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato",
+    "f": "GALA_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "35 gr aprox. (GALA M)",
+    "f": "GALA_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "GALA_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "C: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "K: resistente a daños superficiales por partículas finas",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "1: rendimiento óptico mejorado",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Puente integrado Flexfinger, protección lateral, foam frontal superior y nose pad reemplazable; 0 % metal",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Disponible con lente graduada",
+    "f": "GALA_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha antigua GALA_SBL_esp daba 36 g a la marrón (M); la 03-2025 da 35 g a la M: pesos contradictorios. Hay ficha anterior en GRADUADO_ESP (GALA_SBL_esp) con marcado EN166 «EN166 F CE / PS 1 F CE»: superada por la de 03-2025 (EN ISO 16321). El marcado del ocular no lleva símbolo antiempañante (N), aunque la tarifa dice «Antiempañante»."
+ },
+ "WSB13904000": {
+  "descripcion_tarifa": "THEON. Trivex incoloro antirrayado",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "THEON_ES_03_2025",
+   "THEON_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 16321-1:2022",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: 16321 PS C 1-M CE",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 C K CE",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1-M según ISO 18526-4 (circunferencia de cabeza 540-580 mm)",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: nylon y policarbonato",
+    "f": "THEON_ES_03_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato / Trivex",
+    "f": "THEON_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "29 g aprox. (lente Trivex)",
+    "f": "THEON_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "THEON_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "C: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "K: resistente a daños superficiales por partículas finas",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "1: rendimiento óptico mejorado",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral y pieza nasal de PVC",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Disponible con lente graduada",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha 03-2025 no incluye UL1.2 en el ocular Trivex (sí en el de PC). Hay ficha anterior en GRADUADO_ESP (THEON_SBL_esp) con marcado EN166 «EN166 F CE / PS 1 F CE»: superada por la de 03-2025 (EN ISO 16321)."
+ },
+ "ESG7910DRX": {
+  "descripcion_tarifa": "THEON. Policarbonato incoloro Antirrayado",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "THEON_ES_03_2025"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 16321-1:2022",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: 16321 PS C 1-M CE",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS UL1.2 1 C K CE",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1-M según ISO 18526-4 (circunferencia de cabeza 540-580 mm)",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: nylon y policarbonato",
+    "f": "THEON_ES_03_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato / Trivex",
+    "f": "THEON_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "30 g aprox. (lente PC)",
+    "f": "THEON_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "THEON_ES_03_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "C: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "K: resistente a daños superficiales por partículas finas",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "1: rendimiento óptico mejorado",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral y pieza nasal de PVC",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   },
+   {
+    "v": "Disponible con lente graduada",
+    "f": "THEON_ES_03_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "WSB11814002": {
+  "descripcion_tarifa": "LUNA negra. Lateral transparente. Trivex incoloro antirrayado",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "LUNA_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 169",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 171",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lateral: policarbonato transparente",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "25 g aprox (lente trivex)",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral con ventilación; patillas extensibles; disponible con lente graduada",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha, marcado EN166 (no hay versión EN ISO 16321); no indica categoría EPI."
+ },
+ "WSB11814004": {
+  "descripcion_tarifa": "LUNA azul. Lateral transparente. Trivex incoloro antirrayado",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "LUNA_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 169",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 171",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lateral: policarbonato transparente",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "25 g aprox (lente trivex)",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral con ventilación; patillas extensibles; disponible con lente graduada",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha, marcado EN166 (no hay versión EN ISO 16321); no indica categoría EPI."
+ },
+ "WSB11811001": {
+  "descripcion_tarifa": "LUNA negra. Lateral transparente. Policarbonato Antirrayado Antiempañante incoloro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "LUNA_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 169",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 171",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lateral: policarbonato transparente",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "26 g aprox (lente policarbonato)",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral con ventilación; patillas extensibles; disponible con lente graduada",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Contradicción: la ficha pone WSB11811001 como lente Trivex y la tarifa como Policarbonato AA AF; marcado igual en ambos casos. Ficha sin fecha, EN166; no indica categoría EPI. El marcado del ocular no lleva símbolo antiempañante (N), aunque la tarifa dice «Antiempañante»."
+ },
+ "WSB11811003": {
+  "descripcion_tarifa": "LUNA azul. Lateral transparente. Policarbonato Antirrayado Antiempañante incoloro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "LUNA_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 169",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 171",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lateral: policarbonato transparente",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "26 g aprox (lente policarbonato)",
+    "f": "LUNA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral con ventilación; patillas extensibles; disponible con lente graduada",
+    "f": "LUNA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha, marcado EN166; no indica categoría EPI. El marcado del ocular no lleva símbolo antiempañante (N), aunque la tarifa dice «Antiempañante»."
+ },
+ "WSB11521004": {
+  "descripcion_tarifa": "SAFE cristal CP. Trivex incoloro antirrayado",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SAFE_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "32 gr aprox (lente Trivex)",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Protección lateral y superior; admite suplemento abatible para soldadura y fundición; disponible con lente graduada",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha, marcado EN166; no indica categoría EPI."
+ },
+ "WSB11521014": {
+  "descripcion_tarifa": "SAFE Nylon negro CP. Trivex incoloro antirrayado",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SAFE_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "32 gr aprox (lente Trivex)",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Protección lateral y superior; admite suplemento abatible para soldadura y fundición; disponible con lente graduada",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha, marcado EN166; no indica categoría EPI."
+ },
+ "WSB11523000": {
+  "descripcion_tarifa": "SAFE cristal CP. Policarbonato Antirrayado Antiempañante incoloro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SAFE_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "33 gr aprox (lente PC)",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Protección lateral y superior; admite suplemento abatible para soldadura y fundición; disponible con lente graduada",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha, marcado EN166; no indica categoría EPI. El marcado del ocular no lleva símbolo antiempañante (N), aunque la tarifa dice «Antiempañante»."
+ },
+ "WSB11522010": {
+  "descripcion_tarifa": "SAFE Nylon negro CP. Policarbonato Antirrayado Antiempañante incoloro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SAFE_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "33 gr aprox (lente PC)",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "SAFE_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Protección lateral y superior; admite suplemento abatible para soldadura y fundición; disponible con lente graduada",
+    "f": "SAFE_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha, marcado EN166; no indica categoría EPI. El marcado del ocular no lleva símbolo antiempañante (N), aunque la tarifa dice «Antiempañante»."
+ },
+ "WSB13952000": {
+  "descripcion_tarifa": "GAFA SEY II T-M Policarbonato",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SEY_II_ES_rev_04_2025",
+   "SEY_II_ES_04_2025"
+  ],
+  "normas": [
+   {
+    "v": "EN 166:2001",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "M",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida/acetato",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex®",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "31.5 g aprox (PC talla M)",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral de rejilla; patilla con alma metálica ajustable a mano sin calentar; forma panorámica; disponible con lente graduada",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha Rev. 04-2025 pero sigue en EN 166:2001 (no EN ISO 16321). La versión SEY_II_ES_04_2025 no trae el peso; se usa la _rev."
+ },
+ "WSB12954000": {
+  "descripcion_tarifa": "GAFA SEY II T-M Trivex",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SEY_II_ES_rev_04_2025",
+   "SEY_II_ES_04_2025"
+  ],
+  "normas": [
+   {
+    "v": "EN 166:2001",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "M",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida/acetato",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex®",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "30.5 g aprox (Trivex talla M)",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral de rejilla; patilla con alma metálica ajustable a mano sin calentar; forma panorámica; disponible con lente graduada",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "OJO P/N: la ficha da WSB13954000 para SEY II M Trivex; la tarifa dice WSB12954000. Mismo modelo/talla/lente: probable errata de tarifa, confirmar. Ficha en EN 166:2001."
+ },
+ "WSB13962000": {
+  "descripcion_tarifa": "GAFA SEY II T-S Policarbonato",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SEY_II_ES_rev_04_2025",
+   "SEY_II_ES_04_2025"
+  ],
+  "normas": [
+   {
+    "v": "EN 166:2001",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "P",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida/acetato",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex®",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "31 g aprox (PC talla P)",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral de rejilla; patilla con alma metálica ajustable a mano sin calentar; forma panorámica; disponible con lente graduada",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha Rev. 04-2025 pero sigue en EN 166:2001 (no EN ISO 16321)."
+ },
+ "WSB12964000": {
+  "descripcion_tarifa": "GAFA SEY II T-S Trivex",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SEY_II_ES_rev_04_2025",
+   "SEY_II_ES_04_2025"
+  ],
+  "normas": [
+   {
+    "v": "EN 166:2001",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS EN166 F CE",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "Ocular: PS 1 F CE",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "P",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: poliamida/acetato",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato y Trivex®",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "30 g aprox (Trivex talla P)",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría II según Reglamento (UE) 2016/425",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "F: resistente a impactos de baja energía (bola 6 mm, 0,86 g a 45 m/s)",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "1: calidad óptica",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   },
+   {
+    "v": "Protección lateral de rejilla; patilla con alma metálica ajustable a mano sin calentar; forma panorámica; disponible con lente graduada",
+    "f": "SEY_II_ES_rev_04_2025",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "OJO P/N: la ficha da WSB13964000 para SEY II P Trivex; la tarifa dice WSB12964000. Mismo modelo/talla/lente: probable errata de tarifa, confirmar. Ficha en EN 166:2001."
+ },
+ "ESB7010SDT": {
+  "descripcion_tarifa": "I-FORCE Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB7020SDT": {
+  "descripcion_tarifa": "I-FORCE Negro. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB7030SDT": {
+  "descripcion_tarifa": "I-FORCE Negro. Ambar AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB7010SDNT": {
+  "descripcion_tarifa": "I-FORCE SLIM Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB7020SDNT": {
+  "descripcion_tarifa": "I-FORCE SLIM Negro. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGB6410SDT": {
+  "descripcion_tarifa": "V2G Plus. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGB6420SDT": {
+  "descripcion_tarifa": "V2G Plus. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "RX6400": {
+  "descripcion_tarifa": "V2G Plus Rx Injerto. Blank",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "RX1800": {
+  "descripcion_tarifa": "V2G Rx Injerto Plateado. Transparente Blank Lens",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGB1810ST": {
+  "descripcion_tarifa": "V2G Negro Correa/ Patillas. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGB1820ST": {
+  "descripcion_tarifa": "V2G Negro Correa/ Patillas. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB7110ST": {
+  "descripcion_tarifa": "PMXSLIM Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB7120ST": {
+  "descripcion_tarifa": "PMXSLIM Negro. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB7138S": {
+  "descripcion_tarifa": "PMXSLIM Negro. Bronce protector solar",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES2510S": {
+  "descripcion_tarifa": "ZTEK Transparente. Transparente",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Ztek_Mini_Readers_F_SIBOL_ESP_1"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 2C - 1.2 P 1 F CE",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Patillas: CE P EN166 F",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Lente: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Patillas: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Puntas de patillas: PVC",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Bisagra: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Tornillo: acero inoxidable",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Pieza nasal: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Protecciones laterales: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "21 gr",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Ficha indica «ANSI CE CSA» (sin número de norma)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "F: impacto de baja energía (6 mm, 0,86 g a 45 m/s)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "1: alta calidad óptica",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "ES2510ST": {
+  "descripcion_tarifa": "ZTEK Transparente AF. Transparente AF",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Ztek_Mini_Readers_F_SIBOL_ESP_1"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 2C - 1.2 P 1 F N CE",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Patillas: CE P EN166 F",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Lente: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Patillas: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Puntas de patillas: PVC",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Bisagra: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Tornillo: acero inoxidable",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Pieza nasal: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Protecciones laterales: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "21 gr",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Ficha indica «ANSI CE CSA» (sin número de norma)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "F: impacto de baja energía (6 mm, 0,86 g a 45 m/s)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "1: alta calidad óptica",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "N: filtro con antivaho (lente Transparente H2X AF)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "ES2520ST": {
+  "descripcion_tarifa": "ZTEK GRIS AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha Ztek solo trae ES2520S (gris, sin AF: «5 - 2.5 P 1 F CE»); la versión AF ES2520ST no figura."
+ },
+ "ES2510SN": {
+  "descripcion_tarifa": "ZTEK MINI Transparente. Transparente",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Ztek_Mini_Readers_F_SIBOL_ESP_1"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 2C - 1.2 P 1 F CE",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Patillas: CE P EN166 S H",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Mini: diseño para caras más finas (H: cabeza pequeña)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Lente: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Patillas: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Puntas de patillas: PVC",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Bisagra: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Tornillo: acero inoxidable",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Pieza nasal: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Protecciones laterales: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "20 gr",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Ficha indica «ANSI CE CSA» (sin número de norma)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "F: impacto de baja energía (6 mm, 0,86 g a 45 m/s)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "1: alta calidad óptica",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "S: impacto extra fuerte (marcado de patillas)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "H: tamaño de cabeza pequeño (marcado de patillas)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "ES2520SN": {
+  "descripcion_tarifa": "ZTEK MINI Gris. Gris",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Ztek_Mini_Readers_F_SIBOL_ESP_1"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 5 - 2.5 P 1 F CE",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Patillas: CE P EN166 S H",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Mini: diseño para caras más finas (H: cabeza pequeña)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Lente: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Patillas: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Puntas de patillas: PVC",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Bisagra: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Tornillo: acero inoxidable",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Pieza nasal: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Protecciones laterales: policarbonato",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "20 gr",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Ficha indica «ANSI CE CSA» (sin número de norma)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "F: impacto de baja energía (6 mm, 0,86 g a 45 m/s)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "1: alta calidad óptica",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "S: impacto extra fuerte (marcado de patillas)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "H: tamaño de cabeza pequeño (marcado de patillas)",
+    "f": "Ztek_Mini_Readers_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "En la tabla de marcados la ficha escribe «SE2520SN» (errata por ES2520SN)."
+ },
+ "ESB4950STP": {
+  "descripcion_tarifa": "ONIX PLUS Negro.Transparente IR5 AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGG9910TM": {
+  "descripcion_tarifa": "CAPPTURE Pro Goggle. Transparente H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGG9920TM": {
+  "descripcion_tarifa": "CAPPTURE Pro Goggle .Gris H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES9910STMRG": {
+  "descripcion_tarifa": "CAPPTURE c/ junta de goma Transparente. Transparente H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES9910ST": {
+  "descripcion_tarifa": "CAPPTURE Transparente . Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGB9410STM": {
+  "descripcion_tarifa": "ISOTOPE Negro. Transparente H2MAX",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB1810ST": {
+  "descripcion_tarifa": "VENTURE II Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB1820ST": {
+  "descripcion_tarifa": "VENTURE II Negro. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB5710DT": {
+  "descripcion_tarifa": "VENTURE 3 Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB5720DT": {
+  "descripcion_tarifa": "VENTURE 3 Negro. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGB10010TM": {
+  "descripcion_tarifa": "TORSER Negro. Transparente H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESBB5010DT": {
+  "descripcion_tarifa": "HIGHLANDER Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESBB5020DT": {
+  "descripcion_tarifa": "HIGHLANDER Negro. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESBG5080DT": {
+  "descripcion_tarifa": "HIGHLANDER PLUS Negro. I/O AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESBG10610DT": {
+  "descripcion_tarifa": "CROSSOVER Negro. Transparente H2X",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESBG10620DT": {
+  "descripcion_tarifa": "CROSSOVER Negro. Gris H2X",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESGL10610DT": {
+  "descripcion_tarifa": "CROSSOVER Gris/Lima. Transparente H2X",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESGL10210STMFP": {
+  "descripcion_tarifa": "FYXATE FOAM PADDED Gris/Lima. Transparente H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESGL10210ST": {
+  "descripcion_tarifa": "FYXATE Gris/Lima. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESGL10220ST": {
+  "descripcion_tarifa": "FYXATE Gris/Lima. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB9310ST": {
+  "descripcion_tarifa": "PROXIMITY Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB9310STM": {
+  "descripcion_tarifa": "PROXIMITY Negro. Transparente H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB9380ST": {
+  "descripcion_tarifa": "PROXIMITY Negro. Indoor/Outdoor AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB5621D": {
+  "descripcion_tarifa": "GOLIATH Negro. Polarizado",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB10420D": {
+  "descripcion_tarifa": "VELAR Negro. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB10465D": {
+  "descripcion_tarifa": "VELAR Negro. Ice Azul Espejizado",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESBRF10445D": {
+  "descripcion_tarifa": "VELAR Negro. Ice Naranja Espejizado",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB2810ST": {
+  "descripcion_tarifa": "RENDEZVOUS Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB2820S": {
+  "descripcion_tarifa": "RENDEZVOUS Negro. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB2840S": {
+  "descripcion_tarifa": "RENDEZVOUS Negro. Naranja",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESGL10110D": {
+  "descripcion_tarifa": "SITECORE Gris/Lima. Transparente",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Sitecore_F_SIBOL_ES"
+  ],
+  "normas": [
+   {
+    "v": "ANSI Z87.1+",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 166",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "CSA Z94.3",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 2 C - 1.2 P 1 F CE",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Patillas: CE P EN166 F",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Lentes: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Montura: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Puente nasal: caucho termoplástico (TPR)",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Trinquete: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Anclaje: nailon",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Patilla: nailon",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Tornillo: acero inoxidable",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "24,4 g",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Certificación independiente SEI",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "99 % de protección frente a radiación UV",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "Puente nasal de goma integrado; patillas pivotantes, ajustables en 3 longitudes y con ventilación",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha dice que solo «algunas opciones» cumplen EN 166 y CSA Z94.3 (no detalla cuáles); el marcado CE P EN166 F sí figura para esta referencia."
+ },
+ "ESGL10110DTM": {
+  "descripcion_tarifa": "SITECORE Gris/Lima. Transparente H2MAX AF",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Sitecore_F_SIBOL_ES"
+  ],
+  "normas": [
+   {
+    "v": "ANSI Z87.1+",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 166",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "CSA Z94.3",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 2 C - 1.2 P 1 F K N CE",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Patillas: CE P EN166 F",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Lentes: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Montura: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Puente nasal: caucho termoplástico (TPR)",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Trinquete: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Anclaje: nailon",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Patilla: nailon",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Tornillo: acero inoxidable",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "24,4 g",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Certificación independiente SEI",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "99 % de protección frente a radiación UV",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "Puente nasal de goma integrado; patillas pivotantes, ajustables en 3 longitudes y con ventilación",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "K: resistencia a daños superficiales por partículas finas; N: antivaho",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha dice que solo «algunas opciones» cumplen EN 166 y CSA Z94.3 (no detalla cuáles); el marcado CE P EN166 F sí figura para esta referencia."
+ },
+ "ESGL10120DTM": {
+  "descripcion_tarifa": "SITECORE Gris/Lima. Gris H2MAX AF",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Sitecore_F_SIBOL_ES"
+  ],
+  "normas": [
+   {
+    "v": "ANSI Z87.1+",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 166",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "CSA Z94.3",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 5 -2.5 P 1 F K N CE",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Patillas: CE P EN166 F",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Lentes: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Montura: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Puente nasal: caucho termoplástico (TPR)",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Trinquete: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Anclaje: nailon",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Patilla: nailon",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Tornillo: acero inoxidable",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "24,4 g",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Certificación independiente SEI",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "99 % de protección frente a radiación UV",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "Puente nasal de goma integrado; patillas pivotantes, ajustables en 3 longitudes y con ventilación",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "K: resistencia a daños superficiales por partículas finas; N: antivaho",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha dice que solo «algunas opciones» cumplen EN 166 y CSA Z94.3 (no detalla cuáles); el marcado CE P EN166 F sí figura para esta referencia."
+ },
+ "ESGL10180D": {
+  "descripcion_tarifa": "SITECORE Gris/Lima. Indoor/Outdoor",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Sitecore_F_SIBOL_ES"
+  ],
+  "normas": [
+   {
+    "v": "ANSI Z87.1+",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 166",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "CSA Z94.3",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 5 -1.7 P 1 F CE",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Patillas: CE P EN166 F",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Lentes: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Montura: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Puente nasal: caucho termoplástico (TPR)",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Trinquete: policarbonato",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Anclaje: nailon",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Patilla: nailon",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   },
+   {
+    "v": "Tornillo: acero inoxidable",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "24,4 g",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Certificación independiente SEI",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "99 % de protección frente a radiación UV",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   },
+   {
+    "v": "Puente nasal de goma integrado; patillas pivotantes, ajustables en 3 longitudes y con ventilación",
+    "f": "Sitecore_F_SIBOL_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha dice que solo «algunas opciones» cumplen EN 166 y CSA Z94.3 (no detalla cuáles); el marcado CE P EN166 F sí figura para esta referencia."
+ },
+ "ESB3310E": {
+  "descripcion_tarifa": "ZONE II Negro. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB3320E": {
+  "descripcion_tarifa": "ZONE II Negro. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB3345E": {
+  "descripcion_tarifa": "ZONE I Inegro. Naranja",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB3375E": {
+  "descripcion_tarifa": "ZONE II Negro. Azul Espejizado",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8610D": {
+  "descripcion_tarifa": "EVER-LITE Negro. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8610DT": {
+  "descripcion_tarifa": "EVER-LITE Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8610DTM": {
+  "descripcion_tarifa": "EVER-LITE Negro. Transparente H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8620D": {
+  "descripcion_tarifa": "EVER-LITE Negro. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8620DT": {
+  "descripcion_tarifa": "EVER-LITE Negro. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8620DTM": {
+  "descripcion_tarifa": "EVER-LITE Negro. Gris H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8624D": {
+  "descripcion_tarifa": "EVER-LITE Negro. Fotocromático",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8630D": {
+  "descripcion_tarifa": "EVER-LITE Negro. Ambar",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8680D": {
+  "descripcion_tarifa": "EVER-LITE Negro. Indoor/Outdoor",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB8680DT": {
+  "descripcion_tarifa": "EVER-LITE Negro. Indoor/Outdoor AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES5810S": {
+  "descripcion_tarifa": "ITEK Transparente. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES5810ST": {
+  "descripcion_tarifa": "ITEK Transparente AF. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES5820ST": {
+  "descripcion_tarifa": "ITEK Gris AF.",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES5830S": {
+  "descripcion_tarifa": "ITEK Ambar. Ambar",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES10910S": {
+  "descripcion_tarifa": "LEGACY. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES10910STM": {
+  "descripcion_tarifa": "LEGACY. Transparente H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES10920S": {
+  "descripcion_tarifa": "LEGACY. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES10920STM": {
+  "descripcion_tarifa": "LEGACY. Gris H2MAX AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES10960SF": {
+  "descripcion_tarifa": "LEGACY. IR3",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES10950SF": {
+  "descripcion_tarifa": "LEGACY. IR5",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES9710S": {
+  "descripcion_tarifa": "NESHOBA. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES9710ST": {
+  "descripcion_tarifa": "NESHOBA. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES9720S": {
+  "descripcion_tarifa": "NESHOBA. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES9720ST": {
+  "descripcion_tarifa": "NESHOBA. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB9510S": {
+  "descripcion_tarifa": "TRULOCK Negro. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB9510ST": {
+  "descripcion_tarifa": "TRULOCK Negro. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB9520S": {
+  "descripcion_tarifa": "TRULOCK Negro. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES4110S": {
+  "descripcion_tarifa": "INTRUDER Transparente. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES4110ST": {
+  "descripcion_tarifa": "INTRUDER Transparente. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES4120S": {
+  "descripcion_tarifa": "INTRUDER Gris. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES4120ST": {
+  "descripcion_tarifa": "INTRUDER Gris. Gris AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES4130S": {
+  "descripcion_tarifa": "INTRUDER Ambar. Ambar",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES3210S": {
+  "descripcion_tarifa": "ALAIR Transparente. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES3210ST": {
+  "descripcion_tarifa": "ALAIR Transparente. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES3220S": {
+  "descripcion_tarifa": "ALAIR Gris. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES3230S": {
+  "descripcion_tarifa": "ALAIR Ambar. Ambar",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESN410S": {
+  "descripcion_tarifa": "INTEGRA Azul.Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB410S": {
+  "descripcion_tarifa": "INTEGRA Negro. Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ESB420S": {
+  "descripcion_tarifa": "INTEGRA Negro. Gris",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ES510S": {
+  "descripcion_tarifa": "SOLO Transparente.",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "WSB12102107": {
+  "descripcion_tarifa": "BOGA Policarbonato KN incoloro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "BOGA_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "BOGA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN170",
+    "f": "BOGA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Montura: PS 166 3 4 BT CE",
+    "f": "BOGA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Ocular: 2C-1.2 PS 1 BT KN CE",
+    "f": "BOGA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "BOGA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Montura: PVC-nylon-policarbonato",
+    "f": "BOGA_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato",
+    "f": "BOGA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "100 gr",
+    "f": "BOGA_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "3: gotas y salpicaduras de líquidos; 4: partículas de polvo gruesas; BT: impactos de media energía (120 m/s) a temperaturas extremas",
+    "f": "BOGA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "K: deterioro superficial por partículas finas; N: antiempañamiento",
+    "f": "BOGA_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Utilizable sobre gafas graduadas y con mascarillas; ventilación directa que no deja pasar el polvo",
+    "f": "BOGA_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha; no indica categoría EPI."
+ },
+ "EGG504TSHIELD": {
+  "descripcion_tarifa": "CAPSTONE + SHIELD (Pantalla) . Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "ECAPSHIELD": {
+  "descripcion_tarifa": "SHIELD ( Pantalla ) y Correa",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "VPACK6": {
+  "descripcion_tarifa": "6 x Viseras desprendibles desechables Transparente",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EG604T2": {
+  "descripcion_tarifa": "CAPSTONE Gris. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EGG504T": {
+  "descripcion_tarifa": "CAPSTONE Gris. Transparente AF",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "EG704T": {
+  "descripcion_tarifa": "GOGGLE- salpicaduras de productos químicos Gris. Transparente AF",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "EG704T_F_SIBOL_ESP_1"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Lentes: 2C - 1.2 P 1 BT CE",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Montura: P EN166 3 BT CE",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Montura: PVC",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Lentes: policarbonato (curvatura base 6)",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Conector: nailon",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Correa elástica",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "35 g",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Lentes antirrayaduras con 99 % de protección UVA/B/C",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Ventilación directa; correa elástica ajustable",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "3: protección frente a gotas de líquido; BT: impactos de energía media a temperaturas extremas",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   },
+   {
+    "v": "Descripción «Transparente, antivaho»",
+    "f": "EG704T_F_SIBOL_ESP_1",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha llama a la lente «antivaho» pero el marcado de lente no lleva N. La tarifa dice «salpicaduras de productos químicos»: la ficha solo declara 3 (gotas de líquido)."
+ },
+ "EG205": {
+  "descripcion_tarifa": "GOGGLE- salpicaduras de productos químicos",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "WSB10000647": {
+  "descripcion_tarifa": "Cordón sujeta gafas negro",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio sin ficha técnica."
+ },
+ "WSB10000621": {
+  "descripcion_tarifa": "Funda limpiadora de gafas",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio sin ficha técnica."
+ },
+ "WSB10000617": {
+  "descripcion_tarifa": "Funda rígida de transporte",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Accesorio sin ficha técnica."
+ },
+ "EVGSB88KIT": {
+  "descripcion_tarifa": "VENTURE Gear Drop Zone Negro",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Pyramex: no hay ficha técnica guardada; el catálogo-tarifa 2026 solo lista código y embalaje."
+ },
+ "WSB10000214": {
+  "descripcion_tarifa": "ADAPTADOR a cabeza TUCAN 2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "TUCAN_2_HOLDER_SBL_esp",
+   "WSB10000188_TUCAN_2_HOLDER_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 1731:2006",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN166/EN169/EN170/EN171 según marcado (visores)",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "PS EN 166 3 BT CE/ PS EN 166 389 AT CE/PS EN 1731:2006 F",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "ABS/PP/PS",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "180 gr",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Sistema abatible y ajuste en altura; banda antisudor; sujeción ROTOR",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Visores compatibles: WSB10000194, 198, 199, 200, 204, 232, 227 (y oro DIN 4 WSB10000188)",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Adaptador a cabeza (atalaje); el marcado de la tabla agrupa varias combinaciones con visores."
+ },
+ "WSB10000194": {
+  "descripcion_tarifa": "VISOR Policarbonato incoloro. 200mm",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "TUCAN_2_HOLDER_SBL_esp",
+   "SCREEN_HOLDER_SBL_esp",
+   "ALUM_UNIVERSAL_HOLDER_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN170",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "PS 2 BT CE (ficha Tucan 2)",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "PS 1 BT CE (ficha Screen Holder)",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "PS 1 BT CE (ficha Universal Holder)",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "390x205 mm",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "390x205 mm",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "390x205 mm",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Policarbonato incoloro",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "98 gr",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "98 gr",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "98 gr",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Para trabajos con riesgo de pequeñas salpicaduras a la cara o el cuello; BT: impactos a 120 m/s a temperaturas extremas",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Compatible con adaptador a cabeza Tucan 2, adaptador a casco Screen Holder y Universal Holder",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Contradicción en el marcado: Tucan 2 pone «PS 2 BT CE» (calidad óptica 2); Screen Holder y Universal Holder ponen «PS 1 BT CE». La tarifa dice 200 mm; la ficha da 390x205 mm."
+ },
+ "WSB10000198": {
+  "descripcion_tarifa": "VISOR Acetato incoloro. 200mm",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "TUCAN_2_HOLDER_SBL_esp",
+   "SCREEN_HOLDER_SBL_esp",
+   "ALUM_UNIVERSAL_HOLDER_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN170",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "PS 1 FT CE (ficha Tucan 2)",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "PS 1 FT CE (ficha Screen Holder)",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "PS 1 FT CE (ficha Universal Holder)",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "390x205 mm",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "390x205 mm",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "390x205 mm",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Acetato incoloro",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "111 gr",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "111 gr",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "111 gr",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Para trabajos con riesgo de pequeñas salpicaduras a la cara o el cuello; FT: impactos a 45 m/s a temperaturas extremas",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Compatible con Tucan 2, Screen Holder y Universal Holder",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La tarifa dice 200 mm; la ficha da 390x205 mm. Las fichas describen FT como «alta energía (45 m/s)» (en EN 166 F es baja energía)."
+ },
+ "WSB10000204": {
+  "descripcion_tarifa": "VISOR Policarbonato incoloro rígido. Arco eléctrico",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "TUCAN_2_HOLDER_SBL_esp",
+   "SCREEN_HOLDER_SBL_esp",
+   "ALUM_UNIVERSAL_HOLDER_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN170",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "2C-1,2 PS 1 AT 89 CE (ficha Tucan 2)",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "2C-1,2 PS 1 AT 89 CE (ficha Screen Holder)",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "2C-1,2 PS 2 AT 9 CE (ficha Universal Holder)",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "400x200 mm",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "400x200 mm",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "400x200 mm",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Policarbonato rígido incoloro",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "185 gr",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "185 gr",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "185 gr",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "8: protección contra arco eléctrico; 9: salpicaduras de metal fundido y sólidos calientes; AT: impactos a 190 m/s a temperaturas extremas",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Compatible con Tucan 2, Screen Holder y Universal Holder",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Contradicción: Tucan 2 y Screen Holder marcan «2C-1,2 PS 1 AT 89 CE» (con 8 = arco eléctrico); la ficha Universal Holder pone «2C-1,2 PS 2 AT 9 CE» (sin 8)."
+ },
+ "WSB10000232": {
+  "descripcion_tarifa": "VISOR Policarbonato oro DIN 5 hornos",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "TUCAN_2_HOLDER_SBL_esp",
+   "SCREEN_HOLDER_SBL_esp",
+   "ALUM_UNIVERSAL_HOLDER_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN170",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "4-5 UHL 1 B 9 CE (ficha Tucan 2)",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "4-5 UHL 1 B 9 CE (ficha Screen Holder)",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "4-5 UHL 1 B 9 CE (ficha Universal Holder)",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "390x205 mm",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "390x205 mm",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "390x205 mm",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Policarbonato oro DIN 5",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "100 gr",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "100 gr",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "100 gr",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "4-5: protección contra infrarrojos grado 5; 9: salpicaduras de metal fundido y sólidos calientes; B: impactos a 120 m/s",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Compatible con Tucan 2, Screen Holder y Universal Holder",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Fabricante marcado UHL (Uhlen), no PS. Sin T: no declarado para impactos a temperaturas extremas."
+ },
+ "WSB10000227": {
+  "descripcion_tarifa": "VISOR Policarbonato soldadura T5",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "TUCAN_2_HOLDER_SBL_esp",
+   "SCREEN_HOLDER_SBL_esp",
+   "ALUM_UNIVERSAL_HOLDER_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN166",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN169",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN170",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN171",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "5 PS 2 AT 9 CE (ficha Tucan 2)",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "5 PS 2 AT 9 CE (ficha Screen Holder)",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "5 PS 2 AT 9 CE (ficha Universal Holder)",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "400x200 mm",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "400x200 mm",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "400x200 mm",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Policarbonato verde soldadura DIN 5",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "180 gr",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "180 gr",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "180 gr",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "5: sombra de soldadura DIN 5; 2: calidad óptica 2; 9: salpicaduras de metal fundido; AT: impactos a 190 m/s a temperaturas extremas",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Compatible con Tucan 2, Screen Holder y Universal Holder",
+    "f": "TUCAN_2_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Marcado del ocular sin norma de soldadura explícita; las fichas solo dicen «EN166/EN169/EN170/EN171 según marcado»."
+ },
+ "WSB10000203": {
+  "descripcion_tarifa": "ADAPTADOR a casco Screen Holder",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SCREEN_HOLDER_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 1731:2006",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "PS EN 166 3 BT CE/ PS EN 166 389 AT CE/PS EN 1731:2006 F",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "ABS",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "85 gr",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Anclaje robusto de ranura universal, válido para gran variedad de cascos",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Sistema abatible",
+    "f": "SCREEN_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "WSB10000230": {
+  "descripcion_tarifa": "ADAPTADOR a casco universal de aluminio",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ALUM_UNIVERSAL_HOLDER_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "PS EN 166 39 AT CE",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Aluminio, nylon y PVC",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "125 gr",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Se adapta a gran variedad de cascos del mercado",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Sistema abatible",
+    "f": "ALUM_UNIVERSAL_HOLDER_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "WSB10000210": {
+  "descripcion_tarifa": "ADAPTADOR Universal Aluminio 28772 a casco 3772",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+   "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+   "WSB10000158"
+  ],
+  "normas": [
+   {
+    "v": "EN166/ EN171 según marcado",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "UHL 166 BT CE (ficha visor oro)",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "UHL 166 BT 9 CE (ficha visor mixto)",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Aluminium visor carrier: UHL 166 BT CE",
+    "f": "WSB10000158",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Aluminio",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "135 gr",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "130 gr",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Adaptador universal de aluminio 28772 a casco 3772; sistema abatible",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Encaja en todos los cascos estándar; se desliza en el ala del casco y se fija con muelle tensor",
+    "f": "WSB10000158",
+    "p": 2
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Visores compatibles: WSB10000158 (oro DIN 5) y WSB10000238 (mixto)",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Fabricante del adaptador: Rudolf Uhlen (marca UHL). Contradicción entre fichas: marcado «UHL 166 BT CE» y 135 g vs «UHL 166 BT 9 CE» y 130 g."
+ },
+ "WSB10000158": {
+  "descripcion_tarifa": "VISOR Policarbonato oro. DIN 5 horno a casco 3772",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+   "WSB10000158"
+  ],
+  "normas": [
+   {
+    "v": "EN166/ EN171 según marcado",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "EN 166",
+    "f": "WSB10000158",
+    "p": 1
+   },
+   {
+    "v": "EN 167",
+    "f": "WSB10000158",
+    "p": 1
+   },
+   {
+    "v": "EN 168",
+    "f": "WSB10000158",
+    "p": 1
+   },
+   {
+    "v": "EN 171",
+    "f": "WSB10000158",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "4-5 UHL 1 BT 9 CE 0196",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "4-5 UHL 1 BT 9 CE 0196",
+    "f": "WSB10000158",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "500 X 250 X 1 mm",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Policarbonato con recubrimiento de oro (Au 99,99 %) protegido por capa dura; ojales de hierro niquelado",
+    "f": "WSB10000158",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "100 gr",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "135 g",
+    "f": "WSB10000158",
+    "p": 1
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Se monta en adaptador universal de aluminio 28772 (WSB10000210) a casco 3772",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Organismo notificado DIN CERTCO nº 0196",
+    "f": "WSB10000158",
+    "p": 3
+   },
+   {
+    "v": "Certificado CE (EU-Baumusterprüfbescheinigung) C1844UHL/R6, válido 2018-12-14 a 2022-09-13",
+    "f": "WSB10000158",
+    "p": 3
+   },
+   {
+    "v": "Módulo B + módulo C2 (DIN CERTCO 0196); Reglamento (UE) 2016/425",
+    "f": "WSB10000158",
+    "p": 6
+   }
+  ],
+  "otros": [
+   {
+    "v": "Temperatura: aprox. -50 °C a +135 °C",
+    "f": "WSB10000158",
+    "p": 1
+   },
+   {
+    "v": "Refleja hasta el 94 % del calor radiante (IR 4-5)",
+    "f": "WSB10000158",
+    "p": 1
+   },
+   {
+    "v": "Para calor radiante en siderurgia y fundición, con riesgo de pequeñas salpicaduras",
+    "f": "ADAPTADOR_2772_VISOR_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Sustituir componentes termoplásticos como máximo a los 3 años",
+    "f": "WSB10000158",
+    "p": 2
+   }
+  ],
+  "no_consta": [],
+  "aviso": "El certificado CE adjunto (C1844UHL/R6) caducó el 2022-09-13: pedir el vigente. Peso contradictorio (100 g ficha SIBOL vs 135 g ficha Uhlen). La ficha Uhlen (en inglés/alemán) describe el artículo GFKVI001-6 «green» con oro."
+ },
+ "WSB10000238": {
+  "descripcion_tarifa": "VISOR Mixto Incoloro+ Oro/ Verde",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+   "WSB10000238_VISOR_MIXTO_ORO_VERDE_SBL_ENG"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 16321-1:2022",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Visor incoloro: 16321 UHL UL 1,2 ET HM 9 CE",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Visor oro/DIN 5: 16321 UHL R5 ET HM 9 CE",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "500 X 250 X 1 mm",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Policarbonato incoloro + oro (exterior) con filtro verde DIN 5 (interior)",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "202 gr",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Se monta en adaptador universal de aluminio 28772 (WSB10000210) a casco 3772",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "UL 1,2: protección UV y detección de luz de señal; R5: protección IR grado 5",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "ET: impactos de alta velocidad a temperaturas extremas; HM: alto impacto de masa; 9: metal fundido y sólidos calientes",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Para calor radiante en siderurgia y fundición",
+    "f": "ADAPTADOR_2772_VISOR_INC_ORO_DIN_5_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ }
+}

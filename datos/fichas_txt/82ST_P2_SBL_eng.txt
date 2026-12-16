@@ -1,0 +1,92 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ENG/987 FILTERS/82ST P2_SBL_eng.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   FILTER
+   Model: 82 ST P2 R
+   Cod.: WSB14052006
+
+Filter against dust, fumes and mists.
+The filter must be used in conjunction with the RESPIRATOR II half mask.
+
+
+
+
+TECHNICAL INFORMATION
+Respiratory resistance
+
+   Filter type       Class                                   Maximum resistance allowed (mbar)
+                                                     15 l/min                                  947, l/min
+                                       Max Standard             Measure            Max Standard              Measure
+       P               2                     0,7                  < 0,7                  2,4                   < 2,4
+
+
+Maximum filter penetration
+ Classification                                    Maximum penetration of test aerosols
+                           Test with NaCl 47,5 l / min (%)                   Test with paraffin oil 47,5 l / min (%)
+       P2            Max Standard                   Measure               Max Standard                   Measure
+                             6                         <6                      6                            <6
+
+
+
+Limitations of use
+Do not use in environments with oxygen concentrations below 19.5%. The selection of the filter must be done considering the type of
+contaminant, the capacity of the filter, the leakage of the mask allowed by standard, TLV or TWA and the concentration in the workplace.
+The filter is marked R, which indicates that it can be used for more than one work shift.
+
+Classification
+Filter in accordance with the provisions of Regulation (EU) 2016/425.
+Class P2 R filter for protection against particle penetration according to EN 143: 2000 + A1: 2006.
+Identifying label colour: white.
+
+
+
+
+www.spasciani.com                                                                                                                  1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    FILTER
+    Model: 82 ST P2 R
+    Cod.: WSB14052006
+
+Marking
+
+
+
+
+Material
+Body: Filter material
+Case: ABS
+
+Storage
+Store at a temperature between -5ºC y +35ºC with a maximum relative humidity of 75%.
+
+Weight
+40 g aprox
+
+Dimensions / Packaging
+Each filter is supplied with individual packaging in a box of 10 units
+
+EXPIRATION
+The filter properly preserved in its original packaging has an expiration date of 10 years from the date of production. This date is indicated
+on the filter label and its packaging.
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI SpA does not take any responsability for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics
+of its products at any time and without any notice.
+
+www.spasciani.com                                                                                                                                                  2/2

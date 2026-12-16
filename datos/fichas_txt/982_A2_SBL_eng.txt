@@ -1,0 +1,92 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ENG/982 FILTERS/982 A2_SBL_eng.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   FILTER
+   Model: 982 A2
+   Cod.: WSB14054001
+
+Filter for organic vapors with boiling point above 65ºC and solvents, with
+unified thread EN 148-1.
+The filter is suitable for the RESPIRATOR DIN half mask and for full face
+masks with universal thread in 148-1.
+
+
+
+
+TECHNICAL INFORMATION
+Gas Protection
+
+ Type of filter      Class         Test gas       Concentration          Test flow    Break concen-            Duration
+                                                                                         tration                (min)
+                                                                           l/min                      Min standard        Test
+       A              2             C6H12             5000                  30              10            35              > 35
+
+
+
+
+Respiratory resistance
+ Type of filter     Class                                Maximum Resistance Allowed (mbar)
+                                       30 l/min               30 l/min                 95 l/min           95 l/min
+       A              2              Max standard                 Test               Max standard           Test
+                                            1,4                   <1,4                   5,6               <5,6
+
+
+Limitations of use
+Do not use in environments with oxygen concentrations below 19.5%. The selection of the filter must be carried out considering the
+type of contaminant, the capacity of the filter, the leakage of the mask allowed by standard, TLV or TWA and the concentration in the
+workplace.
+
+Classification
+Filter in accordance with the provisions of Regulation (EU) 2016/425. Class 2 filter for gas protection according to EN 14387: 2008.
+Identification coloration of the label: brown.
+
+
+
+
+www.spasciani.com                                                                                                                1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    FILTER
+    Model: 982 A2
+    Cod.: WSB14054001
+
+Marking
+
+
+Material
+Body: Activated carbon interior.
+Case: ABS
+
+Storage
+Store at a temperature between -5ºC and + 35ºC with a maximum relative humidity of 75%.
+
+Weight
+215 g aprox
+
+Dimensions / Packaging
+Each filter is supplied with individual packaging in a box of 4 units
+
+EXPIRATION
+The filter properly preserved in its original packaging has an expiration date of 6 years from the date of production. This date is indicated
+on the filter label and its packaging.
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI SpA does not take any responsability for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics
+of its products at any time and without any notice.
+
+www.spasciani.com                                                                                                                                                  2/2

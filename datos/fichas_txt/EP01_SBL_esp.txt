@@ -1,0 +1,95 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ESP/EP01_SBL_esp.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   AURICULAR
+   Modelo: EP01
+   Cod.: WSB16102016
+
+Auriculares de máximo confort con una alta atenuación. Adecuado para
+trabajos con alto nivel de exposición al ruido. Equipado con la diadema de
+PVC, confortable y resistente.
+
+Cazoletas con 2 puntos de anclaje y regulables para mayor comodidad y un
+mejor ajuste. Estructura Ultraligera
+
+
+
+
+INFORMACIÓN TÉCNICA
+
+RENDIMIENTO MODELO EP01
+Valores de atenuacion (orejeras desgastadas sobre la cabeza)
+
+      Frequencia (Hz)         125              250    500         1000       2000         4000     8000
+   Atenuaciàon Media (dB)     18,5             22,6   30,4            40,3   32,8         40,6     35,6
+  Desviacion Standard (dB)    2,6              1,5    1,7             2,2    2,7             2,7   3,6
+   Proteccion Asumida(dB)     15,9             21,1   28,7            38,1   30,1         37,9     32,0
+
+  H= 33 dB / M= 30 dB/ L=23 dB/ SNR= 32 dB
+
+RANGO DE TAMANO
+Dimensiones y ajustabilidad
+          Modelo                                      Rango de Tamano
+                                     Pequeno                Mediano                 Grande
+           O-T-H                                                                     OK
+
+
+
+Limitaciones de uso
+No altere ni modifique la orejera porque alteraría cualquier aprobación estándar y podría causar una reducción en la protección del
+usuario. Este producto puede verse afectado negativamente por ciertas sustancias químicas.
+
+
+Clasificación
+Conformes según la norma EN 352-1: 02.2003 SNR 32 dB
+
+
+
+
+www.spasciani.com                                                                                                              1/2
+
+=== página 2 ===
+BY
+
+
+
+
+     AURICULAR
+     Modelo: EP01
+     Cod.: WSB16102016
+
+Marcado
+
+
+
+
+Material
+Diadema: PVC+ALAMBRE
+Cazoletas: ABS
+Almohadillas : PVC
+
+Almacenamiento
+No establecemos condiciones especiales de almacenamiento, sino condiciones higiénicas básicas.
+Limpie y seque la atmósfera, lejos de la luz solar directa, del calor y los contaminantes.
+
+Peso
+268 gr
+
+Dimensiones / Confección
+La unidad de venta son 1 unidad por caja. Dimensiones caja 16x9.5x19cm
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestra página WEB www.spasciani.com
+
+NOTA: SPASCIANI SpA no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier momento, materiales,
+características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene caracter orientativo y puede no representar exactamente el productos descrito en el texto.
+
+ www.spasciani.com                                                                                                                                                        2/2

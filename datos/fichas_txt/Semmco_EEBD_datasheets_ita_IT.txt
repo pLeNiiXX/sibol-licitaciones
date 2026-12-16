@@ -1,0 +1,125 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/SCAPE DEVICE_IT/Semmco EEBD datasheets_ita-IT.pdf
+# Tipo: ficha
+
+=== página 1 ===
+Marine 15 EEBD/Industrial 20 EEBD
+
+
+
+
+L'EEBD Semmco è un dispositivo autonomo di breve                     Caratteristiche e Vantaggi
+durata a circuito chiuso per la somministrazione di
+                                                                     • Facile e veloce da indossare - comodo da portare indossato
+ossigeno (O2), disponibile in due versioni diverse:
+                                                                     • Meccanismo automatico di avvio rapido - fornitura istantanea
+• Semmco Marine 15 EEBD - durata di 15 minuti per                      di O2
+  applicazioni militari, marittime e offshore                        • Leggero (1,3 kg)
+• Semmco Marine 20 EEBD - durata di 20 minuti per                    • Non è richiesto un test di adattamento al viso
+  applicazioni militari, marittime e offshore
+                                                                     • Cinghia da collo facilmente regolabile
+L'EEBD Semmco utilizza il superossido di potassio (KO2) per          • Schermo facciale trasparente per una visione panoramica
+fornire ossigeno all'utente. Quando l'EEBD viene estratto            • Sacchetto respiratorio ad alta visibilità
+dalla sua custodia, una candela al clorato fornisce ossigeno         • Ideale per gli spazi ristretti - nessuna bombola ingombrante
+per il primo respiro dell'utente. Quando l'utente espira nel           da trasportare
+sacchetto, l'umidità del respiro espirato attiva il KO2che           • Il dispositivo è esente da manutenzione
+"sfrega" la CO2 e libera l'ossigeno. L'ossigeno continua a             fino a 15 anni (si consiglia l’esecuzione di
+essere generato durante l'utilizzo dell'EEBD.                          ispezioni visive).
+L'EEBD Semmco è contenuto in una custodia rigida che viene           • Indicatore visivo chiaro sulla custodia per controllare
+                                                                       l’applicabilità
+eliminata una volta in uso e l'EEBD Marine Semmco si
+inserisce nelle rastrelliere di stivaggio esistenti. La custodia è   • Imballaggio robusto ed ecologicamente sigillato, con
+caratterizzata da un indicatore esterno che mostra la validità         tracolla montata lateralmente
+del set con una semplice e rapida occhiata e di istruzioni           • Si adatta alle rastrelliere di stivaggio EEBD esistenti a bordo
+                                                                       delle navi
+illustrate per l'uso. Per le applicazioni industriali, il set può
+essere montato su una cintura utilizzando l'accessorio clip          • Clip da cintura per applicazioni industriali
+per cintura.
+
+L'EEBD Semmco deve essere rimosso una volta raggiunta
+un'area sicura.
+
+=== página 2 ===
+Informazioni tecniche EEBD                                 Dati tecnici
+ 1          Visiera facciale
+                                                                                                Cod. prodotto
+ 2          Clip nasale e boccaglio
+                                                            Marine 15 EEBD quindici             802.015.00
+ 3          Generatore di ossigeno KO2 (all'interno del     minuti con custodia
+            sacchetto)
+                                                            Industrial 20 EEBD venti minuti     802.015.01
+ 4          Dispositivo di avviamento O2 (all'interno del
+            sacchetto)                                      con custodia
+
+ 5          Valvola di sovrapressione                       Set formativo EEBD                  Su richiesta
+
+ 6          Cordino di avviamento
+ 7          Sacchetto respiratorio
+                                                            Peso con custodia (kg) ca.          2 kg
+ 8          Cinghia per il collo
+                                                            Peso senza custodia (kg) ca.        1,3 kg
+                                        1                   Dimensioni della custodia (mm)      210 x 230 x 100
+                                                            ca.
+                                                            Tempo di funzionamento              15 minuti
+                                                            secondo ISO23269-1:2008
+                                                            Tempo di funzionamento              20 minuti
+                                            2
+                                                            secondo EN13794:20
+                                                            Tempo di funzionamento a            60 minuti
+ 8                                                          riposo secondo EN13794:2002
+                                                    3
+                                                            Temperatura Gas inalato             <50o
+                                                            35L/min ISO23269-1
+                                                            Temperatura Gas inalato 35L/min     <60o
+                                                        4   EN13794
+                                                        5   Volume del sacchetto respiratorio   6 litri
+                                                            Contenuto di CO2 (gas inalato)      <3%
+ 7
+                                                            Temperatura: Conservazione          da -20 a +60°C
+                                                            Temperatura: in uso                 da -6 a +50°C
+
+                                                6
+
+
+
+
+Approvazioni:
+• Semmco Marine 15 EEBD:
+  MED Wheelmark, approvazioni CE & UKCA.
+  Testato in conformità alla direttiva marina
+  ISO23269-1:2008
+• Semmco Industrial 20 EEBD: Approvazioni CE &
+  UKCA. Testato in conformità alla direttiva
+  EN13794:2002
+
+
+FOGLIO     | Marine 15 EEBD/Industrial 20
+
+=== página 3 ===
+Conservazione e condizioni d'uso:                                Precauzioni
+Il dispositivo Semmco EEBD può essere conservato fino a          • A causa del potenziale rischio di incendio, è importante
+15 anni. È necessario rispettare le norme ufficiali in materia     evitare che sostanze infiammabili come benzina, grasso o
+di ispezione. I seguenti controlli visivi devono essere            solventi penetrino nel dispositivo prima e durante il
+eseguiti con regolarità:                                           funzionamento.
+1. Custodia non danneggiata                                      • Se il dispositivo è danneggiato, sussiste il rischio che
+2. Etichetta anti-manomissione e sigillo intatti                   sostanze infiammabili possano incendiarsi se entrano in
+3. Unità entro la data di scadenza                                 contatto con la sostanza chimica generatrice di ossigeno.
+4. Indicatore di umidità blu e NON rosa                          • Non rimuovere il dispositivo dalla custodia fino al
+                                                                   momento dell’utilizzo. Ciò potrebbe ridurre la protezione
+N.B. Se queste condizioni non sono soddisfatte, l'unità            offerta dal dispositivo.
+non deve essere utilizzata e deve essere sostituita con
+una nuova                                                        Condizioni di restituzione
+                                                                 I dispositivi Semmco EEBD possono essere restituiti per
+                                                                 smaltimento o rilavorazione a Semmco LPS Limited.
+
+                                                                 Il dispositivo Semmco EEBD contiene superossido di
+                                                                 potassio (KO2), pertanto durante il trasporto si
+                                                                 applicano le normative sui rischi di trasporto. I dispositivi
+                                                                 possono essere trasportati solo su strada, su rotaia o per
+                                                                 via aerea e devono essere restituiti in una doppia
+                                                                 custodia, sigillati e contrassegnati con etichetta di
+                                                                 pericolo appropriata.
+
+
+
+
+FOGLIO       | Marine 15 EEBD/Industrial 20

@@ -1,0 +1,88 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/GAS DETECTOR_ESP/GASPRO_FICHA.pdf
+# Tipo: ficha
+
+=== página 1 ===
+Potente
+
+=== página 2 ===
+
+
+=== página 3 ===
+3
+                  1 ppm
+
+
+
+        30 ppm    1 ppm
+
+        30 ppm    1 ppm
+
+        30 ppm    1 ppm
+
+        0,5 ppm   0,1 ppm
+
+        5 ppm     1 ppm
+        30 ppm    1 ppm
+
+
+
+
+        5 ppm     1 ppm
+
+        1 ppm     0,5 ppm
+
+
+
+3
+        0,1 ppm   0,01 ppm
+
+        50ppm     1ppm
+
+        1 ppm     0,1 ppm
+
+        0,1 ppm   0,1 ppm
+
+                  1 ppm
+
+=== página 4 ===
+Peso
+
+
+
+
+                                                           ,O
+                                                           4
+
+
+
+
+Muestreo
+           o   o   o   o
+
+
+
+
+           o   o   o   o
+
+
+
+
+                           o               o
+
+
+                                   o               o
+
+
+
+
+                               o               o
+
+
+
+
+                                       o       o
+
+
+
+
+                                                       www.crowcon.com

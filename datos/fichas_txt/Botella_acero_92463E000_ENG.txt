@@ -1,0 +1,42 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FICHAS SPASCIANI_FUERA DE WEB/Botella acero 92463E000- ENG.pdf
+# Tipo: ficha
+
+=== página 1 ===
+6 L 300 bar cylinder – P/N 924630000
+Light weight steel compressed air cylinder having a capacity of 6 litres and certified
+up to 300 bar.
+Every cylinder is provided with a non-detachable label listing all characteristic data
+of the cylinders.
+
+Technical Data:
+
+    ➢         Empty weight (without valve): approx Kg 7,20
+    ➢         External diameter: 140 mm
+    ➢         Total length (without valve): 510 mm
+    ➢         Total length (with valve): 595 mm
+    ➢         Normal service temperature: from –50 to +65 °C
+    ➢         Service pressure: 300 bar
+    ➢         Screw connection for valve to EN 144-1: cylindrical M18x1,5
+    ➢         According to PED 97/23/EC directive and CE marked
+
+
+Marking:
+
+
+
+The cylinder above described is supplied with hand wheel valve provided with
+standard screw connection 144-2 for the reducer (P/N 932200000).
+
+Other valve types are available on request: push and turn valves and valves with
+built in gauge.
+
+
+
+
+For further information please read the information notice that comes with the product and those published in the
+                                           web site : www.spasciani.com
+
+=== página 2 ===
+Note: SPASCIANI SPA takes no responsibility for possible mistakes and
+reserves the right to change at any time materials, technical characteristics or anything else without
+                                           prior notice.

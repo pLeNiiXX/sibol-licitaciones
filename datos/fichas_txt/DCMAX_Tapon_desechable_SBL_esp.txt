@@ -1,0 +1,100 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ESP/DCMAX_Tapon desechable_SBL_esp.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   TAPONES DESECHABLES
+   Modelos: DCMAX 200/ DCMAX 200 CORDON/
+   DISPENSADOR + RECARGA/ DCMAX 500
+   Cod.: WSB16101002/WSB16101012/
+   WSB16101005/WSB16101008
+
+La gama de tapones desechables DCMAX han sido diseñados para dar una
+alta atenuación de ruido exterior, así como aportar comodidad debido a su
+superficie moldeada y lisa, sin asperezas. Ofrecen una gran protección en
+todas las frecuencias. Fabricados con material hipoalergénico y con forma
+ergonómica adaptándose a todo tipo de conductos auditivos. Anatómico,
+moldeable y muy higiénico ya que no se adhieren las impurezas.
+
+
+
+
+INFORMACIÓN TÉCNICA
+
+      Frequencia (Hz)         125           250      500        1000        2000      4000      8000
+   Atenuacion Media (dB)      33,0       33,3        36,1       37,1        36,1      41,8      38,5
+  Desviacion Standard (dB)    3,7           7,6      7,4        4,7         4,8       3,6        3,9
+   Proteccion Asumida(dB)     26,3       25,7        28,7       32,4        31,3      38,2      34,6
+
+  H= 33 dB / M= 31 dB/ L=28 dB/ SNR= 34 dB
+
+  Diametro nominal del tapon: 6-12
+
+
+Limitaciones de uso
+La clasificación de ruido único (SNR) citada se basa en la atenuación del ruido continuo y estos tapones para los oídos pueden no ser
+adecuados para ser utilizados en los siguientes casos:
+- Uso en ambientes de ruido intermitente o impulsivo donde se necesita un alto nivel de atenuación.
+- Uso en el entorno que requiera atenuación adicional, especialmente en condiciones de bajas frecuencias
+
+
+Clasificación
+Cumple con los requisitos esenciales del Reglamento (UE) 2016/425 y los requisitos generales de la norma EN352-2: 2002
+
+
+
+
+www.spasciani.com                                                                                                               1/2
+
+=== página 2 ===
+BY
+
+
+
+
+     TAPONES DESECHABLES
+     Modelos: DCMAX 200/ DCMAX 200 CORDON/
+     DISPENSADOR + RECARGA/ DCMAX 500
+     Cod.: WSB16101002/WSB16101012/
+     WSB16101005/WSB16101008
+
+
+Marcado
+
+
+
+
+Material
+Tapon : Espuma poliuretano flexible
+Cordon : PVC
+
+Almacenamiento
+Los tapones para los oídos deben almacenarse en un lugar fresco y seco, protegidos del frío y la luz, almacenados de manera que estén
+protegidos contra el polvo, la grasa o los productos químicos.
+
+Peso
+1gr - Sin cordón
+2.7gr - Con cordón
+
+
+Unidad de venta y Dimensiones
+DCMAX 200 y DCMAX 200 Cordón
+La unidad de venta son 200 unidades (1 caja). Dimensiones caja 20X8.5X22cm
+DCMAX Dispensador + recarga (500 Pares)
+La unidad de venta es 1(dispensador + recarga (500 Pares). Dimensiones de la caja 34x23x34cm
+DCMAX500
+La unidad de venta es un paquete de 500 pares. Dimensiones de la bolsa 40x28x3cm
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestra página WEB www.spasciani.com
+
+NOTA: SPASCIANI SpA no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier momento, materiales,
+características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene caracter orientativo y puede no representar exactamente el productos descrito en el texto.
+
+ www.spasciani.com                                                                                                                                                        2/2

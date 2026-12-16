@@ -1,0 +1,97 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FICHAS SPASCIANI_FUERA DE WEB/2040-A1B1E1K1P3-R-2_filtro bucon.pdf
+# Tipo: ficha
+
+=== página 1 ===
+CARTUCHO
+Modelo: 2040 A1B1E1K1P3 R
+Cód. 114080000
+
+Filtro antigás con conexión especial a bayoneta para va-
+pores orgánicos con punto de ebullición superior a 65Cº y
+gases de vapores inorgánicos, alógenos y ácidos alogeni-
+dricos. El cartucho debe ser utilizado conjuntamente con
+su semimascara DUETTA y DUO o su máscara facial TR
+2002 CL.2 y TR2002 CL.3 dotadas de adaptador DUPLA.
+
+
+
+
+INFORMACION TECNICA
+Resistencia respiratoria
+a 15 l/min: 1.2 mbar
+a 47.5 l/min: 4.0 mbar
+
+Duración a gas
+Tipo    Clase Gas       Conc.                        Flujo   UR      Conc.                Duración min
+filtro 		     Test   Prueba PPM                     Prueba Prueba Rotura PPM             Mínimo		  Test
+					                                                l/min   %		                         norma
+   A      1   C6H12     1000                           15    70       10                   70		 80
+   B      1    Cl2      1000                           15    70       0.5                  20		 49
+			 H2S                 1000                           15    70       10                   25		    > 70
+                    HCN 1000                           15    70       10                   40		    > 35
+   E      1    SO2      1000                           15    70       25                   20 		    48
+   K      1   NH3       1000                           15    70       25                   50		 >70
+
+
+Prueba de filtración de partículas
+Tipo   Classe         Flusso          Aerosol               Max Pen.                Max. Pen.
+filtro                prova           prova                 Permitida%              Misurata
+   PR       3                  47.5            NaCI                          0.05                    0.0014
+			                                      Oleo de Parafina                0.05                        0.0007
+
+
+El cartucho a sido a sido marcado NR, que indica que la parte antipolvo no puede ser utilizada por mas de un
+turno de trabajo.
+
+
+
+
+www.spasciani.com                                                                                        1/2
+
+=== página 2 ===
+CARTUCHO
+Modelo: 2040 A1B1E1K1P3 R
+Cód. 114080000
+
+CLASIFICACION
+Filtro conforme a las disposiciones Reglamento (UE) 2016/425.
+Cartucho antigás clase 1 para antigás y de clase P3 R para la parte antipolvo según la norma EN14387:2008.
+Coloración identificativa etiqueta: marrón, gris, blanco, amarillo, verde.
+
+
+MARCADO
+
+
+
+
+MATERIAL
+Envoltura: polipropileno
+Material filtrante: carbón activo
+
+
+ALMACENAMIENTO
+Almacenarlo a temperatura comprendida entre -20 y +50 Cº y con una humedad relativa inferior a 80%
+
+
+PESO
+125 g aprox.
+
+DIMENSIONES / CONFECCION:
+El cartucho se suministra en caja de 4 piezas con las siguientes dimensiones 175 x 115 x 87 mm.
+
+CADUCIDAD
+El filtro correctamente conservado en su embalaje original tiene una caducidad de cinco años desde la fecha de
+producción. La fecha de caducidad está estampada en la etiqueta del filtro y en su embalaje.
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestro pagina Web; www.spasciani.com
+NOTA: SPASCIANI S.p.A. no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en
+cualquier momento, materiales, características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene carácter orientativo
+y puede no representar exactamente el producto descrito en el texto.
+
+
+
+
+www.spasciani.com                                                                                                                    2/2

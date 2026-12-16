@@ -1,0 +1,76 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HELMETS_EN/IDRA2_F_EN.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   ELECTRIC HELMET
+   Model: IDRA 2
+   Cod.: WSB10000197
+
+
+
+Area of use
+A protective helmet with a built-in screen to protect the
+user against the risk of arching short circuits in Low
+Voltage Electricity.
+
+
+Features
+The IDRA 2 helmet is comprised of :                                      The protective helmet complies with the PREN 50365
+• an outer skullcap made from die-cast ABS (with an                      standard, the tests are as follows:
+  integrated lamp holder)                                                • 20,000 V dielectric strength test and 30,000 V pot test on the
+• an inner skullcap made from die-cast ABS                                 model without vents (EBT).
+• a harness comprising:                                                  The IDRA 2 screen complies with European standard NF EN
+  - A cap made from textile braids                                       166 : 2002, whose main tests are as follows:
+  - A headband made from low density polyethylene, with a                • eyepiece optics, optical class 1
+    rack and pinion nape strap, which is detachable and                  • transmission factor, filter for ultraviolet light: grade
+    adjustable from 49 to 63 cm                                            number: 2-1.2, according to NF EN 170 : 2003
+  - A 32 cm comfort headband                                             • protection against particles launched at high speed,
+• a polycarbonate built-in screen with a thickness of 2.2 mm,              medium energy impact 120m/s, symbol B
+  optical class 1, internal anti-mist treatment and external anti-       • protection against droplets and splashes, symbol 3
+  scratch treatment, locked in an upright position and in the
+  working position                                                       • protection against short circuit electric arc, symbol 8
+• the standard helmet comes with a 4-point chin strap with a             • protection against molten metal and hot solids,
+  chin guard                                                               symbol 9
+Screen size: 330 x 200 mm                                                • resistance to surface damage caused by fine particles,
+Colour: white                                                              symbol K
+Weight: 650 g                                                            • eyepiece mist resistance, symbol N
+Duration of use: helmet + screen 48 months                               The IDRA 2 screen complies with the GS ET 29 benchmark,
+                                                                         test at 4 kA (class 1). The IDRA 2 helmet/ screen combination
+                                                                         + NOMEX hood complies with the GS ET 29 benchmark, test at
+                                                                         7 kA (class 2).
+Tests
+The protective helmet complies with the
+NF EN 397+A1 : 2013 standard and the following optional                  Accessories
+requirements:
+                                                                         A 4-point chin strap with ear protectors, a Nomex hood, a kit
+• resistance to very low temperatures, -30°C                             with 6 high visibility stickers, an engraved name tag, cleanliness
+• electrical isolation on the model without vents (EBT),                 cap and a headlamp.
+  440V~ symbol
+The protective helmet complies with the NF EN
+50365 : 2002 standard:                                                   Markings
+• 5,000 V dielectric strength test and 10,000 V pot test on the
+  model without vents (EBT), double triangle symbol - class 0            The helmet can have front (70 x 35 mm), side (70 x 16 mm) or
+                                                                         rear (50 x 40 mm) marking through hot stamping or transferring
+                                                                         your initials or company name.
+
+
+
+                                      AET (helmet) 2754/0090/158/04/19/0218/ALIENOR
+                                            PV PR EN50365 (helmet) 14/05125/UTAC
+                                     AET (pantalla) n° 2009/090/085/04/12/0002/ALUTEC
+                                   Certificates according GS ET 29 (screen) 12_105-1 (RWE)
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI    SpA does not take any responsability for any possible and unintentional mistake and reserVe the faculty of modify materials
+      www.spasciani.co
+and technical
+      m       characteristics of its products at any time and without any notice.
+
+ www.spasciani.com

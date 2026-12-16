@@ -1,0 +1,3486 @@
+{
+ "WSB14051560": {
+  "descripcion_tarifa": "FIT MASK P87. TPE azul. Arnés a coronilla",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "FITMASK87_SBL_ES_01_2023",
+   "FIT_MASK_87_SBL_esp_NEW"
+  ],
+  "normas": [
+   {
+    "v": "EN 140:1998",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Semimáscara doble filtro según EN 140:1998",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación: ABS",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: TPE",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 2
+   },
+   {
+    "v": "Cinta elástica: poliéster y caucho",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 2
+   },
+   {
+    "v": "Arnés de nuca: ABS",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 2
+   },
+   {
+    "v": "Portafiltros: ABS",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "135 g aprox.",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Fuga total hacia el interior: máx. 2 %, medida 0,5 %",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación máx. 0,5 / 1,3 / 2,0 mbar a 30 / 95 / 160 l/min; exhalación máx. 3,0 mbar a 160 l/min",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   },
+   {
+    "v": "Diseñada para usarse con la gama de filtros 87 de Sibol",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 1 unidad",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 2
+   },
+   {
+    "v": "No produce alergias ni dermatosis",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   },
+   {
+    "v": "Resistencia medida a la inhalación 0,15 / 0,40 / 0,75 mbar a 30 / 95 / 160 l/min; exhalación 1,95 mbar a 160 l/min",
+    "f": "FITMASK87_SBL_ES_01_2023",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Hay 2 fichas en español con el mismo código (Rev. 01-2023 y FIT_MASK_87_SBL_esp_NEW, sin fecha) con los mismos datos; la Rev. 01-2023 da valores medidos (fuga 0,5 %). La ficha habla de «arnés de nuca» de ABS; la tarifa dice «arnés a coronilla». La ficha no da tallas ni conexión explícita; el catálogo 2024 dice conexión roscada (filtros 87 con rosca M66x6)."
+ },
+ "WSB14051004": {
+  "descripcion_tarifa": "RESPIR II. Goma negra. Arnés estándar",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "RESPIR_II_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 140:1998",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Semimáscara doble filtro según EN 140:1998",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación: ABS",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: goma/silicona",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Cinta elástica: poliéster y caucho",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Portafiltros: ABS",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "135 g aprox.",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Fuga total hacia el interior: menor del 2 %",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación máx. 0,5 / 1,3 / 2,0 mbar a 30 / 95 / 160 l/min; exhalación máx. 3,0 mbar a 160 l/min",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Diseñada para usarse con la gama de filtros 87 de Sibol, para los cuales ha sido certificada",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 1 unidad",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Inalterable a la radiación ultravioleta y a los agentes atmosféricos",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Atalaje a coronilla",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No produce alergias ni dermatosis",
+    "f": "RESPIR_II_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha es común a WSB14051004-WSB14051016-WSB14051020 (goma o silicona) y no distingue cuál es de goma negra. La ficha dice «atalaje a coronilla»; la tarifa dice «arnés estándar»."
+ },
+ "WSB14051011": {
+  "descripcion_tarifa": "RESPIR II 2V. Goma negra. Arnés estándar. 2 Valvulas Exhalación",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "RESPIR_II_2V_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 140:1998",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Semimáscara doble filtro según EN 140:1998",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Doble válvula de exhalación",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Válvula de exhalación: ABS",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: goma",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Cinta elástica: poliéster y caucho",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Portafiltros: ABS",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "135 g aprox.",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Fuga total hacia el interior: menor del 2 %",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación máx. 0,5 / 1,3 / 2,0 mbar a 30 / 95 / 160 l/min; exhalación máx. 3,0 mbar a 160 l/min",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Diseñada para usarse con la gama de filtros 87 de Sibol, para los cuales ha sido certificada",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 1 unidad",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Inalterable a la radiación ultravioleta y a los agentes atmosféricos",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Atalaje a coronilla",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No produce alergias ni dermatosis",
+    "f": "RESPIR_II_2V_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Existe otra ficha con el MISMO código WSB14051011 (RESPIR_II_2V_SILICONA_AZUL_CA_SBL_esp) que dice cuerpo de silicona; se usa la de goma porque la tarifa dice «goma negra». La ficha dice «atalaje a coronilla»; la tarifa dice «arnés estándar»."
+ },
+ "WSB14052011": {
+  "descripcion_tarifa": "87 A2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "87A2_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2008",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "A2 (filtro de gas clase 2)",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "A2: ciclohexano 5000 ppm, duración > 35 min (mín. norma 35)",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado",
+    "f": "87A2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "87A2_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "80 g aprox",
+    "f": "87A2_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 1,4 mbar a 15 l/min y < 5,6 mbar a 47,5 l/min",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Para usar con las semimáscaras RESPIR II, RESPIR II 2V y FIT MASK 87",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "87A2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "87A2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "87A2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Ensayos de gas a 15 l/min",
+    "f": "87A2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: declara EN 14387:2008 (no la edición 2021) y no indica categoría, organismo notificado ni conexión (rosca)."
+ },
+ "WSB14052013": {
+  "descripcion_tarifa": "87 A1B1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "87_A1B1_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2008",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A1B1 (filtro combinado de gas clase 1)",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "A1: ciclohexano 1000 ppm > 70 min",
+    "f": "87_A1B1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm)",
+    "f": "87_A1B1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "100 g aprox",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 1,0 mbar a 15 l/min y < 4,0 mbar a 47,5 l/min",
+    "f": "87_A1B1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón y gris",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Para usar con las semimáscaras RESPIR II, RESPIR II 2V y FIT MASK 87",
+    "f": "87_A1B1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "87_A1B1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "87_A1B1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Ensayos de gas a 15 l/min",
+    "f": "87_A1B1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: declara EN 14387:2008 (no la edición 2021) y no indica categoría, organismo notificado ni conexión (rosca)."
+ },
+ "WSB14052114": {
+  "descripcion_tarifa": "87 A1B1E1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "87_A1B1E1_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2008",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A1B1E1 (filtro combinado de gas clase 1)",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "A1: ciclohexano 1000 ppm > 70 min",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm)",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "E1: SO2 1000 ppm > 20 min",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "95 g aprox",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 1,0 mbar a 15 l/min y < 4,0 mbar a 47,5 l/min",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón, gris, amarillo",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Para usar con las semimáscaras RESPIR II, RESPIR II 2V y FIT MASK 87",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Ensayos de gas a 15 l/min",
+    "f": "87_A1B1E1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: declara EN 14387:2008 (no la edición 2021) y no indica categoría, organismo notificado ni conexión (rosca)."
+ },
+ "WSB14052025": {
+  "descripcion_tarifa": "87 A1B1E1K1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "87_A1B1E1K1_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2008",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A1B1E1K1 (filtro combinado de gas clase 1)",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "A1: ciclohexano 1000 ppm > 70 min",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm)",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "E1: SO2 1000 ppm > 20 min",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "K1: NH3 1000 ppm > 50 min",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "95 g aprox",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 1,0 mbar a 15 l/min y < 4,0 mbar a 47,5 l/min",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón, gris, amarillo, verde",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Para usar con las semimáscaras RESPIR II, RESPIR II 2V y FIT MASK 87",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Ensayos de gas a 15 l/min",
+    "f": "87_A1B1E1K1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: declara EN 14387:2008 (no la edición 2021) y no indica categoría, organismo notificado ni conexión (rosca)."
+ },
+ "WSB14052016": {
+  "descripcion_tarifa": "87 P2. NUEVA VERSION",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "DS_87_P2_ES_2024"
+  ],
+  "normas": [
+   {
+    "v": "EN 143:2021",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "P2 (filtro de partículas)",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Reutilizable (supera los ensayos de EN 143:2021)",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante plegado",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "45 g aprox",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Conector roscado M66x6",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "EPI de categoría 3",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Marcado con el número 0099 (organismo notificado; nombre no indicado)",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia a la inhalación: 0,6 mbar a 15 l/min (máx. 0,7) y 2,1 mbar a 47,5 l/min (máx. 2,4)",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Penetración a 47,5 l/min tras 120 mg: NaCl 0,12 % / 0,08 % tras almacenamiento; aceite de parafina 0,35 % / 0,44 % (máx. 6 %)",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Se usa por parejas con FIT MASK 87 y RESPIR II",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Diámetro máximo 80 mm aprox",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Altura máxima con rosca 24 mm aprox",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Coloración de la etiqueta: blanco",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "DS_87_P2_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 10 años desde la fecha de producción, en su embalaje original",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Bolsa individual, caja de cartón de 10 unidades",
+    "f": "DS_87_P2_ES_2024",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas"
+  ],
+  "aviso": "Ficha nueva Rev. 05-2024 (coincide con «NUEVA VERSION»). Hay dos copias en español iguales salvo el material del cuerpo («material filtrante plegado» vs «papel de filtro» en DS_87_P2_ES_2024_2). El 0099 aparece en el marcado sin nombre del organismo."
+ },
+ "WSB14052017": {
+  "descripcion_tarifa": "87 P3. NUEVA VERSION",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "DS_87_P3_ES_2024"
+  ],
+  "normas": [
+   {
+    "v": "EN 143:2021",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "P3 (filtro de partículas)",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Reutilizable (supera los ensayos de EN 143:2021)",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante plegado",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "48 g aprox",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Conector roscado M66x6",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "EPI de categoría 3",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Marcado con el número 0099 (organismo notificado; nombre no indicado)",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia a la inhalación: 0,7 mbar a 15 l/min (máx. 1,2) y 2,7 mbar a 47,5 l/min (máx. 4,2)",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Penetración a 47,5 l/min tras 120 mg: NaCl 0,006 % / 0,009 % tras almacenamiento; aceite de parafina 0,001 % / 0,001 % (máx. 0,05 %)",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Se usa por parejas con FIT MASK 87 y RESPIR II",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Diámetro máximo 80 mm aprox",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Altura máxima con rosca 24 mm aprox",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Coloración de la etiqueta: blanco",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "DS_87_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 10 años desde la fecha de producción, en su embalaje original",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Bolsa individual, caja de cartón de 10 unidades",
+    "f": "DS_87_P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas"
+  ],
+  "aviso": "Ficha nueva Rev. 05-2024. Dos copias en español: difieren en la resistencia medida a 15 l/min (0,7 vs 0,73 mbar) y en el material («material filtrante plegado» vs «papel de filtro»). El 0099 aparece en el marcado sin nombre del organismo."
+ },
+ "WSB14052311": {
+  "descripcion_tarifa": "87 A2P3. NUEVA VERSION",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "DS_87_A2P3_ES_2024",
+   "DS_87_A2P3_ES_2024_2"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A2P3: gas clase 2 y partículas clase P3",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Reutilizable (supera los ensayos de EN 14387:2021)",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "A2: ciclohexano 5000 ppm, duración medida 39,3 min (mín. norma 35)",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado y material filtrante de alta calidad",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS y PP",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "88 g aprox",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Conector roscado M66x6",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "EPI de categoría 3",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Marcado con el número 0099 (organismo notificado; nombre no indicado)",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Prefiltro integrado contra partículas sólidas o líquidas",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Penetración P3 a 47,5 l/min tras 120 mg: NaCl 0,007 % / 0,006 % tras almacenamiento; aceite de parafina 0,013 % / 0,03 % (máx. 0,05 %)",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación: 2,4 mbar a 15 l/min (máx. 2,6) y 8,4 mbar a 47,5 l/min (máx. 9,8)",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Se usa por parejas con FIT MASK 87 y RESPIR II",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Diámetro máximo 78 mm aprox; altura total con rosca 41 mm aprox",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón y blanco",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 8 unidades",
+    "f": "DS_87_A2P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas"
+  ],
+  "aviso": "Ficha nueva Rev. 05-2024. Las dos copias en español dan valores medidos distintos (penetración P3: NaCl 0,007/0,006 % y parafina 0,013/0,03 % en una; 0,006/0,009 % y 0,001/0,001 % en la otra; resistencia a 15 l/min 2,4 vs 2,2 mbar). Se toman los de DS_87_A2P3_ES_2024. El 0099 aparece en el marcado sin nombre del organismo."
+ },
+ "WSB14052317": {
+  "descripcion_tarifa": "87 A1B1E1K1P3. NUEVA VERSION",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "87_A1B1E1K1P3_SBL_esp_NEW",
+   "87_A1B1E1K1P3_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A1B1E1K1P3: gas clase 1 y partículas clase P3",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   },
+   {
+    "v": "Reutilizable (supera los ensayos de EN 14387:2021)",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   },
+   {
+    "v": "A1: ciclohexano 1000 ppm > 70 min",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 1
+   },
+   {
+    "v": "B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm)",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 1
+   },
+   {
+    "v": "E1: SO2 1000 ppm > 20 min",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 1
+   },
+   {
+    "v": "K1: NH3 1000 ppm > 50 min",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado (filtro) y material filtrante de alta calidad (prefiltro)",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS; prefiltro: PP",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "102 g aprox",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Prefiltro integrado contra partículas sólidas o líquidas",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 1
+   },
+   {
+    "v": "Penetración P3 a 47,5 l/min: NaCl y aceite de parafina < 0,05 %",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 1
+   },
+   {
+    "v": "Resistencia: < 2,2 mbar a 15 l/min y < 8,2 mbar a 47,5 l/min",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 1
+   },
+   {
+    "v": "Para usar con las semimáscaras RESPIR II, RESPIR II 2V y FIT MASK 87",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón, gris, amarillo, verde y blanco",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 8 unidades",
+    "f": "87_A1B1E1K1P3_SBL_esp_NEW",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Se usa la ficha «_NEW» (reutilizable, EN 14387:2021, 102 g, caja ABS + prefiltro PP). La ficha antigua (87_A1B1E1K1P3_SBL_esp, «NR COMPACTO») dice P3 NR, de un solo turno, EN 14387:2008 y 105 g: no vale para la nueva versión. La ficha _NEW no indica categoría, organismo notificado ni tipo de conexión."
+ },
+ "WSB14052123": {
+  "descripcion_tarifa": "Pre filtro 87 P2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Pref_87_P2_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 143:2000+A1:2006",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Prefiltro P2 NR",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "NR: uso limitado a un turno de trabajo",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: PP",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "6,5 g aprox",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 0,7 mbar a 15 l/min y < 2,4 mbar a 47,5 l/min",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración NaCl y aceite de parafina a 47,5 l/min < 6 %",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Se usa con la gama de filtros 87 y las semimáscaras RESPIR II, RESPIR II 2V y FIT MASK 87",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 10 años desde la fecha de producción, en su embalaje original",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "Pref_87_P2_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: EN 143:2000+A1:2006; no indica categoría ni organismo notificado. Existe otra ficha del mismo prefiltro con código WSB14052138 (Pref_87_P2_14052138); no se ha usado."
+ },
+ "WSB14052124": {
+  "descripcion_tarifa": "Pre filtro 87 P3 R",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Pref_87_P3_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 143:2000+A1:2006",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Prefiltro P3 R",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "R: puede usarse durante más de un turno de trabajo",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: PP",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "24 g aprox",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 1,2 mbar a 15 l/min y < 4,2 mbar a 47,5 l/min",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración NaCl y aceite de parafina a 47,5 l/min < 0,05 %",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Se usa con la gama de filtros 87 y las semimáscaras RESPIR II, RESPIR II 2V y FIT MASK 87",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 10 años desde la fecha de producción, en su embalaje original",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "Pref_87_P3_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: EN 143:2000+A1:2006; no indica categoría ni organismo notificado."
+ },
+ "WSB14051565": {
+  "descripcion_tarifa": "FIT MASK 987. TPE azul. Arnés estándar",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "FIT_MASK_987_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 140:1998",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Semimáscara mono filtro según EN 140:1998",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación: ABS",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: TPE",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Cinta elástica: poliéster y caucho",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Portafiltros: ABS",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "115 g aprox.",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Fuga total hacia el interior: menor del 2 %",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación máx. 0,5 / 1,3 / 2,0 mbar a 30 / 95 / 160 l/min; exhalación máx. 3,0 mbar a 160 l/min",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Diseñada para usarse con la gama de filtros 987 de Sibol, para los cuales ha sido certificada",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 1 unidad",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "No produce alergias ni dermatosis",
+    "f": "FIT_MASK_987_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "WSB14051001": {
+  "descripcion_tarifa": "RESPIRATOR I. Goma negra. Arnés estándar",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "RESPIRATOR_I_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 140:1998",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Semimáscara mono filtro según EN 140:1998",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación: ABS",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: goma/silicona",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Cinta elástica: poliéster y caucho",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Portafiltros: ABS",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "110 g aprox.",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Fuga total hacia el interior: menor del 2 %",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación máx. 0,5 / 1,3 / 2,0 mbar a 30 / 95 / 160 l/min; exhalación máx. 3,0 mbar a 160 l/min",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Diseñada para usarse con la gama de filtros 987 de Sibol, para los cuales ha sido certificada",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 1 unidad",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Inalterable a la radiación ultravioleta y a los agentes atmosféricos",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Atalaje a coronilla",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No produce alergias ni dermatosis",
+    "f": "RESPIRATOR_I_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha común a WSB14051001-WSB14051056-WSB14051024 (goma o silicona); no distingue la versión de goma negra. Dice «atalaje a coronilla»; la tarifa dice «arnés estándar»."
+ },
+ "WSB14051002": {
+  "descripcion_tarifa": "RESPIRATOR II. Goma negra (2 Filtros). Arnés estándar",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "RESPIRATOR_II_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 140:1998",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Semimáscara doble filtro según EN 140:1998",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación: ABS",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: goma/silicona",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Cinta elástica: poliéster y caucho",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Portafiltros: ABS",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "145 g aprox.",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Fuga total hacia el interior: menor del 2 %",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación máx. 0,5 / 1,3 / 2,0 mbar a 30 / 95 / 160 l/min; exhalación máx. 3,0 mbar a 160 l/min",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Diseñada para usarse con la gama de filtros 987 de Sibol, para los cuales ha sido certificada",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 1 unidad",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Inalterable a la radiación ultravioleta y a los agentes atmosféricos",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Atalaje a coronilla",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No produce alergias ni dermatosis",
+    "f": "RESPIRATOR_II_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha común a WSB14051002-WSB14051055-WSB14051025 (goma o silicona); no distingue la versión de goma negra. Dice «atalaje a coronilla»; la tarifa dice «arnés estándar»."
+ },
+ "WSB14052001": {
+  "descripcion_tarifa": "987 A1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "987_A1_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2008",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "A1 (filtro de gas clase 1)",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "A1: ciclohexano 1000 ppm > 70 min",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado",
+    "f": "987_A1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "987_A1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "100 g aprox",
+    "f": "987_A1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 1,0 mbar a 30 l/min y < 4,0 mbar a 95 l/min",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Para usar con las semimáscaras RESPIRATOR I, RESPIRATOR II y FIT MASK 987",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "987_A1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "987_A1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "987_A1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Ensayos de gas a 30 l/min",
+    "f": "987_A1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: declara EN 14387:2008 (no la edición 2021) y no indica categoría, organismo notificado ni conexión (rosca)."
+ },
+ "WSB14052214": {
+  "descripcion_tarifa": "987 A1B1E1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "987_A1B1E1_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2008",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A1B1E1 (filtro combinado de gas clase 1)",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "A1: ciclohexano 1000 ppm > 70 min",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm)",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "E1: SO2 1000 ppm > 20 min",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "115 g aprox",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 1,0 mbar a 30 l/min y < 4,0 mbar a 95 l/min",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón, gris, amarillo",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Para usar con las semimáscaras RESPIRATOR I, RESPIRATOR II y FIT MASK 987",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Ensayos de gas a 30 l/min",
+    "f": "987_A1B1E1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: declara EN 14387:2008 (no la edición 2021) y no indica categoría, organismo notificado ni conexión (rosca). Solo hay ficha en español."
+ },
+ "WSB14052015": {
+  "descripcion_tarifa": "987 A1B1E1K1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "987_A1B1E1K1_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2008",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A1B1E1K1 (filtro combinado de gas clase 1)",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "A1: ciclohexano 1000 ppm > 70 min",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "B1: Cl2 > 20 min, H2S > 40 min, HCN > 25 min (1000 ppm)",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "E1: SO2 1000 ppm > 20 min",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "K1: NH3 1000 ppm > 50 min",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: interior de carbón activado",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "120 g aprox",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 1,0 mbar a 30 l/min y < 4,0 mbar a 95 l/min",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón, gris, amarillo, verde",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Para usar con las semimáscaras RESPIRATOR I, RESPIRATOR II y FIT MASK 987",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 6 años desde la fecha de producción, en su embalaje original",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Ensayos de gas a 30 l/min",
+    "f": "987_A1B1E1K1_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: declara EN 14387:2008 (no la edición 2021) y no indica categoría, organismo notificado ni conexión (rosca)."
+ },
+ "WSB14052018": {
+  "descripcion_tarifa": "987 P3 NUEVA VERSION",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "DS_987_P3_ES_2024"
+  ],
+  "normas": [
+   {
+    "v": "EN 143:2021",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "P3 (filtro de partículas)",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Reutilizable (supera los ensayos de EN 143:2021)",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante plegado",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Caja: ABS",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "62 g aprox",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Conector roscado M86x6",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "EPI de categoría 3",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Marcado con el número 0099 (organismo notificado; nombre no indicado)",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia a la inhalación: 0,6 mbar a 30 l/min (máx. 1,2) y 2,2 mbar a 95 l/min (máx. 4,2)",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Penetración a 95 l/min tras 120 mg: NaCl 0,0031 % / 0,0028 % tras almacenamiento; aceite de parafina 0,012 % / 0,013 % (máx. 0,05 %)",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Se usa en solitario con FIT MASK 987 y RESPIRATOR I/II",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Diámetro 88 mm aprox",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Altura total con rosca 30 mm aprox",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Coloración de la etiqueta: blanco",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "DS_987_P3_ES_2024",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 10 años desde la fecha de producción, en su embalaje original",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   },
+   {
+    "v": "Bolsa individual, caja de cartón de 10 unidades",
+    "f": "DS_987_P3_ES_2024",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas"
+  ],
+  "aviso": "Ficha nueva Rev. 05-2024. Dice rosca M86x6, mientras el catálogo 2024 dice M66x6 para la serie 987: probable errata en una de las dos fuentes. El 0099 aparece en el marcado sin nombre del organismo."
+ },
+ "WSB14052023": {
+  "descripcion_tarifa": "Pre filtro 987 P2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Pref_987_P2_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 143:2000+A1:2006",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Prefiltro P2 NR",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "NR: uso limitado a un turno de trabajo",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caja: PP",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "9 g aprox",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Resistencia: < 0,7 mbar a 15 l/min y < 2,4 mbar a 47,5 l/min",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración NaCl y aceite de parafina a 47,5 l/min < 6 %",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Se usa con la gama de filtros 987 y la semimáscara RESPIRATOR II",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Caducidad: 10 años desde la fecha de producción, en su embalaje original",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -5 ºC y +35 ºC, HR máx. 75 %",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase individual, caja de 10 unidades",
+    "f": "Pref_987_P2_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua: EN 143:2000+A1:2006; no indica categoría ni organismo notificado. La ficha solo cita RESPIRATOR II como semimáscara compatible (no FIT MASK 987 ni RESPIRATOR I)."
+ },
+ "102530000": {
+  "descripcion_tarifa": "DUETTA SEMIMASCARA MINIMO MANTENIMIENTO",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [
+   {
+    "v": "Válvulas de inhalación y exhalación integradas en la pieza facial; membrana de exhalación",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cinta de cabeza elástica y apoyo de nuca de nailon",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   },
+   {
+    "v": "Carcasa rígida de plástico resistente a golpes y disolventes",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   },
+   {
+    "v": "Borde de sellado blando co-moldeado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conexión a bayoneta integrada en la carcasa rígida",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Se usa siempre con dos cartuchos de la serie 2000 de Spasciani",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   },
+   {
+    "v": "Admite prefiltros especiales para ambientes muy polvorientos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   },
+   {
+    "v": "2 hebillas de ajuste",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   },
+   {
+    "v": "Indicada para pintura a pistola, pulverización de pesticidas y manipulación de químicos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 18
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia: datos del catálogo Spasciani 2024 en inglés, que no indica norma, peso ni certificación."
+ },
+ "102000000": {
+  "descripcion_tarifa": "DUO SEMIMASCARA ALTO RENDIMIENTO",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Duo_es_buconasal"
+  ],
+  "normas": [
+   {
+    "v": "EN 140:1998",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Semimáscara de doble filtro según EN 140:1998",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación de caucho",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Semifacial: TPE",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   },
+   {
+    "v": "Tensores: cintas elásticas",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   },
+   {
+    "v": "Arnés de nuca: polietileno inyectado",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   },
+   {
+    "v": "Acoplamiento a bayoneta: material plástico resistente a roturas y disolventes",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "90 g aprox.",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Acoplamiento a bayoneta (cartuchos Spasciani serie 2000)",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Solo con cartuchos filtrantes Spasciani serie 2000",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior (NaCl): máx. 2 %, medida 0,42 %",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la inhalación: 0,1 mbar a 30 l/min y 1,0 mbar a 95 l/min; respiración sinusoidal 25 ciclos/min x 2 l: inspiración 0,5 mbar, espiración 1,5 mbar",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 17 % en volumen",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   },
+   {
+    "v": "Admite prefiltro para ambientes muy polvorientos",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 y +50 °C, HR inferior al 80 %",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   },
+   {
+    "v": "Caja individual 164x89x91 mm; caja de 10 piezas 460x350x130 mm",
+    "f": "Duo_es_buconasal",
+    "p": 2
+   },
+   {
+    "v": "Profesional, duradera y descontaminable",
+    "f": "Duo_es_buconasal",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha sin fecha de la carpeta «fuera de web». Dice semifacial de TPE; el catálogo 2024 lo describe de «caucho moldeado» (y etiqueta el cuerpo como TPE)."
+ },
+ "113090000": {
+  "descripcion_tarifa": "MASCARA TR 2002 \"DUPLA\"",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 148-1 (racor)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara completa a presión negativa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Grupo conector con membranas de inhalación y exhalación y membrana fónica",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Arnés de cabeza de cinco brazos de EPDM",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   },
+   {
+    "v": "Semimáscara interior de TPE",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   },
+   {
+    "v": "Cinta de transporte de PVC",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   },
+   {
+    "v": "Adaptador DUPLA de nailon",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   },
+   {
+    "v": "Cartuchos serie 2000 de Spasciani mediante adaptador DUPLA (157900000)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Visor panorámico de alta visibilidad con circulación de aire antiempañante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   },
+   {
+    "v": "Doble borde de sellado ergonómico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha con este código: datos del catálogo 2024 (inglés). Existen fichas de TR 2002 CL2 (113020000) y CL3 (113030000, 113080000), todas EN 136:1998 y compatibles con el adaptador DUPLA 157900000, pero no consta qué clase EN 136 tiene la versión «DUPLA»."
+ },
+ "113930000": {
+  "descripcion_tarifa": "2030 LD P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conexión a presión (snap-in) a la semimáscara",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cartucho compacto para las semimáscaras Spasciani DUO y DUETTA",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   },
+   {
+    "v": "Reutilizable durante más de un turno; posibilidad de desinfección (texto general de la serie)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia. El catálogo 2024 (inglés) solo lista el código y describe la serie 2000 en general; no da norma, clase ni datos de ensayo de este filtro (no se deducen del nombre)."
+ },
+ "113900000": {
+  "descripcion_tarifa": "2030 A2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_2030_A2_ES_2024b"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2021",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "EN 14387:2004+A1:2008 (requisitos de rendimiento)",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A2 (filtro de gas clase 2)",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "A2: ciclohexano 5000 ppm, duración medida 43 min (mín. 35)",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Caja: polipropileno",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "Material filtrante: carbón activo",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "Aprox. 95 g",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Especial a bayoneta",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "EPI de categoría III",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "Marcado con el número 0426 (organismo notificado; nombre no indicado)",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Para usar por parejas con las semimáscaras DUETTA y DUO o con las máscaras TR 2002 CL2 y TR 2002 CL3 con adaptador DUPLA",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la respiración: 0,8 mbar a 15 l/min y 2,6 mbar a 47,5 l/min",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 17 % en volumen ni frente a polvo, humos o nieblas",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 1
+   },
+   {
+    "v": "Sustituir ambos filtros a la vez; mismo tipo en los dos portafiltros",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 1
+   },
+   {
+    "v": "Diámetro máximo aprox. 87 mm; altura con rosca aprox. 48 mm",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -20 y +50 °C, HR inferior al 80 %",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   },
+   {
+    "v": "Caja de 4 piezas (170 x 115 x 85 mm)",
+    "f": "ST_2030_A2_ES_2024b",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas"
+  ],
+  "aviso": "Ficha Rev. 05-2024 en español."
+ },
+ "114000000": {
+  "descripcion_tarifa": "2040 A2 P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conexión a presión (snap-in) a la semimáscara",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cartucho compacto para las semimáscaras Spasciani DUO y DUETTA",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   },
+   {
+    "v": "Reutilizable durante más de un turno; posibilidad de desinfección (texto general de la serie)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia. El catálogo 2024 (inglés) solo lista el código y describe la serie 2000 en general; no da norma, clase ni datos de ensayo de este filtro (no se deducen del nombre)."
+ },
+ "113880000": {
+  "descripcion_tarifa": "2030 A1B1",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conexión a presión (snap-in) a la semimáscara",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cartucho compacto para las semimáscaras Spasciani DUO y DUETTA",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   },
+   {
+    "v": "Reutilizable durante más de un turno; posibilidad de desinfección (texto general de la serie)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia. El catálogo 2024 (inglés) solo lista el código y describe la serie 2000 en general; no da norma, clase ni datos de ensayo de este filtro (no se deducen del nombre)."
+ },
+ "114070000": {
+  "descripcion_tarifa": "2040 A1B1 P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conexión a presión (snap-in) a la semimáscara",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cartucho compacto para las semimáscaras Spasciani DUO y DUETTA",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   },
+   {
+    "v": "Reutilizable durante más de un turno; posibilidad de desinfección (texto general de la serie)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia. El catálogo 2024 (inglés) solo lista el código y describe la serie 2000 en general; no da norma, clase ni datos de ensayo de este filtro (no se deducen del nombre)."
+ },
+ "114030000": {
+  "descripcion_tarifa": "2040 A1B1E1 P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conexión a presión (snap-in) a la semimáscara",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cartucho compacto para las semimáscaras Spasciani DUO y DUETTA",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   },
+   {
+    "v": "Reutilizable durante más de un turno; posibilidad de desinfección (texto general de la serie)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia. El catálogo 2024 (inglés) solo lista el código y describe la serie 2000 en general; no da norma, clase ni datos de ensayo de este filtro (no se deducen del nombre)."
+ },
+ "113890000": {
+  "descripcion_tarifa": "2030 A1B1E1K1",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conexión a presión (snap-in) a la semimáscara",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cartucho compacto para las semimáscaras Spasciani DUO y DUETTA",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   },
+   {
+    "v": "Reutilizable durante más de un turno; posibilidad de desinfección (texto general de la serie)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 22
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia. El catálogo 2024 (inglés) solo lista el código y describe la serie 2000 en general; no da norma, clase ni datos de ensayo de este filtro (no se deducen del nombre)."
+ },
+ "114080000": {
+  "descripcion_tarifa": "2040 A1B1E1K1 P3",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2040_A1B1E1K1P3_R_2_filtro_bucon"
+  ],
+  "normas": [
+   {
+    "v": "EN 14387:2008",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "A1B1E1K1P3 R: antigás clase 1 y P3 R para la parte antipolvo",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   },
+   {
+    "v": "A1: ciclohexano 1000 ppm, 80 min (mín. 70)",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 1
+   },
+   {
+    "v": "B1: Cl2 1000 ppm, 49 min (mín. 20)",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 1
+   },
+   {
+    "v": "E1: SO2 1000 ppm, 48 min (mín. 20)",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 1
+   },
+   {
+    "v": "K1: NH3 1000 ppm, > 70 min (mín. 50)",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Envoltura: polipropileno",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   },
+   {
+    "v": "Material filtrante: carbón activo",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "125 g aprox.",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Conexión especial a bayoneta",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Para usar con las semimáscaras DUETTA y DUO o con las máscaras TR 2002 CL2 y TR 2002 CL3 con adaptador DUPLA",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 1
+   },
+   {
+    "v": "Resistencia: 1,2 mbar a 15 l/min y 4,0 mbar a 47,5 l/min",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 1
+   },
+   {
+    "v": "Penetración P3 a 47,5 l/min: NaCl 0,0014 %, aceite de parafina 0,0007 % (máx. 0,05 %)",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 1
+   },
+   {
+    "v": "Coloración de la etiqueta: marrón, gris, blanco, amarillo, verde",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   },
+   {
+    "v": "Almacenamiento entre -20 y +50 °C, HR inferior al 80 %",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   },
+   {
+    "v": "Caja de 4 piezas (175 x 115 x 87 mm)",
+    "f": "2040_A1B1E1K1P3_R_2_filtro_bucon",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha antigua sin fecha (EN 14387:2008). Se contradice: el modelo y la clasificación dicen «P3 R», pero el texto dice que está marcado NR (parte antipolvo para un solo turno). La tabla de B1 tiene los valores de H2S/HCN descolocados."
+ },
+ "114090000": {
+  "descripcion_tarifa": "2040 A1B1E1K1 Hg P3 NUEVA VERSION",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "No aparece en ninguna ficha ni en el catálogo 2024 (solo en la tarifa 2026)."
+ },
+ "109160000": {
+  "descripcion_tarifa": "PACK 6 AROS PREFILTROS PARA FILTROS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica."
+ },
+ "109190000": {
+  "descripcion_tarifa": "PACK DE 50 PREFILTROS Ø70 PARA FILTROS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica."
+ },
+ "157900000": {
+  "descripcion_tarifa": "ADAPTADOR COMPLETO PARA DUPLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "ST_113020000_TR2002_CL2_ES"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Nailon",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Permite conectar dos cartuchos Spasciani serie 2000 a la máscara TR 2002",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 20
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cartuchos serie 2000 utilizables a pares en la máscara TR 2002 CL2 mediante el adaptador DUPLA cód. 157900000",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio sin ficha propia; lo citan el catálogo 2024 y las fichas de TR 2002 (113020000, 113030000, 113080000)."
+ },
+ "119500000": {
+  "descripcion_tarifa": "DUO SET MEMBRANAS (6 INHAL. + 3 EXHAL.)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica."
+ },
+ "108100000": {
+  "descripcion_tarifa": "ARNES DE CABEZA COMPLETO DUO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica."
+ },
+ "169090001": {
+  "descripcion_tarifa": "FILTRO FIT PARA FITTEST CNC MASCARAS SERIE 2000",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica."
+ },
+ "169090009": {
+  "descripcion_tarifa": "FILTRO FIT PARA FITTEST CNC MASCARAS SERIE 2001",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha técnica."
+ },
+ "WSB14051034PO": {
+  "descripcion_tarifa": "KIT INDUSTRIAL. ( FITMASK 87 + 2 Filtros 87 A1B1E1K1P3) NUEVA VERSION",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: ver los componentes WSB14051560 (FIT MASK 87) y WSB14052317 (87 A1B1E1K1P3)."
+ },
+ "WSB14051038PO": {
+  "descripcion_tarifa": "KIT PINTURA.( FITMASK 87 + 2 Filtros 87 A2P3 ) NUEVA VERSION",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Kit sin ficha propia: ver los componentes WSB14051560 (FIT MASK 87) y WSB14052311 (87 A2P3)."
+ }
+}

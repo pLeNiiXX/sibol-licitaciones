@@ -1,0 +1,199 @@
+# Fuente: /Users/xabier/Desktop/Sibol/03_Marketing/Catalogos por sectores/Fichas tecnicas/680f846622cf28ff9cd1cb45_Sordin leftRIGHT CC_Apr2025 (1).pdf
+# Tipo: ficha
+
+=== página 1 ===
+TECHNICAL DATA SHEET
+                                                                                                                                       April 2025
+
+
+
+
+  Sordin left/RIGHT CC
+  Electronic hearing protector with medium to high-level attenuation
+
+
+  Headband version | Helmet version
+
+
+
+
+  DESCRIPTION                                                                                                   AVAILABLE IN
+
+
+                                                                                                                       Black
+  Sordin left/RIGHT CC (Cable Connected) is hearing protector with medium-level noise attenuation and
+  is equipped with anatomically shaped cushions and built-in boom microphone and PTT (Push To Talk)
+  enabling audible voice communications even in extremely noisy environments.
+  The headband version is suitable for regular use (also available in helmet-mounted version). As part of the
+  renowned Sordin left/RIGHT family, the product comes with several ergonomic features that are unique
+  to this brand. Sordin left/RIGHT CC is suitable for high-noise environments, where communication is key,
+  such as at motor events and more.
+
+
+
+
+                                                                                                  www.sordin.com
+Page 1 (4)                                                                                                       Sordin © Copyright. All rights reserved.
+
+=== página 2 ===
+KEY FEATURES
+
+   Attenuation level                     Medium to high – for noise level 90–120 dB(A)
+
+   xxxx                                  xxxx
+
+   xxxx                                  xxxx
+
+   xxxx                                  xxx
+
+   Connectivity                          Built-in cable connects to most of the radios on the market. Check out what connector you need at
+                                         www.sordin.com/select-connector
+
+   Headband                              Tilted at an angle for a comfortable fit.
+
+   Oversized cups                        Large ear space for all users.
+
+   Cup design                            Mirrored left- and right-hand cup designs.
+
+
+
+
+  MATERIALS
+
+   Cups                                                                     ABS
+
+   Headband                                                                 POM
+
+   Cushions                                                                 PVC, PU foam
+
+   Helmet spring and screws                                                 Stainless steel
+
+   Height adj. Brushings, Spring cover                                      TPE
+
+   Headband Fork, Helmet Fork, Helmet Attachment, Spring Bracket            PA (Polyamide)
+
+   Attenuation foam                                                         PE (Polyether)
+
+
+
+
+  TECHNICAL INFORMATION
+
+   Cable connector for radio                                               See options at: www.sordin.com/select-connector
+
+   Loudspeakers / loudspeaker response                                     2 x 32 Ohm / 20 Hz – 20 KHz
+
+   Operating conditions                                                    -20°C to +55°C
+
+   Weight headband / helmet version                                        395 / 380 gram
+
+   Complies with following environmental directives                        RoHS, WEEE
+
+   IP class                                                                IP 44
+
+
+
+
+                                                                                                  www.sordin.com
+Page 2 (4)                                                                                                              Sordin © Copyright. All rights reserved.
+
+=== página 3 ===
+EN APPROVAL
+
+  Tests and certificates
+  Tested and certified to EN 352-1:2002, EN 352-3:2002, EN 352-4/A1:2005 and EN 352-8:2008
+  IEC 62368-1 (EN 62368-1+A11), IEC 62133-2:2017 and 2014/53/EU Radio Equipment Directive RED
+  Certificate: CE 737872 (headband and helmet versions).
+  Notified body: BSI Netherlands (NB 2797)
+
+
+
+
+  ATTENUATION DATA
+                                                                                      H                M          L          SNR               NRR
+  Sordin left/RIGHT CC headband                                                   34 dB           27 dB     19 dB          29 dB               n/a
+
+                    Frequency (Hz)                      125       250          500           1000          2000           4000               8000
+
+                  Mean attenuation, Mf (dB)             14.7      19.7         26.5          35.6          35.3            40.0               36.4
+
+                  Standard Deviation, sf (dB)           2.7       2.7          3.0               2.8       2.7              3.7                5.1
+
+                  APV (Mf - sf) (dB)                    12.0      17.0         23.5          32.8          32.6            36.3               31.3
+
+
+
+                                                                                      H                M          L          SNR               NRR
+  Sordin left/RIGHT CC helmet                                                     32 dB           26 dB     19 dB          28 dB               n/a
+
+                    Frequency (Hz)                      125       250          500           1000          2000           4000               8000
+
+                  Mean attenuation, Mf (dB)             14.8      19.8         24.9          32.5          34.6            39.4               35.6
+
+                  Standard Deviation, sf (dB)           3.1       2.9          2.7               3.8       2.8              3.9                3.9
+
+                  APV (Mf - sf) (dB)                    11.7      16.9         22.2          28.7          31.7            35.6               31.7
+
+
+
+
+  Approved helmet combinations
+  For supported helmet combinations please visit www.sordin.com/leftright
+
+
+
+  Earmuff Sizes                                                 Weighted diffuse field related sound pressure level
+   Model                    Approved sizes                       Mean plus one standard deviation A-weighted             Signal level (mVrms)
+                                                                 diffuse-field related sound pressure level (dB(A))      Headband/Helmet
+   Headband version         S, M, L
+                                                                                          68.1                                        47.3
+   Helmet version           S, M, L
+                                                                                          73.1                                        84.1
+
+  NOTICE! Sizes refer to approved standard head sizes                                     78.2                                       149.6
+  according to applicable standards. Each hearing
+                                                                                          83.2                                       266.1
+  protector model is available in one size only.
+                                                                                          88.2                                       473.2
+
+
+
+
+                                                                                                 www.sordin.com
+Page 3 (4)                                                                                                            Sordin © Copyright. All rights reserved.
+
+=== página 4 ===
+ORDERING INFORMATION
+
+
+   Sordin left/RIGHT CC
+   Product no                 Version                                                                                Color               Ring
+
+   55000-04-*-S               Sordin left/RIGHT CC headband                                                          Black               Foam
+
+   55500-04-*-S-01            Sordin left/RIGHT CC helmet - adapter 1                                                Black               Foam
+
+   55500-04-*-S-02            Sordin left/RIGHT CC helmet - adapter 2                                                Black               Foam
+
+   55500-04-*-S-14            Sordin left/RIGHT CC helmet - adapter 14                                               Black               Foam
+
+   55500-04-*-S-20            Sordin left/RIGHT CC helmet - adapter 20                                               Black               Foam
+
+   What adapter do you need for your helmets. See latest list on www.sordin.com/leftright
+   * To find correct cable connector for your radio: www.sordin.com/select-connector
+
+
+   Accessories
+   Product no                 Version
+
+   60096-S                    Hygiene kit Sordin left/RIGHT electronical – 1 pair of foam rings, 1 pair of inserts
+
+   60166-S                    Wind Shield for Boom Microphone (100 pcs)
+
+
+
+
+                                                                                                                                                                    Sordin Technical Datasheet Ver 2025-04-28
+
+                                                                                                    www.sordin.com
+Page 4 (4)                                                                                                               Sordin © Copyright. All rights reserved.

@@ -1,0 +1,94 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ESP/87 FILTERS/Pref 87 P2_14052138_SBL_esp.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+    FILTRO
+    Modelo: Prefiltro 87 P2 NR
+    Cod.: WSB14052138
+
+PRE Filtro contra polvo, humos y neblinas.
+El pre filtro debe ser utilizado con la gama de filtros 87 de Sibol
+y conjuntamente con las mascarillas buconasales RESPIR II,
+RESPIR II 2V y FIT MASK 87.
+
+
+
+
+INFORMACIÓN TÉCNICA
+Resistencia respiratoria
+
+
+ Tipo de filtro       Clase                                  Resistencia maxima permitida (mbar)
+                                                     15 l/min                                  47,5 l/min
+                                         Max Norma               Medida             Max Norma               Medida
+       P                2                    0,7                  < 0,7                 2,4                  < 2,4
+
+
+Penetración màxima del filtro
+ Clasificaciion                             Penetracion màxima de los aerosoles de ensayo
+                            Ensayo con NaCl 47,5 l/min (%)                Ensayo con aceite de parafina 47,5 l/min (%)
+       P2              Max Norma                    Medida                Max norma                      Medida
+                              6                       <6                       6                            <6
+
+
+
+Limitaciones de uso
+No utilizar en ambientes con concentraciones de oxígeno inferiores al 19.5 %. La selección del filtro debe realizarse considerando el tipo
+de contaminante, la capacidad del filtro, la fuga de la mascarilla permitida por norma, TLV o TWA y la concentración en el puesto de
+trabajo. El prefiltro está marcado como NR, que indica que su utilización está limitada a un turno de trabajo.
+
+
+Clasificación
+Prefiltro conforme a las disposiciones del Reglamento (UE) 2016/425.
+Prefiltro de clase P2 para la protección frente a la penetración de partículas según la norma EN 143 :2000+A1 :2006.
+
+
+
+
+www.spasciani.com                                                                                                                    1/2
+
+=== página 2 ===
+BY
+
+
+
+
+     FILTRO
+     Modelo: Prefiltro 87 P2 NR
+     Cod.: WSB14052138
+
+
+Marcado
+
+
+Material
+Cuerpo: material filtrante
+Caja: PP
+
+Almacenamiento
+Almacenar a una temperatura comprendida entre -5ºC y +35ºC con una humedad relativa máxima de 75%.
+
+Peso
+6,5 g aprox
+
+Dimensiones / Confección
+Cada prefiltro se suministra con un empaquetado individual de 2 aros y 10 prefiltros.
+
+CADUCIDAD
+El filtro correctamente conservado en su embalaje original tiene una fecha de caducidad de diez años desde la fecha de producción. Esta
+fecha viene indicada en la etiqueta del filtro y en su embalaje.
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestra página WEB www.spasciani.com
+
+NOTA: SPASCIANI SpA no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier momento, materiales,
+características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene caracter orientativo y puede no representar exactamente el productos descrito en el texto.
+
+ www.spasciani.com                                                                                                                                                        2/2

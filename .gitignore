@@ -1,0 +1,17 @@
+# Trabajo diario (pliegos descargados, partes) y registros
+trabajo/
+logs/
+node_modules/
+.netlify/
+
+# Datos que se regeneran solos cada noche (descargas brutas y archivo publicado)
+datos/archivo/
+web/archivo/
+
+# Secretos: viven en ~/.config, nunca en el proyecto
+.env
+.env.*
+*.pem
+
+.DS_Store
+web/_aud.js

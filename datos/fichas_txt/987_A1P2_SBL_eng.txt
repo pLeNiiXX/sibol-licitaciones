@@ -1,0 +1,97 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ENG/987 FILTERS/987 A1P2_SBL_eng.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+    FILTER
+    Model: 987 A1P2
+    Cod.: WSB14052211
+
+Filter for organic vapors with boiling point above 65ºC and solvents, with
+integrated prefilter against solid or liquid particles.
+The filter must be used in conjunction with the RESPIRATOR II half mask.
+
+
+
+
+TECHNICAL INFORMATION
+Gas Protection
+
+ Type of filter         Class          Test gas             Concentration     Test flow       Break concen-                    Duration
+                                                                                                 tration                        (min)
+                                                               (ppm)            l/min              (ppm)            Min standard          Test
+        A                 1              C6H12                  1000             15                 10                    70              > 70
+
+
+
+Penetration against particles
+  Type of filter        Class                     Test flow                   Aerosol              Max Pen Allowed                 Test
+                                                    l/min                                                  %
+        P                 2                         47,5                        NaCl                       6                        <6
+                                                                             Parafine oil                  6                        <6
+
+
+Respiratory resistance
+
+  Filter type                                        Maximum resistance allowed (mbar)(mbar)
+   and Class
+                   Max standard (15 l/min)       Test (15 l/min)       Max standard (47,5 l/min)               Test (47,5 l/min)
+     A1P2                     1,7                    < 1,7                       6,4                                < 6,4
+
+
+
+
+www.spasciani.com                                                                                                                                1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    FILTER
+    Model: 987 A1P2
+    Cod.: WSB14052211
+
+Limitations of use
+Do not use in environments with oxygen concentrations below 19.5%. The selection of the filter must be done considering the type of
+contaminant, the capacity of the filter, the leakage of the mask allowed by standard, TLV or TWA and the concentration in the workplace.
+It can be used for a work shift. (8 hours maximum)
+
+Classification
+Filter in accordance with the provisions of Regulation (EU) 2016/425. Combined filter class 1 for protection against gas and class P2 for
+penetration against particles according to EN 14387: 2008. Identifying label colour: brown and white.
+
+Marking
+
+
+Material
+Body : Activated carbon interior (Filter) and filter material (Prefilter).
+Box: ABS (Filter) and PP (Prefilter).
+
+Storage
+Store at a temperature between -5ºC y +35ºC with a maximum relative humidity of 75%.
+
+Weight
+110 g aprox
+
+Dimensions / Packaging
+Each filter is supplied with individual packaging in a box of 8 units
+
+EXPIRATION
+The filter properly preserved in its original packaging has an expiration date of 6 years from the date of production. This date is indicated
+on the filter label and its packaging.
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI SpA does not take any responsability for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics
+of its products at any time and without any notice.
+
+www.spasciani.com                                                                                                                                                  2/2

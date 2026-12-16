@@ -1,0 +1,3547 @@
+{
+ "130810000": {
+  "descripcion_tarifa": "SET TURBINA TM 172 2 con Máscara",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low",
+   "ST_113020000_TR2002_CL2_ES"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Set Turbine TM 1702 con máscara TR 2002 CL2 (TPE)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 45
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Tubo corrugado de poliuretano",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Cinturón con acolchado y cinta autoextinguible con hebillas de nailon",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Máscara TR 2002 CL2: facial TPE, visor policarbonato",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Máscara con racor roscado EN 148-1",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Respirador filtrante asistido (PAPR) con motoventilador, batería recargable y dos filtros de partículas o combinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Diseñado para soportar duchas de descontaminación",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Usos: retirada de amianto, ambientes con polvo, fumigación de cultivos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Caudal seleccionable 130 l/min o 170 l/min; 4 LED (batería baja, caudal < 120 l/min, 130, 170)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Alarma acústica si el caudal baja de 120 l/min (filtros colmatados o tubo obstruido)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Filtros: 100 P3 R, 202 A2B2P3 R D, 202 A2B2E2P3 R D",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Máscara incluida TR 2002 CL2: EN 136:1998 clase 2",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia del set: datos del catálogo Spasciani 2024 en inglés (p. 41-45) más la ficha de la máscara TR 2002 CL2. El catálogo no cita la norma del equipo turbo (EN 12941) ni su clase TM. La tarifa escribe «TM 172 2»; el catálogo, «TM 1702»."
+ },
+ "130860000": {
+  "descripcion_tarifa": "SET TURBINA CFU con Casco Pantalla",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   },
+   {
+    "v": "EN 397",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase de protección TH2",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Pantalla de policarbonato abatible",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   },
+   {
+    "v": "Casco rígido (EN 397)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Respirador filtrante asistido (PAPR) con motoventilador, batería recargable y dos filtros de partículas o combinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Diseñado para soportar duchas de descontaminación",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Usos: retirada de amianto, ambientes con polvo, fumigación de cultivos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Caudal seleccionable 130 l/min o 170 l/min; 4 LED (batería baja, caudal < 120 l/min, 130, 170)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Alarma acústica si el caudal baja de 120 l/min (filtros colmatados o tubo obstruido)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Filtros: 100 P3 R, 202 A2B2P3 R D, 202 A2B2E2P3 R D",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Arnés de cabeza regulable; visor amplio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   },
+   {
+    "v": "Usos: amolado, construcción, rascado, tratamientos químicos, fundición, agricultura",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia: datos del catálogo Spasciani 2024 en inglés (p. 41-44). El catálogo dice TH2 pero no cita la norma del equipo turbo (EN 12941)."
+ },
+ "130870000": {
+  "descripcion_tarifa": "SET TURBINA FU con Capuz Ligero",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase de protección TH2",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Capuz con cubierta elástica de nailon recubierto de PU",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   },
+   {
+    "v": "Visor abatible de policarbonato (impacto según EN 166)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Respirador filtrante asistido (PAPR) con motoventilador, batería recargable y dos filtros de partículas o combinados",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Diseñado para soportar duchas de descontaminación",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Usos: retirada de amianto, ambientes con polvo, fumigación de cultivos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Caudal seleccionable 130 l/min o 170 l/min; 4 LED (batería baja, caudal < 120 l/min, 130, 170)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Alarma acústica si el caudal baja de 120 l/min (filtros colmatados o tubo obstruido)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Filtros: 100 P3 R, 202 A2B2P3 R D, 202 A2B2E2P3 R D",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   },
+   {
+    "v": "Usos: protección de ojos y cara (construcción, fundición, soldadura)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia: datos del catálogo Spasciani 2024 en inglés (p. 41-44). El catálogo dice TH2 pero no cita la norma del equipo turbo (EN 12941)."
+ },
+ "130880000": {
+  "descripcion_tarifa": "SET TURBINA H con CAPUZ",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El modelo H con capuz no aparece en el catálogo Spasciani 2024 ni en ninguna ficha."
+ },
+ "130890000": {
+  "descripcion_tarifa": "SET TURBINE PARA AMIANTO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "No hay ficha. El catálogo 2024 (p. 43) presenta el TURBINE TM 1708 con TR 82 como «específico para amianto», pero con otros P/N (13083xxxx/13084xxxx/13085xxxx); no se puede confirmar que sea este set."
+ },
+ "124150000": {
+  "descripcion_tarifa": "FILTRO 100 P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "100 P3 R",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa de plástico azul de 100 mm de diámetro, antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Disco filtrante plisado de alta eficiencia clase P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Eficiencia del filtro 99,99 %; prestaciones a 170 l/min",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 43
+   },
+   {
+    "v": "Reutilizable más de un turno; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Accesorio de los sets Turbine",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia: datos del catálogo Spasciani 2024 en inglés (p. 32, 41-45). El catálogo no cita la norma de ensayo del filtro (EN 12941 / EN 14387 / EN 143)."
+ },
+ "123320000": {
+  "descripcion_tarifa": "FILTRO 202 A2B2P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "202 A2B2P3 R D",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa de plástico azul de 100 mm de diámetro, antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carbón activo granular + disco plisado P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Filtros combinados para 130 l/min con Turbine",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 45
+   },
+   {
+    "v": "Reutilizable más de un turno; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Accesorio de los sets Turbine",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia: datos del catálogo Spasciani 2024 en inglés (p. 32, 41-45). El catálogo no cita la norma de ensayo del filtro (EN 12941 / EN 14387 / EN 143)."
+ },
+ "123350000": {
+  "descripcion_tarifa": "FILTRO 202 A2B2E2P3",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "202 A2B2E2P3 R D",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Carcasa de plástico azul de 100 mm de diámetro, antichoque y antidisolvente",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Carbón activo granular + disco plisado P3",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Rosca estándar EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Filtros combinados para 130 l/min con Turbine",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 45
+   },
+   {
+    "v": "Reutilizable más de un turno; posibilidad de desinfección",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 32
+   },
+   {
+    "v": "Accesorio de los sets Turbine",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 41
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha propia: datos del catálogo Spasciani 2024 en inglés (p. 32, 41-45). El catálogo no cita la norma de ensayo del filtro (EN 12941 / EN 14387 / EN 143)."
+ },
+ "143000000": {
+  "descripcion_tarifa": "TURBINA 170",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Caudal seleccionable 130 l/min o 170 l/min; 4 LED (batería baja, caudal < 120 l/min, 130, 170)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Alarma acústica si el caudal baja de 120 l/min (filtros colmatados o tubo obstruido)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   },
+   {
+    "v": "Botón on/off con selección de caudal en la parte superior",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: datos de la mototurbina del catálogo Spasciani 2024 en inglés (p. 42), sin P/N explícito para la turbina suelta."
+ },
+ "143030000": {
+  "descripcion_tarifa": "TURBINA 170 MOTOR",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio (motor)."
+ },
+ "156520000": {
+  "descripcion_tarifa": "CARGADOR DE BATERIA TURBINE 170 LI-IONE",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cargador de batería 1000 mAh para Turbine 170",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 45
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo listado en el catálogo Spasciani 2024 en inglés (p. 45)."
+ },
+ "143120000": {
+  "descripcion_tarifa": "PACK BATERIA TURBINE",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "156580000": {
+  "descripcion_tarifa": "CINTURON CON ACOLCHADO PARA TURBINA 170",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cinturón con acolchado y cinta autoextinguible con hebillas de nailon",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 42
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 (p. 42) sin P/N explícito del cinturón."
+ },
+ "156780000": {
+  "descripcion_tarifa": "CINTURON EN PVC",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "PVC",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 43
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Fácil de descontaminar bajo la ducha",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 43
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 41, 43, 45)."
+ },
+ "911020000": {
+  "descripcion_tarifa": "CINTURON",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "113020000": {
+  "descripcion_tarifa": "MASCARA TR 2002 CL2 VISOR POLICARBONATO AZUL",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_113020000_TR2002_CL2_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara entera clase 2 (EN 136:1998)",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Grupo conector con membrana de expiración, dispositivo fónico y válvula de inhalación",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: TPE",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés de cabeza: EPDM (cinco brazos)",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "580 g aprox.",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no apta para ERA de sobrepresión ni equipos sin racor EN 148-1",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190, respirador turbo alimentado y cartuchos serie 2000 con adaptador DUPLA 157900000",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior NaCl medida 0,003 % (máx. 0,05 %)",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia inspiración 95 l/min: 0,9 mbar (máx. 1,5); espiración 1,9 mbar (máx. 3,0)",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   },
+   {
+    "v": "Visor panorámico; doble borde de contacto facial",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 y +50 °C, HR < 80 %",
+    "f": "ST_113020000_TR2002_CL2_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "231000000": {
+  "descripcion_tarifa": "FU Capuz Ligero",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase de protección TH2 (Turbine FU)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Capuz con cubierta elástica de nailon recubierto de PU",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   },
+   {
+    "v": "Visor abatible de policarbonato",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: datos del capuz Turbine FU en el catálogo Spasciani 2024 en inglés (p. 44); la clase TH2 es del conjunto con turbina."
+ },
+ "231000006": {
+  "descripcion_tarifa": "H CAPUZ",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Capuz H: no aparece en el catálogo ni en ninguna ficha."
+ },
+ "133500100": {
+  "descripcion_tarifa": "CFU CASCO CON PANTALLA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [
+   {
+    "v": "EN 166",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   },
+   {
+    "v": "EN 397",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase de protección TH2 (Turbine CFU)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Casco rígido con pantalla de policarbonato abatible",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 44
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: datos del casco Turbine CFU en el catálogo Spasciani 2024 en inglés (p. 44); la clase TH2 es del conjunto con turbina."
+ },
+ "118430000": {
+  "descripcion_tarifa": "TUBO CORRUGADO TUR 803 EN 148",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tubo corrugado para máscara de la gama Turbine; se extiende hasta el doble de su longitud",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 45
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 45)."
+ },
+ "118420000": {
+  "descripcion_tarifa": "TUBO CORRUGADO TUR 802 CFU",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tubo corrugado para capuces de la gama Turbine; se extiende hasta el doble de su longitud",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 45
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 45)."
+ },
+ "118450000": {
+  "descripcion_tarifa": "TUBO CORRUGADO TUR 802 H/FU",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "157760000": {
+  "descripcion_tarifa": "BANDA CONFORT/SUDADERA FU/H",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "157730000": {
+  "descripcion_tarifa": "SET PANTALLA POLICARBONATO FY/H (conf. 5 piezas)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "157750000": {
+  "descripcion_tarifa": "SET DE AURICULARES Y BARBILLA FU",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "157740000": {
+  "descripcion_tarifa": "SET H CAPUZ",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "13350010I": {
+  "descripcion_tarifa": "CFU/FU - CUBRE TUBO TUR TH 2070 EN PROBAN",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "13350010G": {
+  "descripcion_tarifa": "CFU/FU - TORICA A BAYONETA PARA TUBO TUR TH 2070",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "13350010H": {
+  "descripcion_tarifa": "CFU/FU - FILM PROTECTOR VISOR (conf. 50 piezas)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "13350010A": {
+  "descripcion_tarifa": "CFU - ARNES",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "13350010E": {
+  "descripcion_tarifa": "CFU - PANTALLA POLICARBONATO (conf. 5 piezas)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio."
+ },
+ "14000ECO0": {
+  "descripcion_tarifa": "RESPIRADOR AISLANTE DE AIRE FRESCO DUCT ECO (sin máscara)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "DUCT ECO: no asistido (solo fuerza pulmonar)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 51
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Respirador aislante de aire fresco con máscara completa para espacios confinados con falta de oxígeno (tanques, silos, pozos, alcantarillas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 51
+   },
+   {
+    "v": "Requiere aire no contaminado del exterior del área de trabajo",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 51
+   },
+   {
+    "v": "Manguera de alimentación de PVC en espiral de 10 m; se pueden unir varias",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 52
+   },
+   {
+    "v": "Máscaras Spasciani compatibles certificadas EN 136:1998: TR 2002 CL3, TR 82, TR 2002 CL2, TR 82 antirayado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 52
+   },
+   {
+    "v": "Maleta de transporte de ABS",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 51
+   },
+   {
+    "v": "Longitud total máxima de manguera: 20 m",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 52
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: catálogo Spasciani 2024 en inglés (p. 51-53). No cita la norma del equipo (EN 138) ni la clase. Se vende sin máscara."
+ },
+ "14001ECO0": {
+  "descripcion_tarifa": "RESPIRADOR AISLANTE DE AIRE FRESCO ASISTIDO DUCT A ECO (sin máscara)",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "DUCT A ECO: asistido con soplante eléctrico",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 51
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de descarga del exceso de aire",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   }
+  ],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Conector de bayoneta",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Respirador aislante de aire fresco con máscara completa para espacios confinados con falta de oxígeno (tanques, silos, pozos, alcantarillas)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 51
+   },
+   {
+    "v": "Requiere aire no contaminado del exterior del área de trabajo",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 51
+   },
+   {
+    "v": "Manguera de alimentación de PVC en espiral de 10 m; se pueden unir varias",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 52
+   },
+   {
+    "v": "Máscaras Spasciani compatibles certificadas EN 136:1998: TR 2002 CL3, TR 82, TR 2002 CL2, TR 82 antirayado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 52
+   },
+   {
+    "v": "Maleta de transporte de ABS",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 51
+   },
+   {
+    "v": "El soplante puede alimentar a dos operarios a la vez",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   },
+   {
+    "v": "Longitud máxima: 60 m con un operario, 30 m con dos",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 52
+   },
+   {
+    "v": "Si se apaga el soplante se puede seguir respirando (con más esfuerzo) y salir de la zona",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   },
+   {
+    "v": "Filtro de aire en el soplante",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: catálogo Spasciani 2024 en inglés (p. 51-53). No cita la norma del equipo (EN 138) ni la clase. Se vende sin máscara."
+ },
+ "112190000": {
+  "descripcion_tarifa": "MASCARA TR 82 VISOR POLICARBONATO",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_112190000_TR_82_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara clase 3 (EN 136:1998)",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación y válvula de inspiración integradas en el grupo conector",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés: EPDM (cinco brazos)",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "570 g aprox.",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no apta para ERA de sobrepresión ni equipos sin racor EN 148-1",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo alimentado",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior SF6 medida < 0,03 % (máx. 0,05 %)",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia inspiración 95 l/min: 0,5 mbar (máx. 1,5); espiración 2,2 mbar (máx. 3,0)",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 y +50 °C, HR < 80 %",
+    "f": "ST_112190000_TR_82_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "14017ECO0": {
+  "descripcion_tarifa": "TUBO DE ALIMENTACION - TRAMO 10 m",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "PVC en espiral",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 52
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de 10 m; se pueden unir varios (20 m DUCT ECO; 60 m/30 m DUCT A ECO con 1/2 operarios)",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 52
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 51-52)."
+ },
+ "118440000": {
+  "descripcion_tarifa": "TUBO CORRUGADO TUR 900",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Moldeado con aditivo que lo hace resistente a la llama",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tubo corrugado para DUCT",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 53). El catálogo p. 51 lista otro tubo para DUCT (118750000 TUR TM 2090 V0)."
+ },
+ "911200000": {
+  "descripcion_tarifa": "ARNES PARA DUCT",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Solo aparece listado (sin datos) en el catálogo 2024, p. 51."
+ },
+ "156790000": {
+  "descripcion_tarifa": "CONECTOR CON TAPON PARA DUCT ECO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo 2024 lista el colector con tapón para DUCT ECO con otro P/N (14010ECO0), sin datos."
+ },
+ "156840000": {
+  "descripcion_tarifa": "CONECTOR CON VALVULA PARA DUCT A ECO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "El catálogo 2024 lista el colector con válvula para DUCT A ECO con otro P/N (14011ECO0), sin datos."
+ },
+ "157610000": {
+  "descripcion_tarifa": "TURBINE ELECTRICA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Soplante eléctrico del DUCT A ECO; puede alimentar a dos operarios a la vez",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   },
+   {
+    "v": "Lleva filtro de aire",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 53
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 51, 53)."
+ },
+ "140020000": {
+  "descripcion_tarifa": "SET 2 PREFILTROS TURBINE ELECTRICA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156530000": {
+  "descripcion_tarifa": "FILTRO PARA DUCT ECO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156560000": {
+  "descripcion_tarifa": "PIQUETAS DE FIJACION",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "14016ECO0": {
+  "descripcion_tarifa": "KIT 2nd USUARIO DUCT A ECO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "945030000": {
+  "descripcion_tarifa": "CAJA AZUL EN PLASTICO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "157630000": {
+  "descripcion_tarifa": "SET DE 5 FILTROS DUCT",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "103000000": {
+  "descripcion_tarifa": "RC4 RESPIRADOR CAPUZ CON SEMIMASCARA",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Respirador filtrante con capuz y semimáscara",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Capuz de alta durabilidad",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Con filtro P3 protege cara y vías respiratorias de esquirlas, humos y polvo; chorreado ligero",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: catálogo Spasciani 2024 en inglés (p. 47-48). No cita normas."
+ },
+ "1310200CJ": {
+  "descripcion_tarifa": "SET ACS 951 MASCARA CON CAPUZ PROTECTOR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Respirador aislante de aire comprimido de flujo continuo para chorreado abrasivo con máscara y capuz",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dos válvulas de exhalación protegidas por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Doble lente de policarbonato y vidrio, fácilmente sustituible",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Capuz cosido a la máscara que protege hasta la cintura; chaleco protector",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Dos conductos integrados que barren las lentes con aire para evitar el empañamiento",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Arnés de cabeza exterior con hebillas autoajustables",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: catálogo Spasciani 2024 en inglés (p. 47, 49). No cita normas (EN 14594)."
+ },
+ "1315100CJ": {
+  "descripcion_tarifa": "SET ACS 952 CASCO CON PROTECTOR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Respirador aislante de aire comprimido de flujo continuo para chorreado abrasivo con casco y chaleco",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dos válvulas de exhalación protegidas por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Arnés regulable de talla 55 a 61",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casco de material resistente al impacto",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Doble visor: interior policarbonato, exterior vidrio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Chaleco de tejido plastificado resistente cosido a la junta de goma del casco",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Conducto que barre el visor con aire para evitar el empañamiento",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Barboquejo elástico con hebilla corredera",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: catálogo Spasciani 2024 en inglés (p. 47, 49). No cita normas (EN 14594)."
+ },
+ "1300000EC": {
+  "descripcion_tarifa": "AC 190 MASCARA TR 82",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Equipo de línea de aire comprimido de flujo continuo con máscara completa TR 82 y regulador de caudal",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Enchufes rápidos universales para la manguera de alimentación",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   },
+   {
+    "v": "Uso con máscaras con racor EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Regulador AC 95: caudal continuo regulable con mando; alarma (silbato) si el caudal baja de 120 l/min",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   },
+   {
+    "v": "Regulador montado en placa con cinturón; rosca para filtro silenciador EOD 55",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   },
+   {
+    "v": "Uso en plantas químicas y entornos industriales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha del equipo: catálogo Spasciani 2024 en inglés (p. 47-48). No cita la norma del equipo (EN 14594) ni su clase. Para la máscara ver la ficha de la TR 82 (112190000), aunque el catálogo no dice qué versión lleva el set."
+ },
+ "1300100CJ": {
+  "descripcion_tarifa": "AC 190 MASCARA TR 2002",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Equipo de línea de aire comprimido de flujo continuo con máscara completa TR 2002 y regulador de caudal",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Enchufes rápidos universales para la manguera de alimentación",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   },
+   {
+    "v": "Uso con máscaras con racor EN 148-1",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Regulador AC 95: caudal continuo regulable con mando; alarma (silbato) si el caudal baja de 120 l/min",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   },
+   {
+    "v": "Regulador montado en placa con cinturón; rosca para filtro silenciador EOD 55",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   },
+   {
+    "v": "Uso en plantas químicas y entornos industriales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha del equipo: catálogo Spasciani 2024 en inglés (p. 47-48). No cita la norma del equipo (EN 14594) ni su clase. Para la máscara ver la ficha de la TR 2002 CL2 (113020000), aunque el catálogo no dice qué versión lleva el set."
+ },
+ "231000002": {
+  "descripcion_tarifa": "AC FU Capuz Ligero",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Capuz para línea de aire: no aparece en el catálogo ni en ninguna ficha."
+ },
+ "231000008": {
+  "descripcion_tarifa": "AC H CAPUZ",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Capuz para línea de aire: no aparece en el catálogo ni en ninguna ficha."
+ },
+ "156540000": {
+  "descripcion_tarifa": "AC 190 VALVULA SOBRE PRESION",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "118410000": {
+  "descripcion_tarifa": "AC190 TUR 801 TUBO CORRUGADO EN 148-1",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "112240000": {
+  "descripcion_tarifa": "AC 190 MASCARA TR 82 VISOR ANTIRAYADO",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "ST_112240000_TR_82_antisfriso_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 136:1998",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Máscara clase 3 (EN 136:1998)",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Válvula de exhalación y válvula de inspiración integradas en el grupo conector",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Facial: EPDM",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Visor: policarbonato con tratamiento antirayado y antidisolvente",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Arnés: EPDM (cinco brazos)",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Semimáscara interna: TPE",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   },
+   {
+    "v": "Cinta de espera: PVC",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "570 g aprox.",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Racor roscado EN 148-1",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Máscara a presión negativa; no apta para ERA de sobrepresión ni equipos sin racor EN 148-1",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso con filtros, línea de aire AC190 y respirador turbo alimentado",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Fuga hacia el interior SF6 medida < 0,03 % (máx. 0,05 %)",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia inspiración 95 l/min: 0,5 mbar (máx. 1,5); espiración 2,2 mbar (máx. 3,0)",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -20 y +50 °C, HR < 80 %",
+    "f": "ST_112240000_TR_82_antisfriso_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "9321000CJ": {
+  "descripcion_tarifa": "AC/ACS AC95 REGULADOR DE CAUDAL",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Enchufes rápidos universales",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Regulador AC 95: caudal continuo regulable con mando; alarma (silbato) si el caudal baja de 120 l/min",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   },
+   {
+    "v": "Regulador montado en placa con cinturón; rosca para filtro silenciador EOD 55",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   },
+   {
+    "v": "Uso con máscaras con racor EN 148-1 y con capuces de protección química o de chorreado",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 48)."
+ },
+ "129000000": {
+  "descripcion_tarifa": "AC/ACS FILTRO SILENCIADOR EOD55 PARA AC/ACS",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Filtro silenciador EOD 55: amortigua el ruido del flujo y filtra contaminantes residuales (aceite, polvo) de las mangueras",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 48
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 48)."
+ },
+ "156850000": {
+  "descripcion_tarifa": "AC/ACS CONECTOR RAPIDO HEMBRA A ROSCA R 3/8\" EC",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156500000": {
+  "descripcion_tarifa": "ACS 952 SET VALVULAS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "617600000": {
+  "descripcion_tarifa": "ACS 951 PACK 20 LENTES INT. POLIC.D.65",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "901350000": {
+  "descripcion_tarifa": "ACS 951 PACK 50 LENTES EXTERNAS CRISTAL",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "132050000": {
+  "descripcion_tarifa": "ACS 951 MASCARA CON CAPUZ PROTECTOR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Respirador aislante de aire comprimido de flujo continuo para chorreado abrasivo con máscara y capuz",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dos válvulas de exhalación protegidas por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Doble lente de policarbonato y vidrio, fácilmente sustituible",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Capuz cosido a la máscara que protege hasta la cintura; chaleco protector",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Dos conductos integrados que barren las lentes con aire para evitar el empañamiento",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Arnés de cabeza exterior con hebillas autoajustables",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: componente máscara-capuz del ACS 951, datos del catálogo Spasciani 2024 en inglés (p. 49). No cita normas."
+ },
+ "156570000": {
+  "descripcion_tarifa": "ACS 951 ARNES DE CABEZA R72",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "133600000": {
+  "descripcion_tarifa": "ACS 952 CASCO CON PROTECTOR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Respirador aislante de aire comprimido de flujo continuo para chorreado abrasivo con casco y chaleco",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "valvula": [
+   {
+    "v": "Dos válvulas de exhalación protegidas por tapa",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "tallas": [
+   {
+    "v": "Arnés regulable de talla 55 a 61",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casco de material resistente al impacto",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Doble visor: interior policarbonato, exterior vidrio",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Chaleco de tejido plastificado resistente cosido a la junta de goma del casco",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Conducto que barre el visor con aire para evitar el empañamiento",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   },
+   {
+    "v": "Barboquejo elástico con hebilla corredera",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha: componente casco con protector del ACS 952, datos del catálogo Spasciani 2024 en inglés (p. 49). No cita normas."
+ },
+ "134520000": {
+  "descripcion_tarifa": "ACS 952 CHALECO PROTECTOR",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Tejido plastificado resistente, cosido a la junta de goma del casco",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 49
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha; catálogo Spasciani 2024 en inglés (p. 49)."
+ },
+ "617610000": {
+  "descripcion_tarifa": "ACS 952/RC4 PACK 20 LENTES POLICARBONATO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "901360000": {
+  "descripcion_tarifa": "ACS 952/RC4 PACK 50 LENTES EXTERNAS CRISTAL",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156210000": {
+  "descripcion_tarifa": "ACS 952 SET MARCO VISOR (5 PCS)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156750000": {
+  "descripcion_tarifa": "ACS 952 ARNES A CABEZA PARA CASCO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "118400000": {
+  "descripcion_tarifa": "ACS 951/952 TUBO CORRUGADO TUR 800",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156550000": {
+  "descripcion_tarifa": "ACS 951/952 CAUDALIMETRO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156510000": {
+  "descripcion_tarifa": "ACS 951/RC4 SET VALVULAS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156090000": {
+  "descripcion_tarifa": "RC4 ARNES DE CABEZA COMPLETO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "156270000": {
+  "descripcion_tarifa": "ACS 952/RC4 SET JUNTAS PARA VISOR",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "157770000": {
+  "descripcion_tarifa": "BANDA CONFORT/SUDADERA ACS952",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "911010000": {
+  "descripcion_tarifa": "CINTURON AC95",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio/accesorio sin ficha."
+ },
+ "1393000CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 10 m c/conectores",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de manguera 8 x 17 de 10 m con conectores",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo listado en el catálogo Spasciani 2024 en inglés (p. 47)."
+ },
+ "1393100CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 20 m c/conectores",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de manguera 8 x 17 de 20 m con conectores",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo listado en el catálogo Spasciani 2024 en inglés (p. 47)."
+ },
+ "1393300CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 30 m c/conectores",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de manguera 8 x 17 de 30 m con conectores",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo listado en el catálogo Spasciani 2024 en inglés (p. 47)."
+ },
+ "1393200CJ": {
+  "descripcion_tarifa": "TRAMO TUBO 50 m c/conectores",
+  "ficha": "solo_catalogo",
+  "fuentes": [
+   "Spasciani_Catalogo_2024_ENG_low"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tramo de manguera 8 x 17 de 50 m con conectores",
+    "f": "Spasciani_Catalogo_2024_ENG_low",
+    "p": 47
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Solo listado en el catálogo Spasciani 2024 en inglés (p. 47)."
+ },
+ "1512400CJ": {
+  "descripcion_tarifa": "FILTRO PARA COMPRESOR DE AIRE UN OPERARIO",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha. El catálogo 2024 (p. 47) solo lista «filter unit for one operator» como 1512400EC (sufijo distinto) y sin datos."
+ },
+ "1512500EC": {
+  "descripcion_tarifa": "FILTRO PARA COMPRESOR DE AIRE DOS OPERARIOS",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Etapa_de_filtrado_1512500EC_ES"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Unidad de filtrado de aire comprimido para dos operarios",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [
+   {
+    "v": "Entrada de aire de ½”",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "Dos conectores rápidos RRF815 para el tubo de alimentación",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Filtro coalescente de partículas (grado SMA) + filtro de carbón para gases y vapores (grado CA)",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "Eliminación de partículas 0,01 µ; eficiencia 99,9999 %",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "Aceite residual a 20 °C: 0,01 mg/m3 (SMA) / 0,005 mg/m3 (CA)",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "Indicador de obstrucción, descargador automático de condensados, reductor regulable con manómetro (5-6 bar por respirador)",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "Presión de alimentación máx. 12 bar (hasta 16 bar sin descargador)",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "No retiene monóxido de carbono ni otros gases inorgánicos",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "Soportes para fijación a pared",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha indica P/N 151250000 (tarifa 1512500EC). No cita normas (EN 12021)."
+ },
+ "1512600EC": {
+  "descripcion_tarifa": "FILTRO PARA COMPRESOR DE AIRE 2/3 OPERARIOS",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Sin ficha. El catálogo 2024 (p. 47) solo lo lista como «filter unit up to three operators». La ficha Etapa_de_filtrado_1512500EC_ES es la del modelo de dos operarios."
+ },
+ "151240100": {
+  "descripcion_tarifa": "CARTUCHO DE COALESCENCIA PARA UN FILTRANTE",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio; solo listado en catálogo 2024 p. 47."
+ },
+ "151240200": {
+  "descripcion_tarifa": "CARTUCHO DE CARBON PARA UN FILTRANTE",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [
+   "normas",
+   "clase",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Recambio; solo listado en catálogo 2024 p. 47."
+ },
+ "151250100": {
+  "descripcion_tarifa": "CARTUCHO COALESCENCIA PARA 2/3 OPERARIOS",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Etapa_de_filtrado_1512500EC_ES"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Cartucho coalescente EAL1415SMA (recambio de la unidad de dos operarios)",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Grado SMA: eliminación de partículas 0,01 µ; eficiencia 99,9999 %; aceite residual 0,01 mg/m3",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "ΔP inicial limpio y seco 100 mbar",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha es de la unidad de filtrado para DOS operadores (P/N 151250000) y cita este cartucho como recambio; la tarifa dice «2/3 operarios»."
+ },
+ "151250200": {
+  "descripcion_tarifa": "CARTUCHO DE CARBON PARA 2/3 OPERARIOS",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Etapa_de_filtrado_1512500EC_ES"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "Cartucho de carbón activo EAL1415CA (recambio de la unidad de dos operarios)",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Grado CA: filtración de gas-vapor 0,01 µ; eficiencia 99,9999 %; aceite residual 0,005 mg/m3",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "ΔP inicial limpio y seco 75/150 mbar",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   },
+   {
+    "v": "No retiene monóxido de carbono ni otros gases inorgánicos",
+    "f": "Etapa_de_filtrado_1512500EC_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "valvula",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha es de la unidad de filtrado para DOS operadores (P/N 151250000) y cita este cartucho como recambio; la tarifa dice «2/3 operarios»."
+ }
+}

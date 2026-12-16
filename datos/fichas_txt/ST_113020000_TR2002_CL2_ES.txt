@@ -1,0 +1,95 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FICHAS SPASCIANI_FUERA DE WEB/ST_113020000 TR2002 CL2_ES.pdf
+# Tipo: ficha
+
+=== página 1 ===
+Máscara facial
+TR 2002 CL2
+Cód. 113020000
+
+Máscara entera a presión negativa con racor roscado EN
+148-1 constituida de:
+Facial externo con doble borde de contacto facial, er-
+gonómico y muy adaptable.
+Visor panorámico de gran visibilidad.
+Grupo conector que dispone un solo cuerpo la membrana
+de expiración, el dispositivo fónico, los soportes por-
+taválvulas y la válvula de inhalación.
+Semimascara interna
+Arnés de cabeza de cinco brazos
+Cinta de espera
+
+La máscara puede ser utilizada con:
+Dispositivos a depresión dotados del correspondiente ra-
+cor roscado EN148-1 (filtros, sistemas de línea de aire tipo
+AC190, respirador turbo alimentado, etc.. )
+Cartuchos Spasciani serie 2000, utilizables a pares y mon-
+tados en la máscara por medio del adaptador DUPLA cód.
+157900000.
+
+
+INFORMACION TECNICA:
+
+Resistencia respiratoria
+        Flujo		 Inspiración (mbar)			                                  Espirazione (mbar)
+    de prueba            Max Norma		 Medición                  Max                 Medición Norma
+25 cicli/min x 2 l/ciclo    2.5		                              3.0		                      1.9
+      30 l/min              0.5        0.3
+      95 l/min              1.5        0.9
+
+Perdida de hermeticidad hacia el interior:
+     Aerosol		                Max perdida hacia el                Penetración medida %
+    de prueba                  interior permitida %             (media de 10 repeticiones)
+       NaCl                             0.05                             0.003
+
+
+
+
+www.spasciani.com                                                                              1/2
+
+=== página 2 ===
+Máscara facial
+TR 2002 CL2
+Cód. 113020000
+
+Limitaciones del uso
+La máscara no puede ser utilizada con equipos autónomos de sobre presión ni con dispositivos que no dispongan
+del racor EN 148-1.
+
+CLASIFICACION
+Máscara entera de clase 2 según la norma EN 136:1998 y conforme a las disposiciones Reglamento EPI
+(UE) 2016/425.
+
+MARCADO
+
+
+
+MATERIAL
+Facial:                                  TPE
+Visor:                                   Policarbonato
+Arnés de cabeza:                         EPDM
+Semimascara interna:                     TPE
+Cinta de espera:                         PVC
+
+ALMACENAMIENTO
+Almacenar a temperatura comprendida entre -20 y +50 °C y con humedad relativa inferior a 80%.
+
+PESO
+580 g aprox.
+
+DIMENSIONES / CONFECCION:
+La máscara está confeccionada en una bolsa de polietileno y dentro de una caja individual de cartón que tiene las
+siguientes dimensiones 250x190x140 mm.
+La máscara se vende en cajas de 6 unidades con las siguientes dimensiones 510x440x210 mm.
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestro pagina Web www.spasciani.
+com
+NOTA: SPASCIANI S.p.A. no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en
+cualquier momento, materiales, características técnicas o cualquier otra cosa, sin aviso previo.
+
+
+
+
+www.spasciani.com                                                                                                              2/2

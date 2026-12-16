@@ -1,0 +1,46 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ENG/RP3001_F_ENG.pdf
+# Tipo: ficha
+
+=== página 1 ===
+RP3001 Series
+ANSI/ASA S3.19-1974 | CE/UKCA EN 352:2020
+NRR 25dB | SNR 30dB
+Three flexible rubber flanges form a secure seal // Reusable
+earplugs can be cleaned with soap and water // Packaged in a
+convenient dispenser box
+
+     RP3001          Hi-Vis Orange
+
+
+Earplug Breakdown
+ Reusable: Yes
+ Metal Detectable: No
+ Size: One size fits most
+ Plug Material: Thermoplastic Rubber (TPR)
+ Plug Dimensions: 2.8 x 1.5 cm
+ Plug Shape: Tapered
+ Cord Color: Hi-Vis Lime
+ Cord Material: Nylon
+ Cord Length: 70 cm
+
+  WARNING: Cancer and Reproductive Harm –P65Warnings.ca.gov
+
+
+Packaging
+RP3001 - Sold Individually | 50 corded pair per box
+
+
+Product Guidelines
+The level of noise entering a person’s ear, when hearing protection is worn as directed is closely approximated by the difference
+between the A-weighted environmental level and the NRR.
+Example: 1. The environmental noise level at the ear is 92 dB(A).
+           2. The NRR is 32 decibels (dB).
+           3. The level of noise entering the ear is approximately equal to 60 dB(A).
+CAUTION: For noise environments dominated by frequencies below 500 Hz, the C-weighted environmental noise level should be used.
+Improper fit of this device will reduce its effectiveness in attenuating noise. Plugs should be inserted with a gentle rocking; twisting
+motion while opposite hand is opening ear canal by pulling the top of ear. Although hearing protectors can be recommended for
+protection against the harmful effects of impulse noise, the Noise Reduction Rating (NRR) is based on the attenuation noise and may
+not be an accurate indicator of the protection attainable against impulsive noise, such as gunfire.
+
+
+    All hearing protection meets ANSI/ASA S3.19-1974 standards. Some options meet European (CE/UKCA EN-352:2002) standards.

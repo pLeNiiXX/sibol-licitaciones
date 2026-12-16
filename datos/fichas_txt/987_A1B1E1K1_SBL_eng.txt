@@ -1,0 +1,96 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ENG/987 FILTERS/987 A1B1E1K1_SBL_eng.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   FILTER
+   Model: 987 A1B1E1K1
+   Cod.: WSB14052015
+
+Filter for organic vapors with boiling point above 65ºC, solvents, inorganic
+gases, acid gases and ammonia.
+The filter must be used in conjunction with the RESPIRATOR I, RESPIRATOR
+II and FIT MASK 987 half mask.
+
+
+
+
+TECHNICAL INFORMATION
+Gas Protection
+
+   Filter type       Class          Test Gas       Concentration          Test Flow    Break concen-        Duration
+                                                      (ppm)                 l/min         tration            (min)
+                                                                                           (ppm)       Standard max / Test
+       A               1             C6H12             1000                  30              10          70              > 70
+       B               1              Cl2              1000                  30             0,5          20              > 20
+                       1              H2S              1000                  30              10          40              > 40
+                       1              HCN              1000                  30              10          25              > 25
+       E               1              SO2              1000                  30                 5        20              > 20
+       K               1              NH3              1000                  30                 5        50              > 50
+
+
+Respiratory resistance
+  Filter type        Class                                    Maximum resistance allowed (mbar)
+                                        30 l/min                 30 l/min               95 l/min              95 l/min
+     ABEK              1              Max Standard                 Test               Max Standard              Test
+                                             1,0                   <1,0                   4,0                  <4,0
+
+
+
+
+Limitations of use
+Do not use in environments with oxygen concentrations below 19.5%. The selection of the filter must be done considering the type of
+contaminant, the capacity of the filter, the leakage of the mask allowed by standard, TLV or TWA and the concentration in the workplace.
+
+
+
+
+www.spasciani.com                                                                                                                  1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    FILTER
+    Model: 987 A1B1E1K1
+    Cod.: WSB14052015
+
+Classification
+Filter in accordance with the provisions of Regulation (EU) 2016/425. Combined class 1 filter for gas protection according to EN 14387:
+2008. Identifying label coloration: brown, gray, yellow, green.
+
+Marking
+
+
+Material
+Body: Activated carbon interior.
+Case: ABS
+
+Storage
+Store at a temperature between -5ºC y +35ºC with a maximum relative humidity of 75%.
+
+Weight
+120 g aprox
+
+Dimensions / Packaging
+Each filter is supplied with individual packaging in a box of 10 units
+
+EXPIRATION
+The filter properly preserved in its original packaging has an expiration date of 6 years from the date of production. This date is indicated
+on the filter label and its packaging.
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI SpA does not take any responsability for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics
+of its products at any time and without any notice.
+
+www.spasciani.com                                                                                                                                                  2/2

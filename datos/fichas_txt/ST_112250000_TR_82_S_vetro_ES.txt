@@ -1,0 +1,91 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FICHAS SPASCIANI_FUERA DE WEB/ST_112250000 TR 82 S vetro_ES.pdf
+# Tipo: ficha
+
+=== página 1 ===
+MÁSCARA TR 82 EN SILICONA
+ CON VISOR DE SEGURIDAD
+ CÓD. 112250000
+Máscara a presión negativa con racor roscado EN148-1 consti-
+tuida de:
+•Facial externo estampado
+•Visor panorámico de gran visibilidad
+•Grupo que reúne en un solo cuerpo de material plástico el
+racor para el filtro u equipo autónomo, la válvula de exhalación, la
+válvula de inspiración y la capsula del dispositivo fónico.
+•Semimascara interna
+•Arnés de cabeza de cinco brazos
+•Cinta de espera
+
+La máscara puede ser utilizada con dispositivos a depresión
+dotados del correspondiente racor roscado EN148-1.
+
+
+
+
+INFORMACION TECNICA:
+
+Resistencia respiratoria
+        Flujo		 Inspiración (mbar)
+Expiración (mbar)
+    de prueba          Norma    Mediciòn                               Norma                 Mediciòn
+25 cicli/min x 2 l/min  ≤ 2.5      1.3                                  ≤ 3.0                  2.2
+      30 l/min          ≤ 0.5      0.1
+      95 l/min          ≤ 1.5      0.5
+
+Perdida de estanqueidad hacia el interior
+       Gas                           Max. perdida hacia                 Penetración máx. medida %
+    de prueba                      el interior permitida %                  (media de 10 pieza)
+       SF6                                   0.05                                  < 0.03
+
+Limitaciones del uso
+La máscara no puede ser utilizada con equipo autónomo a sobre presión ni con dispositivos que no dispongan
+del racor EN 148-1.
+
+CLASIFICACION
+Mascara de clase 3 según la norma EN 136:1998 y conforme a las disposiciones Reglamento EPI (UE)
+2016/425.
+
+
+
+
+ www.spasciani.com                                                                                       1/2
+
+=== página 2 ===
+MÁSCARA TR 82 EN SILICONA
+CON VISOR DE SEGURIDAD
+CÓD. 112250000
+MARCADO
+
+
+
+MATERIAL
+Facial: Silicona                 Silicona
+Visor:                           Cristal - Vidrio
+Arnés:                           EPDM
+Semimascara interna:             TPE
+Cinta de espera:                 PVC
+
+ALMACENAMIENTO
+Almacenar a temperatura comprendida entre -20 y +50 °C con una humedad relativa inferior a 80%
+
+PESO
+675 g aprox.
+
+DIMENSIONES / CONFECCION:
+La máscara se confecciona en bolsa de polietileno con caja unitaria de cartón de las siguientes dimensiones:
+230x175x125 mm.
+Las mascaras vienen suministradas en cajas de múltiplos de 6 unidades, con las siguientes dimensiones:
+470x390x200 mm.
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestro pagina Web www.spasciani.
+com
+NOTA: SPASCIANI S.p.A. no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en
+cualquier momento, materiales, características técnicas o cualquier otra cosa, sin aviso previo.
+
+
+
+
+www.spasciani.com                                                                                                              2/2

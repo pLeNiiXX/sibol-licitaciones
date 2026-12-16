@@ -1,0 +1,100 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ENG/DCMAX_Tapon desechable_SBL_eng.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   DISPOSABLE EAR PLUGS
+   Models: DCMAX 200/ DCMAX 200 CORD/
+   DISPENSER + RECHARGE/ DCMAX 500
+   Cod.: WSB16101002/WSB16101012/
+   WSB16101005/WSB16101008
+
+The range of DCMAX disposable caps have been designed to give a
+high attenuation of external noise, as well as providing comfort due
+to its molded and smooth surface, without roughness. They offer great
+protection at all frequencies. Manufactured with hypoallergenic and
+ergonomically shaped material adapting to all types of ear canals.
+Anatomical, moldable and very hygienic since impurities do not adhere.
+
+
+
+
+TECHNICAL INFORMATION
+
+      Frequency (Hz)         125            250      500       1000       2000       4000      8000
+   Mean Attenuation (dB)     33,0        33,3       36,1       37,1       36,1       41,8       38,5
+  Standard Desviation (dB)    3,7           7,6      7,4        4,7        4,8        3,6       3,9
+  Assumed Protection (dB)    26,3        25,7       28,7       32,4       31,3       38,2       34,6
+
+  H= 33 dB / M= 31 dB/ L=28 dB/ SNR= 34 dB
+
+  Nominal diameter of ear plug: 6-12
+
+
+Limitations for use
+The aforementioned single noise classification (SNR) is based on continuous noise attenuation and these earplugs may not be suitable
+for use in the following cases:
+ Use in intermittent or impulsive noise environments where a high level of attenuation is needed.
+Use in the environment that requires additional attenuation, especially in low frequency conditions.
+
+
+Classification
+It complies with the essential requirements of Regulation (EU) 2016/425 and the general requirements of EN352-2: 2002
+
+
+
+
+www.spasciani.com                                                                                                              1/2
+
+=== página 2 ===
+BY
+
+
+
+
+     DISPOSABLE EAR PLUGS
+     Models: DCMAX 200/ DCMAX 200 CORD/
+     DISPENSER + RECHARGE/ DCMAX 500
+     Cod.: WSB16101002/WSB16101012/
+     WSB16101005/WSB16101008
+
+
+Marking
+
+
+
+
+Material
+Ear Plug : Espuma poliuretano flexible
+Cord : PVC
+
+Storage
+Earplugs should be stored in a cool, dry place, protected from cold and light, stored so that they are protected against dust, grease or
+chemicals.
+
+Weight
+1gr - Without cord
+2.7gr - With cord
+
+
+Dimensions / Confection
+DCMAX 200 and DCMAX 200 Cord
+The sales unit is 200 units (1 box). Box dimensions 20X8.5X22cm
+DCMAX Dispenser + recharge (500 Pairs)
+The sales unit is 1(dispenser + recharge (500 Pairs). Box dimensions 34x23x34cm
+DCMAX500
+The sales unit is 1 bag with 500 pairs. Bag dimensions 40x28x3cm
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestra página WEB www.spasciani.com
+
+NOTA: SPASCIANI SpA no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier momento, materiales,
+características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene caracter orientativo y puede no representar exactamente el productos descrito en el texto.
+
+ www.spasciani.com                                                                                                                                                        2/2

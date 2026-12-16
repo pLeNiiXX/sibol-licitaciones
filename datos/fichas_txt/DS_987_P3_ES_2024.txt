@@ -1,0 +1,94 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ESP/987 FILTERS/DS_987 P3_ES_2024.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   FILTRO
+   Modelo: 987 P3
+   Cod.: WSB14052018
+
+
+Filtros contra polvo, humos y neblinas.
+El filtro está equipado con un conector roscado M86x6 para
+ser utilizado, singularmente, en combinación con las medias
+máscaras FIT MASK 987 y RESPIRATOR I/II .
+
+
+
+
+INFORMACIÓN TÉCNICA
+Resistencia respiratoria
+                                                     Resistencia a la inhalación (mbar)
+ Tipo de filtro      Clase                    30 l/min                              95 l/min
+                                     Max norma         Medida              Max norma         Medida
+       P               3                1,2             0,6                   4,2             2,2
+
+Penetración màxima del filtro
+                                                      Penetración màxima de los aerosoles de ensayo
+ Clasificación
+                             Ensayo con cloruro de sodio 95 l/min (%)                Ensayo con aceite de parafina 95 l/min (%)
+                     Max norma             Medida*             Medida**           Max norma            Medida*            Medida**
+       P3
+                       0,05                0,0031               0,0028              0,05                0,012              0,013
+*Penetración después exposición a 120 mg de aerosol
+**Penetración después exposición a 120 mg de aerosol y después de almacenamiento
+
+Limitaciones de uso
+No utilizar en ambientes con concentraciones de oxígeno inferiores al 19,5 %. La selección del filtro debe realizarse considerando el tipo
+de contaminante, la capacidad del filtro, la fuga de la mascarilla permitida por norma, TLV o TWA y la concentración en el puesto de
+trabajo. El filtro ha superado los ensayos de la norma EN 143:2021, por lo que se considera reutilizable.
+
+Clasificación
+Filtro conforme a las disposiciones del Reglamento (UE) 2016/425, como EPI de categoría 3.
+Filtro de partículas de clase P3 según la norma EN 143:2021.
+Coloración identificativa de la etiqueta: blanco.
+
+
+
+
+www.spasciani.com                                                                                                                    1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    FILTRO
+    Modelo: 987 P3
+    Cod.: WSB14052018
+
+Marcado
+        0099
+
+Material
+Cuerpo: material filtrante plegado
+Caja: ABS
+
+Almacenamiento
+Almacenar a una temperatura comprendida entre -5ºC y +35ºC con una humedad relativa máxima de 75%.
+
+Peso y dimensiones
+Peso: 62 g aprox
+Diámetro: 88 mm aprox
+Altura total con rosca: 30 mm aprox
+
+Confección
+Cada filtro se suministra con un envuelto individual en bolsa de plástico transparente en una caja de cartón de 10 unidades.
+
+Caducidad
+El filtro correctamente conservado en su embalaje original tiene una fecha de caducidad de diez años desde la fecha de producción. Esta
+fecha viene indicada en la etiqueta del filtro y en su embalaje.
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestra página web www.spasciani.com
+NOTA: SIBOL no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier momento, materiales, características
+técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene caracter orientativo y puede no representar exactamente el productos descrito en el texto.
+
+www.spasciani.com                                                                                                                 Rev. 05-2024                2/2

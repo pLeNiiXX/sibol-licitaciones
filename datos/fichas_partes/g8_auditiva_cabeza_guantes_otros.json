@@ -1,0 +1,6046 @@
+{
+ "EPM8010": {
+  "descripcion_tarifa": "Mod 8010. GRIS SNR 30 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "EPM80_series_CE_F_SIBOL_ESP_1"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "SNR 30 dB (H 32 M 29 L 21)",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "NRR 25 dB",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Diadema: POM",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Almohadilla diadema: tela con espuma",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Ajuste diadema: nylon + GF",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Cazoleta y anillo: ABS",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Almohadilla oreja: PVC con espuma",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Inserto: espuma PU",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "250 g",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Atenuación media (dB) 63-8000 Hz: 17,8 / 16,2 / 23,8 / 29,9 / 38,6 / 35,8 / 31,3 / 36,8",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Protección asumida (dB) 63-8000 Hz: 13,5 / 12,5 / 20,9 / 26,4 / 25,7 / 33,0 / 28,7 / 33,2",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Diseño de bajo perfil; diadema plegable y acolchada",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Dimensiones 14 x 15,5 x 9,8 cm; grosor cazoleta 3,6 mm",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   },
+   {
+    "v": "Color gris (también lima EPM8031 y naranja EPM8041 alta visibilidad)",
+    "f": "EPM80_series_CE_F_SIBOL_ESP_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "tallas",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha no cita ninguna norma (EN 352-1), ni certificado ni organismo notificado."
+ },
+ "811004-10P": {
+  "descripcion_tarifa": "Auricular Classic XLS Headband Black PVC 31dB",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "No hay ficha del Classic XLS; solo existe la del Classic HPE (813004-10P, SIBOL_AURICULAR_CLASSIC_HPE_ESP_F)."
+ },
+ "812004-10P": {
+  "descripcion_tarifa": "Auricular Classic EXC Headband Black PVC 32dB",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "No hay ficha del Classic EXC; solo existe la del Classic HPE (813004-10P, SIBOL_AURICULAR_CLASSIC_HPE_ESP_F)."
+ },
+ "813004-10P": {
+  "descripcion_tarifa": "Auricular Classic HPE Headband Black PVC 34dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F"
+  ],
+  "normas": [
+   {
+    "v": "EN 352-1:2020",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "EN 352-3:2020",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "EN 352-4/A1:2005",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "EN 352-8:2008",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "IEC 62368-1 (EN 62368-1+A11)",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "IEC 62133-2:2017",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "Diadema: SNR 34 dB (H 35 M 31 L 26)",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Diadema: NRR 26 dB",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 3
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cazoletas: ABS",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Foam de atenuación: PU",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Anillos de sellado: ABS, PVC, espuma PU",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Diadema: POM",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Brazo soporte copa: PA",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Cubierta de resorte: PP",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Tornillos: acero inoxidable",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "249 g (diadema)",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Directiva 2014/53/UE (equipos de radio)",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Certificado RED: CE 737872 (versiones con diadema y casco)",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Organismo notificado: BSI Países Bajos (NB 2797)",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Nivel de atenuación alto: ruido superior a 110 dB(A)",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Condiciones de funcionamiento: -20 °C a +55 °C",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "REACH",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Insertos y anillos reemplazables con kits de higiene",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Mf diadema (dB) 63-8000 Hz: 19,6 / 24,3 / 25,7 / 31,0 / 34,9 / 36,2 / 40,6 / 39,7",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "APV diadema (dB) 63-8000 Hz: 17,0 / 21,4 / 22,1 / 28,4 / 31,6 / 33,4 / 38,0 / 35,6",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Color negro, anillo de espuma",
+    "f": "SIBOL_AURICULAR_CLASSIC_HPE_ESP_F",
+    "p": 3
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion"
+  ],
+  "aviso": "Es pasivo pero el apartado de certificación cita IEC 62368-1, IEC 62133-2, Directiva RED y el certificado CE 737872 (el mismo de Sharp y left/RIGHT): parece copiado de una ficha de modelo electrónico; confirmar certificado CE del Classic HPE. El encabezado dice «EN APROBACIÓN»."
+ },
+ "51000-04-S": {
+  "descripcion_tarifa": "Auricular left/RIGHT CO Pro Med Headband Black PVC",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "AURICULAR_ELECTRONICO_ESP_F"
+  ],
+  "normas": [
+   {
+    "v": "EN 352-1:2002",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "EN 352-3:2002",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "EN 352-4/A1:2005",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "EN 352-8:2008",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "IEC 62368-1 (EN 62368-1+A11)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "IEC 62133-2:2017",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   }
+  ],
+  "clase": [
+   {
+    "v": "Diadema: SNR 27 dB (H 31 M 24 L 15)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Casco: SNR 27 dB (H 31 M 24 L 16)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Niveles de criterio diadema (dB): H 116 M 108 L 95",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Tallas de cabeza aprobadas S, M, L (cada modelo en talla única)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Cazoletas: ABS",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Diadema: POM",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Almohadillas: PU + PVC",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Muelle de casco, tornillo: acero",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Ajuste de altura, cobertor de muelles: TPE",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Horquillas y soportes: PA",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Espuma de atenuación: PE (poliéter)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "326 g (diadema) / 352 g (casco)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Directiva 2014/53/UE (equipos de radio)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Certificado RED: CE 737872 (versiones con diadema y casco)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Organismo notificado: BSI Países Bajos (NB 2797)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   }
+  ],
+  "otros": [
+   {
+    "v": "Nivel de atenuación medio: ruido de 90 a 110 dB(A)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Sonido ambiente con amplificación; ruido máximo permitido 82 dB",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Baterías 2 x 1,5 V AAA/LR03, autonomía aprox. 400 h",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Entrada AUX para dispositivo externo",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Condiciones de funcionamiento: -20 °C a +55 °C",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Clase IP 44",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "RoHS, WEEE",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Apagado automático (ahorro de batería)",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Mf diadema (dB) 63-8000 Hz: 13,8 / 10,5 / 16,4 / 25,4 / 32,8 / 30,5 / 39,6 / 37,7",
+    "f": "AURICULAR_ELECTRONICO_ESP_F",
+    "p": 3
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": "Ficha «Sordin left/RIGHT CO Pro» (la tarifa dice «CO Pro Med»); la pág. 4 (información de pedido) no tiene texto, así que el P/N 51000-04-S no se ha podido confirmar en la ficha. Existe otra ficha left/RIGHT CC (55000-04, con micrófono y cable) que NO es este producto."
+ },
+ "84000-04-B-S": {
+  "descripcion_tarifa": "Auricular Sharp Headband Black TPE incl. Boom Mic",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SIBOL_AURICULAR_SHARP_ESP_F"
+  ],
+  "normas": [
+   {
+    "v": "EN 352-1:2002",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "EN 352-3:2002",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "EN 352-4/A1:2005",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "EN 352-8:2008",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "IEC 62368-1 (EN 62368-1+A11)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "IEC 62133-2:2017",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   }
+  ],
+  "clase": [
+   {
+    "v": "Diadema, anillo de espuma: SNR 29 dB (H 35 M 26 L 19)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 4
+   },
+   {
+    "v": "Niveles de criterio diadema (dB): H 116,6 M 105,5 L 97,1",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 4
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Tallas de cabeza aprobadas S, M, L (cada modelo en talla única)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 4
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Cazoletas: ABS, TPE",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Espuma de atenuación: PU",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Anillos de sellado de espuma: ABS, PP, TPE, espuma PU",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Diadema: POM",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Brazo soporte copa: PA",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Funda textil: PA, TPU, espuma PE",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Muelle y tornillos: acero inoxidable",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "387 g (diadema, espuma)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Directiva 2014/53/UE (equipos de radio, RED)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Certificado: CE 737872 (versiones con diadema y casco)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Organismo notificado: BSI Países Bajos (NB 2797)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   }
+  ],
+  "otros": [
+   {
+    "v": "Bluetooth 5 multipunto (A2DP, HSP, HFP)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Batería Li-ion recargable 2.000 mAh, aprox. 36 h; carga USB-C",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Condiciones de funcionamiento: -20 °C a +55 °C",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Clase IP 44; micrófono boom IP 67",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "RoHS, RAEE",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 3
+   },
+   {
+    "v": "Sonido ambiente; sonido reproducido limitado a 82 dB",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Radio FM",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Apagado automático",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 2
+   },
+   {
+    "v": "Incluye micrófono boom (versión 84000-04-B-S, diadema, espuma, negro)",
+    "f": "SIBOL_AURICULAR_SHARP_ESP_F",
+    "p": 5
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": ""
+ },
+ "WSB16102001": {
+  "descripcion_tarifa": "AURICULAR a casco SILENTO: 24dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "SILENTO_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 352-3",
+    "f": "SILENTO_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "SNR 24 dB (H 27 M 21 L 14)",
+    "f": "SILENTO_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Atalaje: ABS",
+    "f": "SILENTO_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Cazoletas: ABS",
+    "f": "SILENTO_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Almohadillas: PVC",
+    "f": "SILENTO_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "252 g",
+    "f": "SILENTO_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [
+   {
+    "v": "Se acopla directamente al casco o con el adaptador Screen Holder (casco Kara)",
+    "f": "SILENTO_SBL_esp",
+    "p": 1
+   }
+  ],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Atenuación media (dB) 125-8000 Hz: 11,0 / 17,6 / 22,9 / 26,6 / 30,4 / 32,1 / 33,5",
+    "f": "SILENTO_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Protección asumida (dB) 125-8000 Hz: 6,1 / 13,1 / 19,8 / 23,9 / 26,9 / 27,4 / 25,7",
+    "f": "SILENTO_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Cazoletas ajustables en altura y giratorias",
+    "f": "SILENTO_SBL_esp",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Aparece dos veces en la tarifa (auriculares a casco y accesorios de casco IRIS II, KARA, IDRA). La ficha no cita certificado ni organismo notificado."
+ },
+ "WSB16101005": {
+  "descripcion_tarifa": "Dispensador de tapones. Incluye tapones 500 pares: 34dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "DCMAX_Tapon_desechable_SBL_esp"
+  ],
+  "normas": [
+   {
+    "v": "EN 352-2:2002",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "SNR 34 dB (H 33 M 31 L 28)",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Diámetro nominal del tapón: 6-12",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tapón: espuma de poliuretano flexible",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Cordón: PVC",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "1 g sin cordón; 2,7 g con cordón",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Atenuación media (dB) 125-8000 Hz: 33,0 / 33,3 / 36,1 / 37,1 / 36,1 / 41,8 / 38,5",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Protección asumida (dB) 125-8000 Hz: 26,3 / 25,7 / 28,7 / 32,4 / 31,3 / 38,2 / 34,6",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Material hipoalergénico",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Dispensador + recarga de 500 pares (DCMAX)",
+    "f": "DCMAX_Tapon_desechable_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "PD500R": {
+  "descripcion_tarifa": "500 Pares Tapon Desechable",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "No se ha encontrado ficha de PD500R (500 pares). Las fichas Pyramex disponibles son DP1000 (200 pares) y DP1001 (con cordón)."
+ },
+ "DP1000": {
+  "descripcion_tarifa": "200 Pares Tapon Desechable",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "DP1000_SIBOL_ESP"
+  ],
+  "normas": [],
+  "clase": [
+   {
+    "v": "SNR 38 dB",
+    "f": "DP1000_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "DP1000_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Foam (espuma de celda cerrada)",
+    "f": "DP1000_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Desechable, sin cordón",
+    "f": "DP1000_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "No detectable por metales",
+    "f": "DP1000_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "Color naranja alta visibilidad",
+    "f": "DP1000_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "Dimensión 2,6 x 1,2 cm",
+    "f": "DP1000_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "Caja de 200 pares",
+    "f": "DP1000_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha no cita EN 352-2 ni certificación CE; solo SNR 38 dB."
+ },
+ "DP1001": {
+  "descripcion_tarifa": "100 Pares Tapon Desechable con cordón",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "DP1001_SBL_eng",
+   "DP1001_SIBOL_ESP"
+  ],
+  "normas": [
+   {
+    "v": "ANSI S3.19-1974",
+    "f": "DP1001_SBL_eng",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "SNR 37 dB",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "NRR 31 dB",
+    "f": "DP1001_SBL_eng",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Única",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tapón: espuma de poliuretano",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "Cordón: PVC",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Desechable, con cordón de 112 cm",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "No detectable por metales",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "Tapón naranja alta visibilidad, cordón lima",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "Dimensión 2,6 x 1,2 cm",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   },
+   {
+    "v": "Caja de 100 pares",
+    "f": "DP1001_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha ES no cita norma europea; la inglesa dice que cumple ANSI S3.19 y que «algunas opciones» cumplen CE EN-352:2002, sin precisar si DP1001 es una de ellas."
+ },
+ "RP3001": {
+  "descripcion_tarifa": "50 Pares Tapon Reutilizable con cordón",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "RP3001_CE_HiRes",
+   "RP3001_CE_F_ESP"
+  ],
+  "normas": [
+   {
+    "v": "ANSI S3.19",
+    "f": "RP3001_CE_HiRes",
+    "p": 1
+   },
+   {
+    "v": "CE EN-352:2002 (según la ficha, «algunas opciones»)",
+    "f": "RP3001_CE_HiRes",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "SNR 30 dB",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   },
+   {
+    "v": "NRR 25 dB",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Talla única",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tapón: caucho termoplástico (TPR)",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   },
+   {
+    "v": "Cordón: nailon",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Reutilizable, lavable con agua y jabón",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   },
+   {
+    "v": "Tres bridas",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   },
+   {
+    "v": "No detectable por metales",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   },
+   {
+    "v": "Tapón naranja alta visibilidad, cordón lima de 70 cm",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   },
+   {
+    "v": "Dimensión 1,5 x 2,8 cm",
+    "f": "RP3001_CE_F_ESP",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Sin H/M/L ni certificado CE; la mención a EN 352 es genérica («algunas opciones»)."
+ },
+ "27171-08-S": {
+  "descripcion_tarifa": "TAPON SmartEar Green (M/L)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "No hay ficha SmartEar; la ficha Sordin SoftEar (Ficha_tecnica_sordin) es de otra familia y no incluye estos P/N."
+ },
+ "27170-07-S": {
+  "descripcion_tarifa": "TAPON SmartEar impulse orange (M/L)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "No hay ficha SmartEar; la ficha Sordin SoftEar (Ficha_tecnica_sordin) es de otra familia y no incluye estos P/N."
+ },
+ "EBP3000": {
+  "descripcion_tarifa": "Diadema 27 dB. Paquete de 10 Unidades. NOVEDAD",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "EBP3000_TAPON_DIADEMA_ENG"
+  ],
+  "normas": [
+   {
+    "v": "ANSI S3.19",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   },
+   {
+    "v": "EN 352-2:2002",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "SNR 27",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   },
+   {
+    "v": "NRR 22 dB",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Talla única",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tapón: espuma de poliuretano (PU)",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   },
+   {
+    "v": "Banda: polipropileno (PP)",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Tapones cónicos con banda (diadema)",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   },
+   {
+    "v": "No reutilizable",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   },
+   {
+    "v": "No detectable por metales",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   },
+   {
+    "v": "Tapón naranja alta visibilidad, 2,8 x 1,75 cm",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   },
+   {
+    "v": "Longitud de la banda 16,5 cm",
+    "f": "EBP3000_TAPON_DIADEMA_ENG",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en inglés y sin capa de texto: datos leídos de la imagen del PDF. Sin H/M/L ni certificado CE."
+ },
+ "WSB16101025": {
+  "descripcion_tarifa": "PAR TAPON A MEDIDA PASSTOP OS+. 27 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+   "PASSTOP_OS_SIBOL_ESP"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 352-2:2020",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Passtop O.S+: SNR 30 dB (H 31 M 27 L 26)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "A medida",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Silicona rosa translúcida",
+    "f": "PASSTOP_OS_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Supervisión de la producción según Anexo VIII (módulo D) del Reglamento (UE) 2016/425",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Organismo: QUINTIN Certifications CE2927",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Ref. 2754/2840/159/02/20/0067",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Mf O.S+ (dB) 63-8000 Hz: 27,0 / 25,7 / 24,6 / 26,5 / 26,7 / 33,8 / 31,5 / 36,7",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "APV O.S+ (dB) 63-8000 Hz: 21,3 / 21,2 / 19,8 / 21,7 / 22,9 / 29,3 / 26 / 31,4",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Filtro selectivo intercambiable (O.S+, O.S1, O.S2, O.S3)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Cordón desmontable; marcaje izquierda azul / derecha rojo",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Trazabilidad por número de serie",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Garantía de 6 años",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Compatible con capucha o casco",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion"
+  ],
+  "aviso": "La tarifa dice 27 dB pero la ficha EAROW de 03-11-2025 da SNR 30 dB para O.S+ (la ficha antigua PASSTOP_OS_SIBOL_ESP cita NF EN 352-2:2003). El material solo consta en la ficha antigua."
+ },
+ "WSB16101025B": {
+  "descripcion_tarifa": "PAR TAPONES PASSTOP OS+ BM.27 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+   "PASSTOP_OS_SIBOL_ESP"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 352-2:2020",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Passtop O.S+: SNR 30 dB (H 31 M 27 L 26)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "A medida",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Silicona rosa translúcida",
+    "f": "PASSTOP_OS_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Supervisión de la producción según Anexo VIII (módulo D) del Reglamento (UE) 2016/425",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Organismo: QUINTIN Certifications CE2927",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Ref. 2754/2840/159/02/20/0067",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Mf O.S+ (dB) 63-8000 Hz: 27,0 / 25,7 / 24,6 / 26,5 / 26,7 / 33,8 / 31,5 / 36,7",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "APV O.S+ (dB) 63-8000 Hz: 21,3 / 21,2 / 19,8 / 21,7 / 22,9 / 29,3 / 26 / 31,4",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Filtro selectivo intercambiable (O.S+, O.S1, O.S2, O.S3)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Cordón desmontable; marcaje izquierda azul / derecha rojo",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Trazabilidad por número de serie",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Garantía de 6 años",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Compatible con capucha o casco",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Versión industria alimentaria: color azul + detección magnética (cordón detectable y perla magnética)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion"
+  ],
+  "aviso": "La tarifa dice 27 dB pero la ficha EAROW de 03-11-2025 da SNR 30 dB para O.S+ (la ficha antigua PASSTOP_OS_SIBOL_ESP cita NF EN 352-2:2003). El material solo consta en la ficha antigua. Se asume que «BM» = versión azul con detección magnética; la ficha no usa la sigla BM."
+ },
+ "WSB16101025CO": {
+  "descripcion_tarifa": "PAR TAPON A MEDIDA PASSTOP OS+ CONQUE.27 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+   "PASSTOP_OS_SIBOL_ESP"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 352-2:2020",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Passtop O.S+: SNR 30 dB (H 31 M 27 L 26)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "A medida",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Silicona rosa translúcida",
+    "f": "PASSTOP_OS_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Supervisión de la producción según Anexo VIII (módulo D) del Reglamento (UE) 2016/425",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Organismo: QUINTIN Certifications CE2927",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Ref. 2754/2840/159/02/20/0067",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Mf O.S+ (dB) 63-8000 Hz: 27,0 / 25,7 / 24,6 / 26,5 / 26,7 / 33,8 / 31,5 / 36,7",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "APV O.S+ (dB) 63-8000 Hz: 21,3 / 21,2 / 19,8 / 21,7 / 22,9 / 29,3 / 26 / 31,4",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Filtro selectivo intercambiable (O.S+, O.S1, O.S2, O.S3)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Cordón desmontable; marcaje izquierda azul / derecha rojo",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Trazabilidad por número de serie",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Garantía de 6 años",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Compatible con capucha o casco",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Opción forma concha",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion"
+  ],
+  "aviso": "La tarifa dice 27 dB pero la ficha EAROW de 03-11-2025 da SNR 30 dB para O.S+ (la ficha antigua PASSTOP_OS_SIBOL_ESP cita NF EN 352-2:2003). El material solo consta en la ficha antigua."
+ },
+ "WSB16101025BCO": {
+  "descripcion_tarifa": "PAR TAPONES PASSTOP OS+ BM CONQUE.27 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+   "PASSTOP_OS_SIBOL_ESP"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 352-2:2020",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Passtop O.S+: SNR 30 dB (H 31 M 27 L 26)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "A medida",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Silicona rosa translúcida",
+    "f": "PASSTOP_OS_SIBOL_ESP",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Supervisión de la producción según Anexo VIII (módulo D) del Reglamento (UE) 2016/425",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Organismo: QUINTIN Certifications CE2927",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Ref. 2754/2840/159/02/20/0067",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Mf O.S+ (dB) 63-8000 Hz: 27,0 / 25,7 / 24,6 / 26,5 / 26,7 / 33,8 / 31,5 / 36,7",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "APV O.S+ (dB) 63-8000 Hz: 21,3 / 21,2 / 19,8 / 21,7 / 22,9 / 29,3 / 26 / 31,4",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Filtro selectivo intercambiable (O.S+, O.S1, O.S2, O.S3)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Cordón desmontable; marcaje izquierda azul / derecha rojo",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Trazabilidad por número de serie",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Garantía de 6 años",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Compatible con capucha o casco",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Versión industria alimentaria: color azul + detección magnética (cordón detectable y perla magnética)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Opción forma concha",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OS_ES_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion"
+  ],
+  "aviso": "La tarifa dice 27 dB pero la ficha EAROW de 03-11-2025 da SNR 30 dB para O.S+ (la ficha antigua PASSTOP_OS_SIBOL_ESP cita NF EN 352-2:2003). El material solo consta en la ficha antigua. Se asume que «BM» = versión azul con detección magnética; la ficha no usa la sigla BM."
+ },
+ "WSB16101024OR": {
+  "descripcion_tarifa": "PAR TAPON A MEDIDA PASSTOP OR 1. 32 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 352-2:2020",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Passtop O.R1: SNR 34 dB (H 35 M 32 L 29)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "A medida",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Supervisión de la producción según Anexo VIII (módulo D) del Reglamento (UE) 2016/425",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Organismo: QUINTIN Certifications CE2927",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Ref. 2754/2840/159/02/20/0068",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Mf O.R1 (dB) 63-8000 Hz: 24,2 / 25,5 / 27,6 / 30,5 / 33,5 / 33,0 / 38,5 / 41,4",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "APV O.R1 (dB) 63-8000 Hz: 20,1 / 22,9 / 24,3 / 27,4 / 31,0 / 29,3 / 35,1 / 36,7",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Filtro selectivo intercambiable (O.R+, O.R1, O.R2, O.R3)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Materiales hipoalergénicos, fáciles de limpiar",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Trazabilidad por número de serie",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Garantía de 6 años",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "materiales",
+   "peso",
+   "conexion"
+  ],
+  "aviso": "La tarifa dice 32 dB pero la ficha EAROW de 03-11-2025 da SNR 34 dB para O.R1. Material sin indicar en la ficha 2025 (la antigua PASSTOP_OR_SIBOL_ESP decía «resina acrílica impresa en 3D»; no se usa)."
+ },
+ "WSB16101024BOR": {
+  "descripcion_tarifa": "PAR TAPONES PASSTOP OR 1 BM. 32 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 352-2:2020",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Passtop O.R1: SNR 34 dB (H 35 M 32 L 29)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "A medida",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Supervisión de la producción según Anexo VIII (módulo D) del Reglamento (UE) 2016/425",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Organismo: QUINTIN Certifications CE2927",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Ref. 2754/2840/159/02/20/0068",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Mf O.R1 (dB) 63-8000 Hz: 24,2 / 25,5 / 27,6 / 30,5 / 33,5 / 33,0 / 38,5 / 41,4",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "APV O.R1 (dB) 63-8000 Hz: 20,1 / 22,9 / 24,3 / 27,4 / 31,0 / 29,3 / 35,1 / 36,7",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Filtro selectivo intercambiable (O.R+, O.R1, O.R2, O.R3)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Materiales hipoalergénicos, fáciles de limpiar",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Trazabilidad por número de serie",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Garantía de 6 años",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Versión industria alimentaria: color azul + detección magnética (cordón detectable y perla magnética)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "materiales",
+   "peso",
+   "conexion"
+  ],
+  "aviso": "La tarifa dice 32 dB pero la ficha EAROW de 03-11-2025 da SNR 34 dB para O.R1. Material sin indicar en la ficha 2025 (la antigua PASSTOP_OR_SIBOL_ESP decía «resina acrílica impresa en 3D»; no se usa). Se asume que «BM» = versión azul con detección magnética; la ficha no usa la sigla BM."
+ },
+ "WSB16101024ORCo": {
+  "descripcion_tarifa": "PAR TAPON A MEDIDA PASSTOP OR 1 CONQUE.32 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 352-2:2020",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Passtop O.R1: SNR 34 dB (H 35 M 32 L 29)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "A medida",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Supervisión de la producción según Anexo VIII (módulo D) del Reglamento (UE) 2016/425",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Organismo: QUINTIN Certifications CE2927",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Ref. 2754/2840/159/02/20/0068",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Mf O.R1 (dB) 63-8000 Hz: 24,2 / 25,5 / 27,6 / 30,5 / 33,5 / 33,0 / 38,5 / 41,4",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "APV O.R1 (dB) 63-8000 Hz: 20,1 / 22,9 / 24,3 / 27,4 / 31,0 / 29,3 / 35,1 / 36,7",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Filtro selectivo intercambiable (O.R+, O.R1, O.R2, O.R3)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Materiales hipoalergénicos, fáciles de limpiar",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Trazabilidad por número de serie",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Garantía de 6 años",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "materiales",
+   "peso",
+   "conexion"
+  ],
+  "aviso": "La tarifa dice 32 dB pero la ficha EAROW de 03-11-2025 da SNR 34 dB para O.R1. Material sin indicar en la ficha 2025 (la antigua PASSTOP_OR_SIBOL_ESP decía «resina acrílica impresa en 3D»; no se usa). La ficha O.R no menciona la versión concha (solo la ficha O.S la cita)."
+ },
+ "WSB16101024BORCO": {
+  "descripcion_tarifa": "PAR TAPONES PASSTOP OR 1 BM CONQUE.32 dB",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 352-2:2020",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Passtop O.R1: SNR 34 dB (H 35 M 32 L 29)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "A medida",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "EPI de categoría III",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Supervisión de la producción según Anexo VIII (módulo D) del Reglamento (UE) 2016/425",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Organismo: QUINTIN Certifications CE2927",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Ref. 2754/2840/159/02/20/0068",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Mf O.R1 (dB) 63-8000 Hz: 24,2 / 25,5 / 27,6 / 30,5 / 33,5 / 33,0 / 38,5 / 41,4",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "APV O.R1 (dB) 63-8000 Hz: 20,1 / 22,9 / 24,3 / 27,4 / 31,0 / 29,3 / 35,1 / 36,7",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Filtro selectivo intercambiable (O.R+, O.R1, O.R2, O.R3)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Materiales hipoalergénicos, fáciles de limpiar",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Trazabilidad por número de serie",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Garantía de 6 años",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   },
+   {
+    "v": "Versión industria alimentaria: color azul + detección magnética (cordón detectable y perla magnética)",
+    "f": "2025_11_03_EAROW_Fiche_technique_Passtop_OR_ES_1",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "materiales",
+   "peso",
+   "conexion"
+  ],
+  "aviso": "La tarifa dice 32 dB pero la ficha EAROW de 03-11-2025 da SNR 34 dB para O.R1. Material sin indicar en la ficha 2025 (la antigua PASSTOP_OR_SIBOL_ESP decía «resina acrílica impresa en 3D»; no se usa). Se asume que «BM» = versión azul con detección magnética; la ficha no usa la sigla BM. La ficha O.R no menciona la versión concha (solo la ficha O.S la cita)."
+ },
+ "WSB16101060": {
+  "descripcion_tarifa": "FastMatrix (kit toma de improntas)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Kit de toma de improntas (accesorio); sin ficha."
+ },
+ "WSB10000102": {
+  "descripcion_tarifa": "Casco IDRA blanco",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "IDRA_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 166:2002 (pantalla)",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 170:2003 (pantalla)",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -20 °C; 440V~",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (doble triángulo), ensayo 5.000 V / rigidez 10.000 V",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365: ensayo 20.000 V / rigidez 30.000 V",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Pantalla: clase óptica 2; UV 2-1,2; B; 3; 8; 9; K; N",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza regulable de 49 a 63 cm",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete exterior e interior: poliamida moldeada a presión",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia de tejido trenzado",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Pantalla: policarbonato 1,7 mm, antivaho interior y antiarañazos exterior",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "620 g",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET 2754/0090/158/06/19/0384/ALIENOR",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PR EN50365 14/05125/UTAC",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Protección contra arco eléctrico de cortocircuito en baja tensión",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Vida útil casco + pantalla: 48 meses",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Pantalla 310 x 170 mm",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Barboquejo de 4 puntos con mentonera de serie",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Portalámparas integrado",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Color blanco",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": ""
+ },
+ "WSB10000197": {
+  "descripcion_tarifa": "Casco IDRA 2 blanco",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "IDRA2_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 166:2002 (pantalla)",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 170:2003 (pantalla)",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "GS ET 29 (pantalla)",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -30 °C; 440V~",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (doble triángulo), ensayo 5.000 V / rigidez 10.000 V",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365: ensayo 20.000 V / rigidez 30.000 V",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Pantalla: clase óptica 1; UV 2-1,2; B; 3; 8; 9; K; N",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "GS ET 29: ensayo 4 kA (clase 1); con pasamontañas NOMEX 7 kA (clase 2)",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza ajustable de 49 a 63 cm",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete exterior e interior: ABS moldeado a presión",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia de tejido trenzado",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad; banda de confort 32 cm",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Pantalla: policarbonato 2,2 mm, antivaho interior y antiarañazos exterior",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "650 g",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (casco) 2754/0090/158/04/19/0218/ALIENOR",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PR EN50365 (casco) 14/05125/UTAC",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "AET (pantalla) n° 2009/090/085/04/12/0002/ALUTEC",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Certificado GS ET 29 (pantalla) 12_105-1 (RWE)",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Protección contra arco eléctrico de cortocircuito en baja tensión",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Vida útil casco + pantalla: 48 meses",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Pantalla 330 x 200 mm, bloqueable levantada y en posición de trabajo",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Barboquejo de 4 puntos con mentonera de serie",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Portalámparas integrado",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": ""
+ },
+ "WSB10000240": {
+  "descripcion_tarifa": "Casco IRIS II blanco. C/Ventilación. Gafa incorporada",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "IRIS_2_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 166:2002 (gafas)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 170:2003 (gafas incoloras)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 172/A2:2001 (gafas oscuras)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); LD",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (solo modelo sin ventilación EBT)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Gafas: clase óptica 1; incoloras 2-1,2; oscuras 5-3,1; F",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza regulable de 49 a 63 cm, con banda de confort de 32 cm",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete: ABS moldeado a presión",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia de tejido trenzado",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Casco 360 g; gafas 60 g",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (casco) 2754/0090/158/03/19/0020/ALIENOR",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PREN50365 (casco) 14/05125/UTAC",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "AET (gafas) 0070/090/085/07/05/0049/EXT 01-11-06/INRS",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Gafas integradas clase óptica 1 que permiten el uso de gafas correctoras",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Vida útil: 48 meses",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Fecha de fabricación, fecha límite de uso y lote grabados bajo la visera",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Ventilación regulable (tipo BTP) o sin ventilación (tipo EBT)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": "440V~, EN 50365 y PREN 50365 solo aplican al modelo SIN ventilación (EBT). Este P/N es CON ventilación: no tiene aislamiento eléctrico."
+ },
+ "WSB10000241": {
+  "descripcion_tarifa": "Casco IRIS II blanco. S/Ventilación. Gafa incorporada",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "IRIS_2_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 166:2002 (gafas)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 170:2003 (gafas incoloras)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 172/A2:2001 (gafas oscuras)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); LD",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (solo modelo sin ventilación EBT)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Gafas: clase óptica 1; incoloras 2-1,2; oscuras 5-3,1; F",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza regulable de 49 a 63 cm, con banda de confort de 32 cm",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete: ABS moldeado a presión",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia de tejido trenzado",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Casco 360 g; gafas 60 g",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (casco) 2754/0090/158/03/19/0020/ALIENOR",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PREN50365 (casco) 14/05125/UTAC",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "AET (gafas) 0070/090/085/07/05/0049/EXT 01-11-06/INRS",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Gafas integradas clase óptica 1 que permiten el uso de gafas correctoras",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Vida útil: 48 meses",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Fecha de fabricación, fecha límite de uso y lote grabados bajo la visera",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Ventilación regulable (tipo BTP) o sin ventilación (tipo EBT)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": "440V~, EN 50365 y PREN 50365 solo aplican al modelo SIN ventilación (EBT)."
+ },
+ "WSB10000242": {
+  "descripcion_tarifa": "Casco IRIS II blanco. C/Ventilación C/Porta Tarjetas. Gafa incorporada",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "IRIS_2_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 166:2002 (gafas)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 170:2003 (gafas incoloras)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 172/A2:2001 (gafas oscuras)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT); LD",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (solo modelo sin ventilación EBT)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Gafas: clase óptica 1; incoloras 2-1,2; oscuras 5-3,1; F",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza regulable de 49 a 63 cm, con banda de confort de 32 cm",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete: ABS moldeado a presión",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia de tejido trenzado",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Casco 360 g; gafas 60 g",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (casco) 2754/0090/158/03/19/0020/ALIENOR",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PREN50365 (casco) 14/05125/UTAC",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "AET (gafas) 0070/090/085/07/05/0049/EXT 01-11-06/INRS",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Gafas integradas clase óptica 1 que permiten el uso de gafas correctoras",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Vida útil: 48 meses",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Fecha de fabricación, fecha límite de uso y lote grabados bajo la visera",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Ventilación regulable (tipo BTP) o sin ventilación (tipo EBT)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Versión porta-tarjetas de policarbonato transparente (formato útil 85 x 54 mm)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": "440V~, EN 50365 y PREN 50365 solo aplican al modelo SIN ventilación (EBT). Este P/N es CON ventilación: no tiene aislamiento eléctrico."
+ },
+ "WSB10000119": {
+  "descripcion_tarifa": "Casco KARA blanco. S/Ventilación S/Visera",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "KARA_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT)",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (solo modelo sin ventilación EBT)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza regulable de 49 a 63 cm, con banda de confort de 32 cm",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete: ABS moldeado a presión, con o sin ventilación",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia textil de 4 puntos",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "340 g",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (casco) 2754/0090/158/04/19/0021/ALIENOR",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PR EN50365 (casco) 14/05125/UTAC",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Vida útil: 48 meses",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Fecha de fabricación, fecha límite de uso y lote grabados bajo la visera",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Versión operador de trabajos en altura con barboquejo de 4 puntos (opcional)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": "440V~, EN 50365 y PREN 50365 solo aplican al modelo SIN ventilación (EBT). La ficha habla de «visera corta o larga»; no aclara qué es «C/Visera» o «S/Visera» de la tarifa."
+ },
+ "WSB10000116": {
+  "descripcion_tarifa": "Casco KARA blanco. C/Ventilación S/Visera",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "KARA_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT)",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (solo modelo sin ventilación EBT)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza regulable de 49 a 63 cm, con banda de confort de 32 cm",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete: ABS moldeado a presión, con o sin ventilación",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia textil de 4 puntos",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "340 g",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (casco) 2754/0090/158/04/19/0021/ALIENOR",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PR EN50365 (casco) 14/05125/UTAC",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Vida útil: 48 meses",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Fecha de fabricación, fecha límite de uso y lote grabados bajo la visera",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Versión operador de trabajos en altura con barboquejo de 4 puntos (opcional)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": "440V~, EN 50365 y PREN 50365 solo aplican al modelo SIN ventilación (EBT). Este P/N es CON ventilación: no tiene aislamiento eléctrico. La ficha habla de «visera corta o larga»; no aclara qué es «C/Visera» o «S/Visera» de la tarifa."
+ },
+ "WSB10000124": {
+  "descripcion_tarifa": "Casco KARA blanco. S/Ventilación C/Visera",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "KARA_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT)",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (solo modelo sin ventilación EBT)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza regulable de 49 a 63 cm, con banda de confort de 32 cm",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete: ABS moldeado a presión, con o sin ventilación",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia textil de 4 puntos",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "340 g",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (casco) 2754/0090/158/04/19/0021/ALIENOR",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PR EN50365 (casco) 14/05125/UTAC",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Vida útil: 48 meses",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Fecha de fabricación, fecha límite de uso y lote grabados bajo la visera",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Versión operador de trabajos en altura con barboquejo de 4 puntos (opcional)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": "440V~, EN 50365 y PREN 50365 solo aplican al modelo SIN ventilación (EBT). La ficha habla de «visera corta o larga»; no aclara qué es «C/Visera» o «S/Visera» de la tarifa."
+ },
+ "WSB10000126": {
+  "descripcion_tarifa": "Casco KARA blanco. C/Ventilación C/Visera",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "KARA_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 50365:2002",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PREN 50365",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 397 opcionales: -30 °C; 440V~ (solo modelo sin ventilación EBT)",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 50365: clase 0 (solo modelo sin ventilación EBT)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Banda de cabeza regulable de 49 a 63 cm, con banda de confort de 32 cm",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casquete: ABS moldeado a presión, con o sin ventilación",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cofia textil de 4 puntos",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda de cabeza: polietileno de baja densidad",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "340 g",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (casco) 2754/0090/158/04/19/0021/ALIENOR",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "PV PR EN50365 (casco) 14/05125/UTAC",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Vida útil: 48 meses",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Fecha de fabricación, fecha límite de uso y lote grabados bajo la visera",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Versión operador de trabajos en altura con barboquejo de 4 puntos (opcional)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion"
+  ],
+  "aviso": "440V~, EN 50365 y PREN 50365 solo aplican al modelo SIN ventilación (EBT). Este P/N es CON ventilación: no tiene aislamiento eléctrico. La ficha habla de «visera corta o larga»; no aclara qué es «C/Visera» o «S/Visera» de la tarifa."
+ },
+ "WSB10000107": {
+  "descripcion_tarifa": "Casco 3772 blanco. Alta temperatura (Hasta 150ºC). Ajuste arnés ROTOR",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "3772_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "DIN EN 397",
+    "f": "3772_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Temperaturas hasta +150 °C (solo con equipamiento interno I/79 GW-R)",
+    "f": "3772_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Salpicaduras de metal (MM)",
+    "f": "3772_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Deformación lateral (LD)",
+    "f": "3772_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Talla 1: 52-56 cm; talla 2: 53-61 cm; talla 3: 59-63 cm",
+    "f": "3772_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "UP-GF (poliéster con fibra de vidrio)",
+    "f": "3772_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Banda antisudor de cuero",
+    "f": "3772_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "Aprox. 420 g",
+    "f": "3772_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Cincha de 6 puntos; barboquejo de 4 puntos",
+    "f": "3772_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Canal de lluvia",
+    "f": "3772_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistente a productos químicos y al envejecimiento",
+    "f": "3772_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Colores RAL 9016 (blanco) y otros",
+    "f": "3772_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La tarifa dice ajuste «ROTOR»; la ficha cita equipamiento interno I/79 GD-R o I/79 GW-R y solo el GW-R está ensayado a +150 °C: confirmar cuál lleva este P/N. Sin certificado ni organismo notificado."
+ },
+ "WSB10000239": {
+  "descripcion_tarifa": "Kit Casco Forestal completo",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "KIT_FORESTAL_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 397:2012+A1:2012 (casco)",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 352-3:2020 (auriculares)",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 166 (2001) (visor)",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 1731:2006 (visor)",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Auriculares: SNR 25 dB",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Tamaño único",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Casco de seguridad ABS",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Protector facial de malla",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425 (auriculares y visor)",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Kit: casco + auriculares con clip + barboquejo + protector facial de malla con soporte",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Uso: silvicultura, césped, agricultura, motosierra",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Color casco y auriculares: naranja",
+    "f": "KIT_FORESTAL_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "WSB10000307": {
+  "descripcion_tarifa": "IRIS II, KARA, IDRA, IDRA 2: Lámpara 250 lúmenes",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Energizer Hard Case Pro frontal imantada",
+    "f": "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307",
+    "p": 1
+   },
+   {
+    "v": "250 lúmenes (alta) / 70 lúmenes (baja)",
+    "f": "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307",
+    "p": 1
+   },
+   {
+    "v": "Autonomía 3 h 45 min (alta) / 17 h (baja)",
+    "f": "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307",
+    "p": 1
+   },
+   {
+    "v": "Alcance 60 m (alta) / 30 m (baja)",
+    "f": "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307",
+    "p": 1
+   },
+   {
+    "v": "Estanqueidad IPX4",
+    "f": "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307",
+    "p": 1
+   },
+   {
+    "v": "3 pilas AAA incluidas",
+    "f": "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307",
+    "p": 1
+   },
+   {
+    "v": "Resiste caídas de 7 m; lente irrompible",
+    "f": "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307",
+    "p": 1
+   },
+   {
+    "v": "Módulo desmontable e imantado, cabeza pivotante",
+    "f": "FT_lampe_frontale_HCP_Aimantee_LAMPARA_ENERGIZER_NUEVA_WSB10000307",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "tallas",
+   "materiales",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en francés. Hay otra ficha de lámpara Energizer de 400 lúmenes (ref. 0470MAP) que no coincide con los 250 lúmenes de la tarifa. Sin norma ni certificación (no es EPI; no consta ATEX)."
+ },
+ "WSB10000301": {
+  "descripcion_tarifa": "IRIS II: Gafa. Clase Óptica 1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "IRIS_2_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 166:2002",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 170:2003",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase óptica 1; incolora 2-1,2; F (impacto baja energía 45 m/s)",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [
+   {
+    "v": "60 g",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (gafas) 0070/090/085/07/05/0049/EXT 01-11-06/INRS",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Permite el uso de gafas correctoras",
+    "f": "IRIS_2_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "materiales",
+   "conexion",
+   "organismo notificado"
+  ],
+  "aviso": "Datos de la ficha del casco IRIS 2 (la gafa de recambio no tiene ficha propia). La ficha no dice qué tono es este recambio (cita incolora 2-1,2 y oscura 5-3,1)."
+ },
+ "WSB10000303": {
+  "descripcion_tarifa": "KARA: Gafa de protección incolora",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "KARA_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 166:2002",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 170:2003",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase óptica 1 (en curso); incolora 2-1,2; B (impacto media energía 120 m/s)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Policarbonato con tratamiento antiarañazos",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "40 g",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (gafas) 0070/090/085/07/02/0072/INRS",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Datos de la ficha del casco KARA. La clase óptica 1 figura «en curso»."
+ },
+ "WSB10000312": {
+  "descripcion_tarifa": "KARA : Gafa de protección gris Solar",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "KARA_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 166:2002",
+    "f": "KARA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 172/A2:2001",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Gafa oscura: filtro solar uso industrial 5-3,1 (filtro muy oscuro); B (impacto media energía 120 m/s); clase óptica 1 (en curso)",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Policarbonato con tratamiento antiarañazos",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "40 g",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AET (gafas) 0070/090/085/07/02/0072/INRS",
+    "f": "KARA_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "otros",
+   "organismo notificado"
+  ],
+  "aviso": "Datos de la ficha del casco KARA. La clase óptica 1 figura «en curso»."
+ },
+ "WSB10000302": {
+  "descripcion_tarifa": "IDRA:Visor Policarbonato Antirrayado Antiempañante incoloro. Arco eléctrico. Clase óptica 1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "IDRA_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 166:2002",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "NF EN 170:2003",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase óptica 2; UV 2-1,2; B; 3; 8 (arco eléctrico de cortocircuito); 9; K; N",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Policarbonato 1,7 mm, antivaho interior y antiarañazos exterior",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Dimensiones 310 x 170 mm",
+    "f": "IDRA_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Vida útil casco + pantalla: 48 meses",
+    "f": "IDRA_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "CONTRADICCIÓN: la tarifa dice «clase óptica 1» y la ficha del casco IDRA dice clase óptica 2. Datos de la ficha del casco (sin ficha propia del visor)."
+ },
+ "WSB10000313": {
+  "descripcion_tarifa": "IDRA 2: Visor Policarbonato Antirrayado Antiempañante incoloro. Arco eléctrico. Clase óptica 1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "VISOR_IDRA2_F_FR",
+   "IDRA2_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 166:2002",
+    "f": "VISOR_IDRA2_F_FR",
+    "p": 1
+   },
+   {
+    "v": "GS ET 29",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "Clase óptica 1; UV 2-1.2; B; 3; 8; K",
+    "f": "VISOR_IDRA2_F_FR",
+    "p": 1
+   },
+   {
+    "v": "Además 9 y N según la ficha del casco; GS ET 29 ensayo 4 kA (clase 1)",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Policarbonato inyectado 2,2 mm, antivaho interior y antirrayado exterior",
+    "f": "VISOR_IDRA2_F_FR",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "160 g",
+    "f": "VISOR_IDRA2_F_FR",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "AEUET (écran) n°2754/0090/085/06/22/0295/ALIENOR",
+    "f": "VISOR_IDRA2_F_FR",
+    "p": 1
+   },
+   {
+    "v": "Certificado GS ET 29 (pantalla) 12_105-1 (RWE)",
+    "f": "IDRA2_F_ES",
+    "p": 1
+   }
+  ],
+  "otros": [
+   {
+    "v": "Dimensiones 330 x 200 mm",
+    "f": "VISOR_IDRA2_F_FR",
+    "p": 1
+   },
+   {
+    "v": "Vida útil: 48 meses",
+    "f": "VISOR_IDRA2_F_FR",
+    "p": 1
+   },
+   {
+    "v": "Bloqueable levantado y en posición de trabajo",
+    "f": "VISOR_IDRA2_F_FR",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion"
+  ],
+  "aviso": "Ficha del visor en francés y sin capa de texto (leída de la imagen); los símbolos 9 y N solo constan en la ficha del casco."
+ },
+ "WSB35000114": {
+  "descripcion_tarifa": "IDRA 2: Barboquejo 4 puntos. C/Mentonera C/ Velcro gris",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Barboquejos_2_et_4_points_EN"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013 (rotura de anclajes)",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Tejido sintético; mentonera de elastómero ignífugo V0; cierre velcro",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "4 puntos, color gris (ref. 0360G) para casco IDRA 2",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha del fabricante Auboueix en inglés."
+ },
+ "WSB35000110": {
+  "descripcion_tarifa": "IRIS II, KARA: Barboquejo 2 puntos algodón S/Mentonera",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Barboquejos_2_et_4_points_EN"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013 (rotura de anclajes)",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Algodón con lazos de plástico y costura reforzada",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "2 puntos; crudo 12 mm (0351), crudo 20 mm (0352) o negro 20 mm (0352N); largo 470 mm",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 1
+   },
+   {
+    "v": "Para cascos KARA e IRIS 2",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha Auboueix en inglés; no indica cuál de los anchos/colores corresponde a este P/N."
+ },
+ "WSB35000103": {
+  "descripcion_tarifa": "IRIS II, KARA::Barboquejo 2 puntos algodón C/Mentonera",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Barboquejos_2_et_4_points_EN"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013 (rotura de anclajes)",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Algodón con lazos de plástico y costura reforzada",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "2 puntos; largo 470 mm",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 1
+   },
+   {
+    "v": "Para cascos KARA e IRIS 2",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha Auboueix en inglés; la ficha de 2 puntos no menciona ninguna versión con mentonera: verificar."
+ },
+ "WSB35000106": {
+  "descripcion_tarifa": "IDRA, IRIS II, KARA: Barboquejo 4 puntos. S/Mentonera S/Velcro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Barboquejos_2_et_4_points_EN"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013 (rotura de anclajes)",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Tejido sintético; cierre «flash lock»",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "4 puntos tipo montaña (ref. 0360B negro y otros colores); ancho bajo barbilla 20 mm, largo 470 mm",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   },
+   {
+    "v": "Para cascos KARA, IRIS 2 e IDRA",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha Auboueix en inglés; asignado por descripción (sin mentonera ni velcro = versión flash lock)."
+ },
+ "WSB35000107": {
+  "descripcion_tarifa": "IDRA, IRIS II, KARA: Barboquejo 4 puntos. C/ Mentonera C/ Velcro negro",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "Barboquejos_2_et_4_points_EN"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397+A1:2013 (rotura de anclajes)",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Tejido sintético; mentonera de elastómero ignífugo V0; cierre velcro",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "4 puntos, color negro (ref. 0360) para IDRA, también KARA e IRIS 2",
+    "f": "Barboquejos_2_et_4_points_EN",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "tallas",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha Auboueix en inglés."
+ },
+ "WSB41102009": {
+  "descripcion_tarifa": "IDRA 2: Arnés textil casco IDRA II",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Recambio sin ficha propia."
+ },
+ "WSB41102010": {
+  "descripcion_tarifa": "IRIS II: Arnés textil casco IRIS II",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Recambio sin ficha propia."
+ },
+ "WSB41102006": {
+  "descripcion_tarifa": "IDRA: Arnés textil casco IDRA I",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Recambio sin ficha propia."
+ },
+ "WSB41102007": {
+  "descripcion_tarifa": "KARA: Arnés textil casco KARA",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Recambio sin ficha propia."
+ },
+ "WSB10000314": {
+  "descripcion_tarifa": "IRIS II, KARA, IDRA, IDRA 2: Porta-tarjetas",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Recambio sin ficha propia."
+ },
+ "WSB35000115": {
+  "descripcion_tarifa": "IRIS II, KARA, IDRA, IDRA 2: Juego de pegatinas reflectantes. Color gris (6 uds)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Recambio sin ficha propia."
+ },
+ "WSB35000104": {
+  "descripcion_tarifa": "IRIS II, KARA, IDRA, IDRA 2: Banda anti sudor frente",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "BANDA_ANTISUDOR_CASCO_KARA_ingles"
+  ],
+  "normas": [
+   {
+    "v": "NF EN 397 (ensayado según)",
+    "f": "BANDA_ANTISUDOR_CASCO_KARA_ingles",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Dimensión 320 mm",
+    "f": "BANDA_ANTISUDOR_CASCO_KARA_ingles",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Banda textil",
+    "f": "BANDA_ANTISUDOR_CASCO_KARA_ingles",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Para cascos BRENNUS, KARA, IDRA e IRIS2",
+    "f": "BANDA_ANTISUDOR_CASCO_KARA_ingles",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha Auboueix en inglés («comfort band»); no cita IDRA 2 aunque la tarifa sí."
+ },
+ "WSB15110001": {
+  "descripcion_tarifa": "CORTINA verde. 1.400 mm ancho x 1.800 mm alto. Ganchos incluidos",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "CORTINAS_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 25980",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1.400 mm ancho x 1.800 mm alto",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Resina de PVC 64,10 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Plastificante 32,05 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Otro aditivo 3,85 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Color verde",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Grosor 0,40 mm; costura de 5 cm; 7 ojales y 7 anillos de acero; cierres a presión",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Autoextinguible, resiste chispas de soldadura (no apta como manta de soldadura)",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Protege a transeúntes de luz azul y UV de soldadura",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "WSB15110002": {
+  "descripcion_tarifa": "CORTINA roja. 1.400 mm ancho x 1.800 mm alto. Ganchos incluidos",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "CORTINAS_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 25980",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1.400 mm ancho x 1.800 mm alto",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Resina de PVC 64,10 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Plastificante 32,05 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Otro aditivo 3,85 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Color roja",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Grosor 0,40 mm; costura de 5 cm; 7 ojales y 7 anillos de acero; cierres a presión",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Autoextinguible, resiste chispas de soldadura (no apta como manta de soldadura)",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Protege a transeúntes de luz azul y UV de soldadura",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "WSB15110003": {
+  "descripcion_tarifa": "CORTINA bronce . 1.400 mm ancho x 1.800 mm alto. Ganchos incluidos",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "CORTINAS_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN ISO 25980",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1.400 mm ancho x 1.800 mm alto",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Resina de PVC 64,10 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Plastificante 32,05 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Otro aditivo 3,85 %",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Color bronce",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Grosor 0,40 mm; costura de 5 cm; 7 ojales y 7 anillos de acero; cierres a presión",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Autoextinguible, resiste chispas de soldadura (no apta como manta de soldadura)",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Protege a transeúntes de luz azul y UV de soldadura",
+    "f": "CORTINAS_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "WSB15120001": {
+  "descripcion_tarifa": "BIOMBO 1C verde . 1.400 mm ancho x 2.000 mm alto",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "BIOMBO_1C_F_ES"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Altura total 1.972 mm; ancho funcional 1.400 mm",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tubos de acero al carbono cincados",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "8,5 kg (pantalla básica)",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Carga estática máx. 60 N; dinámica máx. 100 N",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Sin ruedas; uso interior; movible a mano",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Pies de 60 cm",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin partes tóxicas, inflamables ni eléctricas",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha es solo de la estructura: no cita norma ni el color/cortina (verde)."
+ },
+ "WSB15120002": {
+  "descripcion_tarifa": "BIOMBO 1C rojo. 1.400 mm ancho x 2.000 mm alto",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "BIOMBO_1C_F_ES"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Altura total 1.972 mm; ancho funcional 1.400 mm",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tubos de acero al carbono cincados",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "8,5 kg (pantalla básica)",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Carga estática máx. 60 N; dinámica máx. 100 N",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Sin ruedas; uso interior; movible a mano",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Pies de 60 cm",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Sin partes tóxicas, inflamables ni eléctricas",
+    "f": "BIOMBO_1C_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha es solo de la estructura: no cita norma ni el color/cortina (rojo)."
+ },
+ "WSB15130001": {
+  "descripcion_tarifa": "BIOMBO 3C verde . Estructura con ruedas y dos brazos plegables.",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "BIOMBO_3C_F_ES"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Altura total 2.005 mm; ancho funcional 2.130 mm",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tubo de acero y perfiles; recubrimiento en polvo gris RAL 7035",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "19 kg (pantalla básica)",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Carga estática máx. 400 N; dinámica máx. 600 N",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Ruedas Ø50 mm, giro 360°, 2 con freno y 2 sin freno; carga máx. 40 kg por rueda",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Uso interior",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Postes con bisagra para brazo giratorio a uno o ambos lados",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha es solo de la estructura: no cita norma ni el color/cortina (verde)."
+ },
+ "WSB15130002": {
+  "descripcion_tarifa": "BIOMBO 3C rojo. Estructura con ruedas y dos brazos plegables.",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "BIOMBO_3C_F_ES"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Altura total 2.005 mm; ancho funcional 2.130 mm",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tubo de acero y perfiles; recubrimiento en polvo gris RAL 7035",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   }
+  ],
+  "peso": [
+   {
+    "v": "19 kg (pantalla básica)",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Carga estática máx. 400 N; dinámica máx. 600 N",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Ruedas Ø50 mm, giro 360°, 2 con freno y 2 sin freno; carga máx. 40 kg por rueda",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Uso interior",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 2
+   },
+   {
+    "v": "Postes con bisagra para brazo giratorio a uno o ambos lados",
+    "f": "BIOMBO_3C_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha es solo de la estructura: no cita norma ni el color/cortina (rojo)."
+ },
+ "WSB15302110": {
+  "descripcion_tarifa": "Juego de ganchos para cortina estandar (7 unidades)",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Recambio sin ficha."
+ },
+ "WSB90102206": {
+  "descripcion_tarifa": "LAMA verde 570 mm ancho x 1 mm espesor",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Sin ficha propia (las fichas CEPRO de cortinas PVC en inglés no tratan las lamas)."
+ },
+ "WSB90102215": {
+  "descripcion_tarifa": "LAMA verde 300 mm ancho x 2 mm espesor",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Sin ficha propia (las fichas CEPRO de cortinas PVC en inglés no tratan las lamas)."
+ },
+ "WSB90102217": {
+  "descripcion_tarifa": "LAMA bronce 300 mm ancho x 2 mm espesor",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Sin ficha propia (las fichas CEPRO de cortinas PVC en inglés no tratan las lamas)."
+ },
+ "WSB15119902": {
+  "descripcion_tarifa": "Corte y perforación de lamas",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Servicio de corte y perforación."
+ },
+ "WSB99000010": {
+  "descripcion_tarifa": "GKPF. Tejido anticalórico. Ancho 1.000 mm",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GKPF_F_ES"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Ancho 100 cm; rollo de 25 m",
+    "f": "GKPF_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tejido de vidrio E texturizado con acabado Weldstop™",
+    "f": "GKPF_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "2.200 g/m²",
+    "f": "GKPF_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Espesor 2,6 mm",
+    "f": "GKPF_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistencia a la tracción urdimbre y trama > 6.000 N/50 mm",
+    "f": "GKPF_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Resiste la penetración del metal fundido",
+    "f": "GKPF_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Color marrón",
+    "f": "GKPF_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Aplicaciones: mantas, pantallas y cortinas de soldadura, protección de máquinas",
+    "f": "GKPF_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "La ficha no cita norma ni temperatura máxima."
+ },
+ "WSB99000012": {
+  "descripcion_tarifa": "PKD .Tejido anticalórico. Ancho 1.000 mm",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "PKD_F_ES"
+  ],
+  "normas": [
+   {
+    "v": "BS 476 parte 7",
+    "f": "PKD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "BS 476 parte 8",
+    "f": "PKD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "ISO 834 - NT Fire 005",
+    "f": "PKD_F_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "BS 476-7: Clase 1 (propagación superficial de llama)",
+    "f": "PKD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "BS 476-8: 1 hora",
+    "f": "PKD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Cortina de humo ISO 834 - NT Fire 005: clase F60",
+    "f": "PKD_F_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "Ancho de rollo 100 cm; rollo de 50 m",
+    "f": "PKD_F_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tejido de vidrio E FORTAGLAS™ recubierto por ambas caras de policloropreno negro ignífugo",
+    "f": "PKD_F_ES",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "850 g/m²",
+    "f": "PKD_F_ES",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Grosor 0,60 mm",
+    "f": "PKD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Tracción urdimbre 3.840 N/50 mm, trama 2.240 N/50 mm",
+    "f": "PKD_F_ES",
+    "p": 1
+   },
+   {
+    "v": "Desgarro: urdimbre 103 N, trama 118 N",
+    "f": "PKD_F_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "300160000": {
+  "descripcion_tarifa": "MANTA APAGAFUEGO 1,5x1,5",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "MANTAS_APAGAFUEGOS_SP"
+  ],
+  "normas": [
+   {
+    "v": "EN 1869/97",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1500 x 1500 mm (según EN 1869)",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tejido de fibra de vidrio, satén turco; funda protectora blanda",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "Sin amianto",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "430 g/m² (tejido)",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Temperatura de trabajo 540 °C",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "Espesor 0,40 mm",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "No arde, no deja residuos, no tóxica",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en inglés."
+ },
+ "300170000": {
+  "descripcion_tarifa": "MANTA APAGAFUEGO 1x1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "MANTAS_APAGAFUEGOS_SP"
+  ],
+  "normas": [
+   {
+    "v": "EN 1869/97",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1000 x 1000 mm (según EN 1869)",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tejido de fibra de vidrio, satén turco; funda protectora blanda",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "Sin amianto",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "430 g/m² (tejido)",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Temperatura de trabajo 540 °C",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "Espesor 0,40 mm",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "No arde, no deja residuos, no tóxica",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en inglés."
+ },
+ "300180000": {
+  "descripcion_tarifa": "MANTA APAGAFUEGO 1x2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "MANTAS_APAGAFUEGOS_SP"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "1000 x 2000 mm",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tejido de fibra de vidrio, satén turco; funda protectora blanda",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "Sin amianto",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "430 g/m² (tejido)",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Temperatura de trabajo 540 °C",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "Espesor 0,40 mm",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "No arde, no deja residuos, no tóxica",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en inglés. La ficha marca con (*) «según EN 1869» solo las medidas 1000x1000 y 1500x1500: esta medida NO consta como EN 1869."
+ },
+ "300190000": {
+  "descripcion_tarifa": "MANTA APAGAFUEGO 2x2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "MANTAS_APAGAFUEGOS_SP"
+  ],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "2000 x 2000 mm",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Tejido de fibra de vidrio, satén turco; funda protectora blanda",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "Sin amianto",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "430 g/m² (tejido)",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Temperatura de trabajo 540 °C",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "Espesor 0,40 mm",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   },
+   {
+    "v": "No arde, no deja residuos, no tóxica",
+    "f": "MANTAS_APAGAFUEGOS_SP",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "normas",
+   "clase",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "Ficha en inglés. La ficha marca con (*) «según EN 1869» solo las medidas 1000x1000 y 1500x1500: esta medida NO consta como EN 1869."
+ },
+ "340100000": {
+  "descripcion_tarifa": "TRAJE ALUMINIZADO HOMOLOGACION SOLAS MED",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "No hay ficha del traje aluminizado (SOLAS/MED) entre las fuentes."
+ },
+ "ZB0000003": {
+  "descripcion_tarifa": "CURSO DE FORMACION SOBRE USO DE LOS EPIS",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Servicio."
+ },
+ "159050000": {
+  "descripcion_tarifa": "FIT TEST CUANTITATIVO (CNC/CNP)",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Servicio."
+ },
+ "ZB0000002": {
+  "descripcion_tarifa": "ASESORAMIENTO PARA LA ELECCION DEL EPI",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Servicio."
+ },
+ "ZB0000013": {
+  "descripcion_tarifa": "ESTUDIO DE VIALBILIDAD PARA NUEVOS PRODUCTOS",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Servicio."
+ },
+ "ZB0000026": {
+  "descripcion_tarifa": "USO DEL LABORATORIO PARA TEST QUIMICOS/FISICOS",
+  "ficha": "no_aplica",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "Servicio."
+ },
+ "GL406": {
+  "descripcion_tarifa": "Guante PU 13g poliéster · EN 388 3131X (ficha técnica)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL406_ProductSheet_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 3131X (abrasión 3, corte 1, desgarro 3, perforación 1, TDM-100 X)",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105: corte A1, abrasión 3, perforación 2",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "XS-2XL (6-11)",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Recubrimiento de poliuretano en palma",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Forro de poliéster 13 galgas",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Puño de poliéster + látex",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Látex en el puño (riesgo de alergia)",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Sensibilidad táctil; baja emisión de partículas",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 407, EN ISO 374 y EN 511: no constan en la ficha",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Bolsa 12 pares; caja 120 pares",
+    "f": "GL406_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "GL601": {
+  "descripcion_tarifa": "Guante Microfoam Nitrile 15g · EN 388 4121X (folleto 2026)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL601_CE_HiRes_ES_pdf"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 4131X (abrasión 4, corte 1, desgarro 3, perforación 1, TDM-100 X)",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105: corte A1, abrasión 6, perforación 2",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "XS-3XL (6-12)",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Recubrimiento de nitrilo microespuma en palma y dedos",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   },
+   {
+    "v": "Forro de nylon + elastano 15 galgas",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   },
+   {
+    "v": "Puño de nylon + látex elástico",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Látex en el puño (riesgo de alergia)",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   },
+   {
+    "v": "Agarre en seco y mojado; sensibilidad táctil",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   },
+   {
+    "v": "EN 407, EN ISO 374 y EN 511: no constan en la ficha",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   },
+   {
+    "v": "Bolsa 12 pares; caja 120 pares",
+    "f": "GL601_CE_HiRes_ES_pdf",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "CONTRADICCIÓN: la ficha (actualizada 06.23) dice 4131X; el folleto SIBOL_GUANTES 2026 y la tarifa dicen desgarro 2 (4121X)."
+ },
+ "GL605": {
+  "descripcion_tarifa": "Guante Sandy/Smooth Nitrile 15g impermeable · EN 388 4?43X según folleto (confirmar ficha)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL605_V2_CE_HiRes_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 4131X (abrasión 4, corte 1, desgarro 3, perforación 1, TDM-100 X)",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105: corte A1, abrasión 6, perforación 2",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "S-2XL (7-11)",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Doble inmersión: nitrilo arenoso en palma y dedos + recubrimiento completo de nitrilo liso",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "Forro exterior de poliéster 15 galgas",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "Puño de poliéster + látex elástico",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Resistente al agua (recubrimiento completo)",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "Látex en el puño (riesgo de alergia)",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 407, EN ISO 374 y EN 511: no constan en la ficha",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "Bolsa 12 pares; caja 120 pares",
+    "f": "GL605_V2_CE_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "CONTRADICCIÓN: la ficha V2 (06.23) dice EN 388 4131X; el folleto SIBOL_GUANTES 2026 dice abrasión 4, corte 4, desgarro 4, perforación 3 (4443X). Confirmar. Aunque es impermeable, no declara EN ISO 374."
+ },
+ "GL407C": {
+  "descripcion_tarifa": "Guante PU 18g Corte D táctil · EN 388 3X42D (folleto 2026)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL407C_CE_Product_Sheet_HiRes_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 3X42D (abrasión 3, corte X, desgarro 4, perforación 2, TDM-100 D)",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "ANSI/ISEA 105: corte A4, abrasión 3, perforación 3",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "S-2XL (7-11)",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Recubrimiento de poliuretano en palma y dedos",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Forro HPPE PMXTECK 18 galgas",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Puño de HPPE + látex elástico",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Compatible con pantallas táctiles",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Refuerzo en el pulgar",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Látex en el puño (riesgo de alergia)",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "EN 407, EN ISO 374 y EN 511: no constan en la ficha",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Bolsa 12 pares; caja 120 pares",
+    "f": "GL407C_CE_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "GL608C": {
+  "descripcion_tarifa": "Guante Sandy Nitrile 13g Corte F · EN 388 4X43F (folleto 2026)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL608C_ProductSheet_HiRes_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 4X43F (abrasión 4, corte X, desgarro 4, perforación 3, TDM-100 F)",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105-2016: corte A6, abrasión 4, perforación 4",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "S-2XL (7-11)",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Recubrimiento de nitrilo arenoso en palma y dedos",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "Forro HPPE PMXTECK 13 galgas, alta visibilidad",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "Puño de HPPE + látex elástico",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Agarre en seco y con aceite",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "Látex en el puño (riesgo de alergia)",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 407, EN ISO 374 y EN 511: no constan en la ficha",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   },
+   {
+    "v": "Bolsa 12 pares; caja 120 pares",
+    "f": "GL608C_ProductSheet_HiRes_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "GL613C": {
+  "descripcion_tarifa": "Guante Microfoam Nitrile 18g Corte D táctil · EN 388 4X42E/D (folleto; confirmar ficha)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL613C_Product_Sheet_HiRes_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 4X42D (abrasión 4, corte X, desgarro 4, perforación 2, TDM-100 D)",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "ANSI/ISEA 105: corte A4, abrasión 5, perforación 3",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "XS-3XL (6-12)",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Recubrimiento de nitrilo microespumado en palma y dedos",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Forro HPPE PMXTECK 18 galgas",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Puño de HPPE + látex elástico",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Compatible con pantallas táctiles",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Refuerzo en el pulgar",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Agarre en húmedo o aceitoso",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Látex en el puño (riesgo de alergia)",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "EN 407, EN ISO 374 y EN 511: no constan en la ficha",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   },
+   {
+    "v": "Bolsa interior 1 par; exterior 12 pares; caja 120 pares",
+    "f": "GL613C_Product_Sheet_HiRes_ES",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "CONTRADICCIÓN: la ficha (06.25) da TDM-100 D (4X42D); el folleto SIBOL_GUANTES 2026 da TDM-100 E. Vale la ficha."
+ },
+ "GL506C": {
+  "descripcion_tarifa": "Guante Full Dip Sandy Latex 13g Corte E forro polar · EN 388 3X43E + EN 511 frío contacto 2 (ficha técnica)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL506C_ProductSheet_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 511",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 3X43E (abrasión 3, corte X, desgarro 4, perforación 3, TDM-100 E)",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105: corte A5, abrasión 5, perforación 4",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 511: X2X (frío convectivo X, frío por contacto 2, impermeabilidad al agua X)",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "S-2XL (7-11)",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Doble inmersión: látex arenado en palma y dedos + recubrimiento integral de látex liso",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Forro exterior HPPE 13 galgas; forro interior acrílico 10 galgas",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Puño de HPPE + acrílico + látex elástico",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Protección frente al frío por contacto hasta -30 °C",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Resistente al agua; aislante",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Contiene látex (riesgo de alergia)",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 407 y EN ISO 374: no constan en la ficha",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Bolsa 12 pares; caja 60 pares",
+    "f": "GL506C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": "El folleto SIBOL_GUANTES 2026 da ANSI abrasión 4 y perforación 5; la ficha (10.25) da abrasión 5 y perforación 4. EN 388 coincide."
+ },
+ "GL609C": {
+  "descripcion_tarifa": "Guante Sandy Nitrile palma 13g Impacto Corte E · EN 388 4X43EP (ficha técnica)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL609C_ProductSheet_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 138",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 4X43EP (abrasión 4, corte X, desgarro 4, perforación 3, TDM-100 E, impacto P)",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105-2016: corte A6, abrasión 6, perforación 4",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 138-2019: impacto 2",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "S-3XL (7-12)",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Recubrimiento de nitrilo arenado",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Forro exterior HPPE PMXTECK 13 galgas",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Puño de HPPE + látex elástico",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Impacto: caucho termoplástico (TPR)",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Protección antiimpacto de alta visibilidad en el dorso (TPR)",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Pulgar reforzado",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Puño de punto",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Látex en el puño (riesgo de alergia)",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 407, EN ISO 374 y EN 511: no constan en la ficha",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Bolsa 6 pares; caja 60 pares",
+    "f": "GL609C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "GL610C": {
+  "descripcion_tarifa": "Guante Sandy Nitrile 3/4 Dip 13g Impacto Corte E velcro · EN 388 4X43EP (ficha técnica)",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "GL610C_ProductSheet_ES"
+  ],
+  "normas": [
+   {
+    "v": "EN 388",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 138",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN ISO 21420",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "clase": [
+   {
+    "v": "EN 388: 4X43EP (abrasión 4, corte X, desgarro 4, perforación 3, TDM-100 E, impacto P)",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 105-2016: corte A6, abrasión 6, perforación 4",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "ANSI/ISEA 138-2019: impacto 2",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "valvula": [],
+  "tallas": [
+   {
+    "v": "S-3XL (7-12)",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "materiales": [
+   {
+    "v": "Recubrimiento de nitrilo arenado",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Forro exterior HPPE PMXTECK 13 galgas",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Puño de HPPE + látex elástico",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Impacto: caucho termoplástico (TPR)",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [
+   {
+    "v": "Protección antiimpacto de alta visibilidad en el dorso (TPR)",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Pulgar reforzado",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Compatible con pantallas táctiles",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Puño de punto con cierre de velcro; recubrimiento también en nudillos",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Látex en el puño (riesgo de alergia)",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "EN 407, EN ISO 374 y EN 511: no constan en la ficha",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   },
+   {
+    "v": "Bolsa 6 pares; caja 60 pares",
+    "f": "GL610C_ProductSheet_ES",
+    "p": 1
+   }
+  ],
+  "no_consta": [
+   "peso",
+   "conexion",
+   "certificacion",
+   "organismo notificado"
+  ],
+  "aviso": ""
+ },
+ "GL807CHT": {
+  "descripcion_tarifa": "Guante sintético palma silicona Impacto Corte F",
+  "ficha": "sin_ficha",
+  "fuentes": [],
+  "normas": [],
+  "clase": [],
+  "valvula": [],
+  "tallas": [],
+  "materiales": [],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [],
+  "otros": [],
+  "no_consta": [],
+  "aviso": "No hay ficha ni aparece en el folleto SIBOL_GUANTES 2026."
+ }
+}

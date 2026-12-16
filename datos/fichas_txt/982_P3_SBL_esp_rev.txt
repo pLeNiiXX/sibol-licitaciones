@@ -1,0 +1,94 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ESP/982 FILTERS/982 P3_SBL_esp_rev.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   FILTRO
+   Modelo: 982 P3 R
+   Cod.: WSB14054006
+
+Filtro contra polvo, humos y neblinas, con rosca unificada EN 148-1. El
+filtro es apto para mascarilla buconasal RESPIRATOR DIN y para
+máscaras de visión total con rosca universal EN 148-1.
+
+
+
+
+INFORMACIÓN TÉCNICA
+Resistencia respiratoria
+
+  Tipo de filtro      Clase                                Resistencia maxima permitida (mbar)
+                                                     30 l/min                                 95 l/min
+                                         Max Norma              Medida            Max Norma               Medida
+        p               3                   1,2                  < 1,2                4,2                   < 4,2
+
+
+Penetración màxima del filtro
+ Clasificación                              Penetracion màxima de los aerosoles de ensayo
+                            Ensayo con NaCl 95 l/min (%)                 Ensayo con aceite de parafina 95 l/min (%)
+       P3              Max Norma                   Medida                Max norma                    Medida
+                            0,05                     < 0,05                0,05                        < 0,05
+
+
+
+Limitaciones de uso
+No utilizar en ambientes con concentraciones de oxígeno inferiores al 19.5 %. La selección del filtro debe realizarse considerando el tipo
+de contaminante, la capacidad del filtro, la fuga de la mascarilla permitida por norma, TLV o TWA y la concentración en el puesto de trabajo.
+El filtro está marcado como R, que indica que puede utilizarse durante más de un turno de trabajo.
+
+
+Clasificación
+Filtro de clase P3 para la protección frente a la penetración de partículas según la norma EN 143 :2000+A1 :2006.
+Coloración identificativa de la etiqueta: blanco.
+
+
+
+
+www.spasciani.com                                                                                                                       1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    FILTRO
+    Modelo: 982 P3 R
+    Cod.: WSB14054006
+
+Marcado
+
+
+
+
+Material
+Cuerpo: material filtrante
+Caja: ABS
+
+Almacenamiento
+Almacenar a una temperatura comprendida entre -5ºC y +35ºC con una humedad relativa máxima de 75%.
+
+Peso
+80 g aprox
+
+Dimensiones / Confección
+Cada filtro se suministra con un empaquetado individual en una caja de 6 unidades
+
+CADUCIDAD
+El filtro correctamente conservado en su embalaje original tiene una fecha de caducidad de diez años desde la fecha de producción. Esta
+fecha viene indicada en la etiqueta del filtro y en su embalaje.
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestra página WEB www.spasciani.com
+
+NOTA: SPASCIANI SpA no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier momento, materiales,
+características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene caracter orientativo y puede no representar exactamente el productos descrito en el texto.
+
+
+www.spasciani.com                                                                                                                                                          2/2

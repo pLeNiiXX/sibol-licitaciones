@@ -1,0 +1,78 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HELMETS_ES/IDRA_F_ES.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   CASCO ELÉCTRICO
+   Modelo: IDRA
+   Cod.: WSB10000102
+
+
+
+Campo de aplicación
+Casco de protección con pantalla integrada para
+proteger al usuario contra el riesgo de formación de
+arco eléctrico en los cortocircuitos a baja tensión,
+salpicaduras de líquidos, gotitas y partículas.
+
+Características                                                           indican a continuación:
+El casco IDRA está formado por :                                          • ensayo de prueba dieléctrica a 20 000 V y ensayo de rigidez
+• un casquete exterior de poliamida moldeada a presión                    dieléctrica a 30 000 V.
+(con portalámparas integrado)                                             La pantalla cumple los requisitos de la norma europea
+• un casquete interior de poliamida moldeada a presión                    NF EN 166 : 2002, cuyos principales ensayos se
+• un arnés que comprende:                                                 indican a continuación:
+- una cofia de tejido trenzado                                            • potencias ópticas de las protecciones oculares,
+- una banda de cabeza de polietileno de baja                              clase óptica 2
+densidad, con banda de nuca con cinta de cierre,                          • factor de transmisión, filtro de protección ultravioleta:
+extraíble y regulable de 49 a 63 cm                                       número de escalón: 2-1,2, de acuerdo con la NF
+                                                                          EN 170 : 2003
+• una pantalla integrada de policarbonato con un
+                                                                          • protección contra partículas lanzadas a gran velocidad,
+espesor de 1,7 mm, clase óptica 2, con tratamiento                        impacto a media energía 120 m/s, símbolo B
+interior antivaho y exterior antiarañazos                                 • protección contra gotas y salpicaduras de líquidos,
+• el casco se suministra de fábrica con barboquejo de                     símbolo 3
+4 puntos con mentonera                                                    • protección contra el arco eléctrico de cortocircuito,
+                                                                          símbolo 8
+Dimensiones pantalla: 310 x 170 mm                                        • protección contra metal fundido y sólidos calientes,
+Peso: 620 g                                                               símbolo 9
+Vida útil: casco + pantalla: 48 meses                                     • resistencia al deterioro superficial por partículas finas,
+Color: Blanco                                                             símbolo K
+                                                                          • resistencia al vaho de las protecciones oculares,
+                                                                          símbolo N
+Certificaciones y ensayos
+El casco de protección cumple los requisitos de la                        Accesorios
+norma NF EN 397+A1 : 2013, así como las siguientes
+                                                                          Portaetiqueta rígido, kit de 6 adhesivos de alta visibilidad,
+exigencias opcionales:                                                    dispositivos antirruido del tipo MOTUS, barboquejo de
+• resistencia a muy bajas temperaturas, -20 °C                            4 puntos con orejeras, pasamontañas Nomex, ajuste
+• aislamiento eléctrico, símbolo 440V~                                    de confort sani-contour 32 cm, banda para el cuello
+El casco de protección cumple los requisitos de la                        refrescante, etiqueta identificativa grabada, cofia
+                                                                          higiénica, lámpara frontal.
+norma NF EN 50365 : 2002:
+• ensayo de prueba dieléctrica a 5000 V y ensayo de
+rigidez dieléctrica a 10 000 V, símbolo de doble                          Marcado
+triángulo - clase 0                                                       El casco admite un marcado frontal (70 x 35 mm), lateral
+El casco de protección cumple los requisitos del                          (70 x 16 mm) o posterior (50 x 40 mm) por estampación
+                                                                          en caliente o grabación de sus iniciales o razón social.
+PREN 50365; los ensayos correspondientes se
+
+
+
+
+                                             AET 2754/0090/158/06/19/0384/ALIENOR
+                                                PV PR EN50365 14/05125/UTAC
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestra página WEB www.spasciani.com
+
+NOTA: SPASCIANI SpA no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier
+momento,  materiales, características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene caracter orientativo y puede no
+      www.spasciani.co
+representar
+      m     exactamente el productos descrito en el texto.
+
+ www.spasciani.com

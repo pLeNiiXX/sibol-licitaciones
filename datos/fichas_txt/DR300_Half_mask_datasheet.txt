@@ -1,0 +1,39 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HALF MASKS_ESP/BUCONASAL NUEVA_2025/DR300 Half mask datasheet.pdf
+# Tipo: ficha
+
+=== página 1 ===
+SHANGHAI DASHENG HEALTH
+                                       PRODUCTS MANUFACTURE CO LTD
+
+DR300 Half Mask Product Technical Bulletin
+
+
+
+
+Product Information
+        Model                   Standard                Description                  Packing
+                                                    Reusable respirator            1 pcs/box
+        DR300                 EN 140:1998
+                                                      TPE half mask               20 boxes/ctn
+
+Product Features
+    TPE Faceseal:
+     Engineered with an adaptive TPE face seal that accommodates diverse facial geometries,
+     combining superior comfort with lightweight performance.
+    Bayonet connection:
+     Utilizes a bayonet-style rotational locking system for universal particulate filter connectivity,
+     facilitating swift and secure filter changes with guaranteed airtight sealing performance.
+    Adjustable head strap design, fit closer to the face
+    Sequential overmolding design:
+     Minimal-part, compact design for easy cleaning and welding helmet integration.
+    Hidden exhalation valve design
+
+Standard Information
+CE 2834 by CCQS
+EN 140:1998
+
+Container Loading QTY
+           MEAS: 48 x 29 x 31 cm (0.043152cbm)
+    20’ GP /28 cbm           40’ GP/ 58 cbm            40’ HQ / 68 cbm            45’HQ / 72cbm
+       648ctns                   1344ctns                  1575ctns                   1668ctns
+     (12,960 pcs)              (26,880 pcs)              (31,500 pcs)               (33,360 pcs)

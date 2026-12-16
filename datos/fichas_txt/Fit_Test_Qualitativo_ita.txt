@@ -1,0 +1,60 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FICHAS SPASCIANI_FUERA DE WEB/Fit Test Qualitativo_ita.pdf
+# Tipo: ficha
+
+=== página 1 ===
+QUALITATIVE FIT TEST
+P/N 169090000
+
+
+The qualitative Fit Test is a pass/fail test that relies on the
+employee’s response to a test agent.
+The test is very simple: the subject dons the respirator and
+a fit test hood while the test aerosol is sprayed inside the
+hood.
+If the subject can taste the test agent, the respirator fails
+the test and another respirator must be tested.
+
+
+The following PPE can be tested with this qualitative Fit
+Test:
+- Filtering Facepieces (EN 149) regardless the protection
+class.
+- Half-mask (EN 140) equipped with a particle filter (EN
+143) or with a combined filter (EN 14387).
+
+The Fit Test should not be executed with fullface masks
+(EN 136) with particle or combined filter.
+
+
+
+REQUIREMENTS AND REFERENCES
+
+Italy: D. Lgs. 81/2008 art.2; EN 529:2005
+UK: HSE Information Document 282/28
+USA: OSHA regulation 1910.134 (f )
+
+
+MATERIALS/KIT DESCRIPTION
+
+Materials / Kit Description
+- 1 x Test Hood
+- 2 x nebulizer
+- Test Solution A for sensitivity Test (low concetration solution)*
+- Test Solution B for Fit Test (high concentration solution)*
+- Instructions for use
+
+*Sodium tetrahydrate saccharin CAS 82385-42-0
+
+
+
+
+For more information please check the notes along with the products.
+NOTE: SPASCIANI SpA does not take any responsibility for any possible and unintentional mistake and reserve the faculty of modify materials
+and technical characteristics of its products at any time and without any notice. The pictures are purely indicative and may not represent the actual
+product described in the text.
+
+
+
+
+www.spasciani.com                                                                                                                                1/1
+ Rev. 05-2020

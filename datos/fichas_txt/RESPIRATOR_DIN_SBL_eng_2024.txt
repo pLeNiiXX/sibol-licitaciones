@@ -1,0 +1,90 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HALF MASKS_ENG/RESPIRATOR DIN_SBL_eng_2024.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   RESPIRATOR DIN
+   Model: Single filter half mask
+   Cod.: WSB14051006
+
+RESPIRATOR DIN is a single filter half mask that does not produce allergies
+or dermatoses, ideal to be used in various industrial processes in general.
+The attachment points of the harness are integrated into the body of the
+mask, reducing the risk of leakage. The crown top system is comfortable
+and ergonomic.
+Thanks to its ergonomic design fits comfortably to the face. It contains an
+interior fold for comfort and waterproofing.
+
+
+
+
+TECHNICAL INFORMATION
+Respiratory Resistance
+
+         Test Flow                            inhalation (mbar)                                 exhalation (mbar)
+
+                                       Max                        Measured                Max                       Measured
+         30 l/min                      0,5                         <0,5
+         95 l/min                      1,3                         <1,3
+         160 l/min                     2,0                         <2,0                   3,0                        <3,0
+
+
+
+INWARD LEAKAGE
+Less than 2%
+
+LIMITATIONS FOR USE
+RESPIRATOR DIN cannot be used in environments with oxygen concentrations lower than 19.5%. This mask does not supply oxygen.
+The RESPIRATOR DIN contains a 40mm thread for use with EN 148 DIN Thread series filters weighing less than 300g, for which it has
+been certified.
+
+CLASSIFICATION
+Halfmask according to standard EN140: 1998. Comply with the provisions of Regulation (EU) 2016/425
+MARKING
+
+
+
+
+www.spasciani.com                                                                                                              1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    Model: Single filter half mask
+    Cod.: WSB14051006
+
+
+Material
+Body: Rubber
+Elastic band: Polyester and rubber
+Exhalation valve: ABS
+Filter holder: ABS
+
+STORAGE
+Store at a temperature between -5ºC and + 35ºC with a maximum relative humidity of 75%.
+
+WEIGHT
+145 g approx.
+
+DIMENSIONS / CONFECTION
+The mask is supplied with individual packaging in a single-unit box
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI SpA does not take any responsability for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics
+of its products at any time and without any notice.
+
+
+
+
+www.spasciani.com                                                                                                                                                   2/2

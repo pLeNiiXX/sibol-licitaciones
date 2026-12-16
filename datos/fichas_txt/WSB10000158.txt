@@ -1,0 +1,385 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/ADAPTORS_VISORS_ESP/WSB10000158.pdf
+# Tipo: ficha
+
+=== página 1 ===
+RUDOLF UHLEN GmbH
+Herstellung von Arbeitsschutzartikeln                                       42781 Haan - Am Höfgen 13     Telefon (02129) 1444
+                                                                            42761 Haan - Postfach 1722    Telefax (02129) 59980
+                                                                            www.aschua-uhlen.de           info@aschua-uhlen.de  
+
+
+
+
+                                                Technical Datasheet
+      for Personal Protective Equipment: Visor made of Polycarbonate with gold-coating
+
+Articleno.:                                                        Description:
+GFKVI001-6                                                         Visor made of Polycarbonate, green,
+                                                                   500x250x1mm, sealed gold-coating for
+                                                                   mounting on universal visor carrier
+EN Norms:                                                          CE-Certificate:
+ EN 166              EN 167        EN 168           EN 171         C1844UHL/R6
+
+                                       Technical features
+Weight: 135g
+ Visor made of high-quality Polycarbonate           high notched bar strength
+                                                     good UV-protection
+ high temperature resistance from ca. -             up to 94% of the radiant heat is reflected
+  50°C up to +135°C                                     by the gold-layer (IR-shade 4-5)
+ excellent optical quality                          additional protection of the gold layer by
+  (optical class 1)                                     a hard coating
+
+Used materials:
+Visor:                            Polycarbonate 1mm
+Eyelets:                          Iron nickel-plated
+Gold:                             Au, 4N (99,99% purity)
+
+Fields of use:
+ heavy industry: esp. workplaces with high                           protection against mechanical impact
+    radiant heat in the steel industry or in
+    foundries
+
+Marking:                          4-5 UHL 1 BT 9 CE 0196
+                                  on the front of the visor, upper right side
+
+
+
+
+Geschäftsführer: Volker Fiedler
+                 SteffenFiedler       Bankverbindung:
+Handelsregisternr.: HRB 17088         Stadt-Sparkasse Solingen - BLZ 342 500 00 - Kto.-Nr.: 11502   USt.-IdNr.: DE 237737641
+Registergericht Wuppertal             IBAN: DE20 3425 0000 0000 0115 02 - SWIFT: SOLSDE33           Steuer-Nr.: 135/5760/1091
+
+=== página 2 ===
+with compressed air to avoid       CA-/TA-face shield:               the impact protection, i.e. BT.
+                                                                                                           scratches.                         UHL 1 FT CE                       Otherwise the eye protection
+                                                                                                                                                                                device can only be used
+                                 User manual                                                               Safety checks                      PC-face shield goldcoated:        against impacts with high ve-
+                     Universal-visor carrier with face shield                                              Before using the face shield the   2-5 UHL 1 BT 9 CE                 locity in room temperature.
+                                                                                                           user should do a safety check.     4-4 UHL 1 BT 9 CE 0196
+                                                                                                           Damaged face shields or other      4-5 UHL 1 BT 9 CE 0196            Article list:
+                                                                                                           damaged parts have to be
+                                                                                                           replaced.                          Explanation of the marking:       Visor carrier standard
+                                                                                                                                              2-5     = UV-shade                GFKHH001         GFKHH001-1
+                                                                                                           Maintenance/repairs                4-4/4-5 = IR-shade                GFKHH002 KGS GFKHH001-3
+                                                                                                           To be checked on a regular         UHL     = Manufacturer            GFKHH003         GFKHH003-1
+                                                                                                           basis:                                       Rudolf Uhlen GmbH       GFKHH003-3 GFKHH003-8
+                                                                                                           ■ Attachment and fit of the        166     = EN Norm                 GFKHH003 KGS GFKHH004
+                                                                                                             visor carrier on the hard hat.   1       = optical class           GFKHH005-2 GFKHH008
+                                                                                                             Also the tension spring          F       = mechanical impact       GFKHH008 KGSGFKHH008-3
+                                                                                                             should be checked.                         with low energy         GFKHH012         GFKHH012-3
+                                                                                                           ■ Folding mechanism of the         B       = mechanical impact       GFKHH015 KGS GFKHH015
+                                                                                                             visor carrier. If necessary                with medium Energy      GFKTP002
+                                                                                                             the safety nut has to be         T       = extr. temperatures
+                                                                                                             tightened.                       9       = molten metal and        Face-shield made of PC
+                                                                                                           ■ Attachment of the face                     hot solids              GFKVI002      GFKVI002-1
+                                                                                                             shield to the visor carrier.     CE      = CE sign                 GFKVI002-3    GFKVI002-4
+                                                                                                             Especially the rotating fas-     0196    = notified body           GFKVI002-5    GFKVI002-9
+                                                                                                             teners have to be checked.                                         GFKVI016-2    GFKVI016-3
+                                                                                                           ■ The face shield has to be        DIN CERTCO Gesellschaft für       GFKVI102      GFKVI102-5
+Description                        Face shield                         ■ Initially the face shield is        checked for its transparency     Konformitätsbewertung mbH         GFKVI102-9    GFKVI202
+                                   ■ The face shields are pro-           attached with one of its oval       and other damages.               Alboinstr. 56                     GFKVI202-2    GFKVI204
+Universal-visor carrier              duced in various models.            holes on the rotary fastener                                         12103 Berlin
+■ The visor carrier is the link      They differ in thickness,           and fixed by turning the fas-     Repairs can only be done with      Notified Body: No. 0196           Face shield made of CA
+  between the hard hat and           shape, shade or material.           tener or it is shoved under       the original parts of the manu-                                      GFKVI007       GFKVI007-4
+  the safety visor.                                                      the clip fastener.                facturer.                          Warning!                          GFKVI007-9     GFKVI200
+                                   ■ For IR-protection the face                                                                               Eye-protection devices against    GFKVI200-2
+■ It is made out of high quality     shields can be gold-coated.       ■ That followed the visor is        Decay time/aging                   particles with high velocity
+  aluminium.                                                             pulled over the visor carrier’s   All used materials are exposed     could transmit the impact ener- Face shield made of TA
+                                   ■ On the upper edge the face          positioning pins up to the        to environmental impacts like      gy, if the device is worn togeth- GFKVI005
+■ Due to a powerful tension          shields are punched to be           second rotating fastener /        UV-radiation, acid rain and        er with standard glasses.
+  spring the visor carrier has a     attached to the visor carrier.      clip fastener. There it is also   various other impacts.                                               Face shield made of PPSU
+  secure fit on the hard hat.                                            fixed by turning the fastener.    Therefore especially the per-      If the eye-protection device is GFKVI513
+                                   ■ The face shields fit both the                                         sonal protective equipment         composed of two different de-
+■ The    universal-visor carrier     Rudolf Uhlen visor carriers       Storage                             made of thermoplastic plastics     vices, only the protection of the Face shield gold-coated
+  fits all standard hard hats.       as well as the Rudolf Uhlen       Personal protective equipment       should be replaced after 3         device with the lower protection GFKVI001        GFKVI001-1
+  Different models can be            headgear.                         should be stored in dry rooms.      years the latest.                  class is given.                   GFKVI001-2     GFKVI001-6
+  manufactured for special                                             Especially components made
+  hard hat shapes.                 Manual                              of plastics should not be ex-       Replacement indicators for the     Notice relating to the mutual     Manufacturer:
+                                   ■ To attach the visor carrier to    posed to intense solar radia-       visor carriers are mainly the      compability of the marking        Rudolf Uhlen GmbH
+■ The face shields are at-           the hard hat, the u-profile of    tion.                               period of use and its overall      (s. DIN EN 166 note d, e and f    Am Höfgen 13 – 42781 Haan
+  tached with a rotating fas-        the carrier is slid on the brim                                       condition.                         in table 12).                     Tel.:          0049-2129-1444
+  tener or with a clip fastener.     of the hard hat.                  Cleaning                                                                                                 Fax:          0049-2120-59980
+                                                                       The universal-visor carriers and    Marking                            If protection against mechani- Internet: www.aschua-uhlen.de
+■ The face shields can be          ■ That followed the tension         the   face-shields    can     be    Aluminium visor carrier:           cal impacts with high velocity in E-mail: info@aschua-uhlen.de
+  lifted into 4 positions.           spring is pulled over the         cleaned with water and stand-       UHL 166 BT CE                      extreme temperatures is need- Gen. manager: Volker Fiedler
+                                     back of the hard hat. There-      ard detergents. However, the                                           ed, the used eye protection                        Steffen Fiedler
+                                     by the visor carrier cannot       face shields should be dried        PC-/PPSU-face shield:              device has to be marked with Trade register no.: HRB 17088
+                                     slip off the hard hat.                                                UHL 1 BT 9 CE                      the letter T after the letter for Register court Wuppertal
+
+=== página 3 ===
+Gesellschaft für Konformitätsbewertung mbH
+                                                                                                               (€
+                                             EU-Baumusterprüfbescheinigung
+
+  Inhaber                                    Rudolf Uhlen GmbH
+                                             Am Höfgen 13
+                                             42781 Haan
+
+  Registernummer                             C1844U HL/R6
+
+  Produkt                                    Infrarotschutzschild
+
+
+  Typ~ Modell                                GFKVI001-1 / GFKVI020-1 / GFKVI001-6
+
+
+  Prüfgrundlage ( n)                         DIN EN 166:2002-04
+                                             DIN EN 171:2002-08
+
+
+  Prüfberichte/                              10903-PZA-13, 12411-PZA-14, 1068-PZA-15, 10932-PZA-16, 10952-PZA-17,
+  Prüfzeichen                                10954-PZA-17, 10906-PZA-13, 12411-PZA-14, 1068-PZA-15, 10934-PZA-16,
+                                             10872-PZA-18
+
+  Kennzeichnung                              Detaillierte Kennzeichnung siehe Anhang
+  des Produktes
+
+  Gültigkeitszeitraum                        2018-12-14 bis 2022-09-13
+
+
+  Konformität                                DIN CERTCO bestätigt die Übereinstimmung des Baumusters mit den geltenden
+                                             grundlegenden Gesundheitsschutz- und Sicherheitsanforderungen nach Anhang II
+                                             der Verordnung (EU) 2016/425 für persönliche Schutzausrüstung. Die Bewertung
+                                             beruht auf den vom Hersteller oder vom bevollmächtigten Vertreter eingereichten
+                                             Prüfmustern, den technischen Unterlagen, sowie dem Prüfbericht des Prüflabors.
+
+                                             Eventuell vorhandene Vorgängerversionen dieser EU-Baumusterprüfbescheinigung
+                                             verlieren hiermit ihre Gültigkeit.
+
+                                             Weitere Informationen siehe Anhang.
+
+
+
+
+                                             2018-12-14
+
+  (( DAk~~sche                               Benannte Stelle 0196
+              Akkreditierungsstelle
+              D-ZE-11125-01-00
+
+
+
+
+DIN CERTCO Gesellschaft für Konformitätsbewertung mbH · Alboinstraße 56 · D-12103 Berlin · www.dincertco.de
+
+=== página 4 ===
+Gesellschaft für Konformitätsbewertung mbH
+
+
+
+
+                                                    ANHANG                                                             Seite 1 von 2
+
+
+         Zertifikat                                 C1844U HL/R6 von 2018-12-14
+
+
+         Herstellerkennzeichen                      UHL
+
+
+         Kennzeichnung                              GFKVIOOl-1 / GFKVI020-1:
+         des Produktes                              Flächenbrechwert 0 dpt bis 7,0 dpt: 4-5 UHL 1 BT 9 CE 0196
+                                                    Flächenbrechwert> 7,0 dpt: 4-5 UHL 2 BT 9 CE 0196
+                                                    GFKVIOOl-6:
+                                                    4-5 UHL 1BT9 CE 0196
+
+
+             '                                      Grad der mechanischen Festigkeit: Schutz gegen Teilchen hoher Geschwindigkeit
+         Pro du ktspezifi kationen
+                                                    bei extremen Temperaturen BT (120 m/s)
+                                                    Optische Klasse: 1 (Flächenbrechwert< 7,5 dpt)
+                                                    Schutzstufe: 4-5
+                                                    Schutz gegen Schmelzmetall und heiße Festkörper: 9
+
+                                                    Material: PC
+                                                    Farbe: Grün, goldbeschichtet
+                                                    Mittendicke: 1,0 mm
+
+
+         Weitere                                    GFKVIOOl-1 / GFKVIOOl-6: 500 mm x 250 mm
+         Produktinformationen                       GFKVI020-1: 260 mm x 150 mm (für Metallhalterahmen BFKFE003)
+
+                                                    GFKVIOOl-6 als: Standard, 3M
+
+
+         Bestimmungen/Pflichten                     Diese EU-Baumusterprüfbescheinigung ist Eigentum von DIN CERTCO und kann
+                                                    zurückgezogen werden, wenn die Bedingungen, die zur ihrer Ausstellung geführt
+                                                    haben, nicht mehr erfüllt sind.
+
+                                                    Die Informationsbroschüre (Gebrauchsanweisung) zum genannten
+                                                    Augenschutzprodukt muss in den Amtssprachen des Bestimmungslandes verfasst
+                                                    sein und unter anderem folgende Angaben zur notifizierten Stelle enthalten:
+
+                                                    DIN CERTCO Gesellschaft für
+                                                    Konformitätsbewertung mbH
+                                                    Alboinstraße 56
+                                                    12103 BERLIN
+                                                    DEUTSCHLAND
+                                                    Kennnummer der notifizierten Stelle: 0196
+
+                                                    Auf dem Produkt muss, soweit möglich, eine Typen-, Chargen- oder
+
+
+
+
+(j;a.C DIN CERTCO Gesellschaft für Konformitätsbewertung mbH · Alboinstraße 56 · D-12103 Berlin · www.dincertco.de
+
+=== página 5 ===
+Gesellschaft für Konformitätsbewertung mbH
+
+
+
+
+                                                    ANHANG                                                                 Seite 2 von 2
+
+
+         Zertifikat                                 C1844UHL/R6 von 2018-12-14
+
+                                                    oder ein anderes Kennzeichen zur Identifikation angebracht sein.
+
+                                                    Auf dem Produkt muss, soweit möglich, der Name und die Postanschrift des
+                                                    Herstellers oder, sofern dieser nicht im Europäischen Wirtschaftsraum ansässig ist,
+                                                    der Name und die Postanschrift eines im Europäischen Wirtschaftsraum ansässigen
+                                                    bevollmächtigten Vertreters oder Einführers angebracht sein.
+
+                                                    Auf dem Produkt und dessen Verpackung muss Monat und Jahr der Herstellung und/
+                                                    oder Monat und Jahr des Verfalls unauslöschlich und eindeutig angebracht sein.
+
+                                                    Das Produkt muss mit der Kennnummer der notifizierten Stelle gekennzeichnet
+                                                    werden, welche die Überwachung des Produktes gemäß Anhang VII (Modul C2) oder
+                                                    VIII (Modul D) der Verordnung (EU) 2016/425 durchführt.
+
+                                                    Diese EU-Baumusterprüfbescheinigung darf nur in Verbindung mit einem der
+                                                    Konformitätsbewertungsverfahren gemäß der Verordnung (EU) 2016/425 Artikel 19
+                                                    Buchstabe c verwendet werden.
+
+                                                    Jede Änderung am Produkt, den technischen Unterlagen oder dem
+                                                    Qualitätssicherungssystem muss DIN CERTCO schriftlich mitgeteilt werden.
+
+                                                    Es gelten die Allgemeinen Geschäftsbedingungen von DIN CERTCO.
+
+
+
+
+W/J..c., DIN CERTCO Gesellschaft für Konformitätsbewertung mbH · Alboinstraße 56 · D-12103 Berlin · www.dincertco.de
+
+=== página 6 ===
+RUDOLF UHLEN GmbH
+Herstellung von Arbeitsschutzartikeln                                      42781 Haan - Am Höfgen 13     Telefon (02129) 1444
+                                                                          42761 Haan - Postfach 1722    Fax      (02129) 59980
+                                                                           www.aschua-uhlen.de           info@aschua-uhlen.de
+
+Rudolf Uhlen GmbH - Am Höfgen 13 - 42781 Haan
+
+
+
+EU-KONFORMITÄTSERKLÄRUNG (2018.R3)
+
+1. Artikel:                 GFKVI001-6
+
+2. Hersteller:              Rudolf Uhlen GmbH
+                            Am Höfgen 13
+                            42781 Haan
+
+3. Die alleinige Verantwortung für die Ausstellung dieser Konformitätserklärung trägt der Hersteller
+   Rudolf Uhlen GmbH.
+
+4. Gegenstand der Erklärung:
+                  Schutzscheibe aus PC, grün, 500x250x1mm, goldbedampft, lackiert,
+                  Schutzstufe 4-5
+
+5. Der unter Nummer 4 beschriebene Gegenstand der Erklärung entspricht den einschlägigen Harmoni-
+   sierungsrechtsvorschriften der Union: Richtlinie 2001/95/EG und Verordnung (EU) 2016/425
+
+6. Angabe der verwendeten einschlägigen harmonisierten Normen oder sonstigen technischen Spezifi-
+   kationen, für die die Konformität erklärt wird, einschließlich des Datums der Normen bzw. sonstigen
+   technischen Spezifikationen: EN 166:2001 und EN 171:2002
+
+7. Die notifizierte Stelle DIN CERTCO Gesellschaft für Konformitätsbewertung mbH, Alboinstr. 56,
+   12103 Berlin (0196) hat die EU-Baumusterprüfung (Modul B) durchgeführt und die
+   EU-Baumusterprüfbescheinigung C1844UHL/R6 ausgestellt.
+
+8. Die PSA unterliegt folgendem Konformitätsbewertungsverfahren:
+   Konformität mit dem Baumuster auf der Grundlage einer internen Fertigungskontrolle mit über-
+   wachten Produktprüfungen in unregelmäßigen Abständen (Modul C2) unter Überwachung der
+   notifizierten Stelle DIN CERTCO Gesellschaft für Konformitätsbewertung mbH, Alboinstr. 56,
+   12103 Berlin (0196).
+
+9. Weitere Angaben:
+   Unterzeichnet für und im Namen von:
+   Rudolf Uhlen GmbH
+
+Haan, 19. Dezember 2018:
+
+
+
+
+             Steffen Fiedler
+            -Geschäftsführer-
+
+Geschäftsführer: Volker Fiedler
+                  Steffen Fiedler    Bankverbindung:
+Handelsregisternr.: HRB 17088        Stadt-Sparkasse Solingen - BLZ 342 500 00 - Kto.-Nr.: 11502   USt.-IdNr.: DE 237737641
+Registergericht: Wuppertal           IBAN: DE20 3425 0000 0000 0115 02 BIC: SOLSDE33XXX                                    
+                                                                                                   Steuer-Nr.: 135/5760/1091
+
+=== página 7 ===
+RUDOLF UHLEN GmbH
+Herstellung von Arbeitsschutzartikeln                                      42781 Haan - Am Höfgen 13     Telefon (02129) 1444
+                                                                          42761 Haan - Postfach 1722    Fax      (02129) 59980
+                                                                           www.aschua-uhlen.de           info@aschua-uhlen.de
+
+Rudolf Uhlen GmbH - Am Höfgen 13 - 42781 Haan
+
+
+
+EU-DECLARATION OF CONFORMITY (2018.R3)
+
+1. PPE:                     GFKVI001-6
+
+2. Manufacturer:            Rudolf Uhlen GmbH
+                            Am Höfgen 13
+                            42781 Haan
+
+2. This declaration of conformity is issued under the sole responsibility of the manufacturer
+   Rudolf Uhlen GmbH.
+
+4. Object of the declaration:
+                    Visor made of PC, green, 500x250x1mm, sealed gold-coating,
+                    IR-shade 4-5
+
+5. The object of the declaration described in point 4 is in conformity with the relevant Union harmonisa-
+   tion legislation: guideline 2001/95/EG and regulation (EU) 2016/425
+
+6. References to the relevant harmonised standards used, including the date of the standard, or refer-
+   ences to the other technical specifications, including the date of the specification, in relation to which
+   conformity is declared: EN 166:2001 and EN 171:2002
+
+7. The notified body DIN CERTCO Gesellschaft für Konformitätsbewertung mbH, Alboinstr. 56,
+   12103 Berlin (0196) performed the EU type-examination (Module B) and issued the EU type-
+   examination certificate C1844UHL/R6.
+
+8. The PPE is subject to the conformity assessment procedure based on internal production control plus
+   supervised product checks at random intervals (Module C2) under surveillance of the notified body
+   DIN CERTCO Gesellschaft für Konformitätsbewertung mbH, Alboinstr. 56, 12103 Berlin (0196).
+
+9. Additional information:
+   Signed for and on behalf of:
+   Rudolf Uhlen GmbH
+
+Haan, 19. Dezember 2018:
+
+
+
+
+             Steffen Fiedler
+            -General Manager-
+
+
+
+Geschäftsführer: Volker Fiedler
+                  Steffen Fiedler    Bankverbindung:
+Handelsregisternr.: HRB 17088        Stadt-Sparkasse Solingen - BLZ 342 500 00 - Kto.-Nr.: 11502   USt.-IdNr.: DE 237737641
+Registergericht: Wuppertal           IBAN: DE20 3425 0000 0000 0115 02 BIC: SOLSDE33XXX                                    
+                                                                                                   Steuer-Nr.: 135/5760/1091

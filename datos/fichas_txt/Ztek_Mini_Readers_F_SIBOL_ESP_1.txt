@@ -1,0 +1,141 @@
+# Fuente: /Users/xabier/Desktop/Sibol/03_Marketing/Catalogos por sectores/Fichas tecnicas/Ztek_Mini_Readers_F_SIBOL_ESP-1.pdf
+# Tipo: ficha
+
+=== página 1 ===
+Ztek® ANSI CE CSA                                                         Mini Ztek ANSI CE CSA
+          Pieza nasal integrada                                                    Mini Ztek tiene todas las excelentes características de Ztek en un
+          Las puntas de las patillas de goma suave y                               diseño más adecuado para tamaños faciales más finos
+           antideslizante brindan un ajuste sin ataduras
+TIPS                                                                        TIPS
+GOMA                                                                        GOMA
+
+
+
+
+ Código              Lentes y patillas                                    Código              Lentes y patillas
+ ES2510S •••              Transparente                                    ES2510SN •••             Transparente
+ ES2510ST •••        AF   Transparente H2X                                ES2515SN •••             Café
+ ES2515S •••              Café                                            ES2520SN •••             Gris
+ ES2520S •••              Gris                                            ES2580SN •••             I/O Espejizado
+ ES2530S •••              Ámbar
+ ES2540S •••              Naranja
+ ES2560S •••              Infinity Blue
+ ES2575S •••              Espejizado azul
+ ES2580S •••              I/O Espejizado
+
+
+
+
+Ztek Readers ANSI CE CSA
+
+  TIPS
+  GOMA
+
+                      Código                 Lentes y patillas
+                      ES2510R10 •••               Transparente +1.0 Mag
+                      ES2510R20 •••               Transparente +2.0 Mag
+                      ES2510R25 •••               Transparente +2.5 Mag
+
+
+
+
+(P) +44 (0) 1635 254220 | (E) info@pyramexeurope.com
+
+=== página 2 ===
+Ztek®                                                                                       Mini Ztek
+ Especificaciones Generales                      Materiales                                  Especificaciones Generales                       Materiales
+ Peso: 21 gr                                    Lente: policarbonato                        Peso: 20 gr                                      Lente: policarbonato
+                                                Patillas: policarbonato                     DP: 50 mm                                        Patillas: policarbonato
+ PD: 68 mm
+                                                Puntas de patillas: cloruro de polivinilo
+ Puente: 13 mm                                  (PVC)                                       Puente: 12mm                                     Puntas de patillas: cloruro de polivinilo (PVC)
+ Base Lente: 10 curvA                           Bisagra: policarbonato                      Base de la lente: curva 10                       Bisagra: policarbonato
+                                                Tornillo: acero inoxidable
+ Diagonal del tamaño de la lente: 64 mm                                                     Diagonal del tamaño de la lente: 73,8 mm         Tornillo: acero inoxidable
+                                                Pieza nasal: policarbonato
+ Tamaño de lente vertical: 44 mm                Protecciones laterales: policarbonato       Tamaño de la lente vertical: 41 mm               Pieza nasal: policarbonato
+ Grosor de la lente: 2,3 mm                                                                 Grosor de la lente: 2,3 mm                       Protecciones laterales: policarbonato
+ Longitud total (lente - punta): 154 mm                                                     Longitud total (lente - punta): 144 mm
+ Ancho total (bisagra - bisagra): 137,5 mm                                                  Ancho total (bisagra - bisagra): 128 mm
+
+
+ Código                  Marcado Lentes             Marcado Patillas                         Código                  Marcado Lentes             Marcado Patillas
+ ES2510S                 2C - 1.2 P 1 F CE          CE P EN166 F                             ES2510SN                2C - 1.2 P 1 F CE          CE P EN166 S H
+ ES2510ST                2C - 1.2 P 1 F N CE        CE P EN166 F                             ES2515SN                5 - 2.5 P 1 F CE           CE P EN166 S H
+ ES2515S                 5 - 2.5 P 1 F CE           CE P EN166 F                             SE2520SN                5 - 2.5 P 1 F CE           CE P EN166 S H
+ ES2520S                 5 - 2.5 P 1 F CE           CE P EN166 F                             ES2580SN                5 - 1.7 P 1 F CE           CE P EN166 S H
+ ES2530S                 2 - 1.2 P 1 F CE           CE P EN166 F
+ ES2540S                 2 - 1.7 P 1 F CE           CE P EN166 F
+ ES2560S                 2C - 1.4 P 1 F CE          CE P EN166 F
+ ES2575S                 5 - 2.5 P 1 F CE           CE P EN166 F                             Símbolos marcado Lentes                         Símbolos marcado Patillas
+ ES2580S                 5 - 1.7 P 1 F CE           CE P EN166 F                            Código - campo de uso                            Símbolos
+                                                                                            2 o 3: filtro UV                                CE: estándar de Europa
+                                                                                            5 o 6: Filtro solar                             P: marca del fabricante
+                                                                                            Percepción del color                            H: tamaño de cabeza pequeño
+                                                                                            C: percepción del color intacta                 EN166: Especificación CE para gafas
+ Símbolos marcado Lentes                         Símbolos marcado Patillas                  Clase de protección                             protectoras
+Código - campo de uso                            Símbolos                                                                                   Fuerza mecánica
+                                                                                            1.2 - 6: Grado de filtración de luz visible
+2 o 3: filtro UV                                 CE: estándar de Europa                                                                     S: Impacto extra fuerte
+                                                                                            Clase óptica
+5 o 6: Filtro solar                              P: marca del fabricante                    1: alta calidad óptica, sin distorsión óptica
+Percepción del color                             EN166: Especificación CE para gafas
+C: percepción del color intacta                  protectoras                                Fuerza mecánica
+                                                 Fuerza mecánica                            F: Impacto de baja energía, resiste un 6
+Clase de protección
+                                                 F: impacto de baja energía                 mm, 0,86 g a 45 m/s
+1.2 - 6: Grado de filtración de luz visible
+                                                                                            Símbolos
+Clase óptica
+                                                                                            P: marca del fabricante
+1: alta calidad óptica, sin distorsión óptica
+                                                                                            N: Filtro con antivaho
+
+Fuerza mecánica
+F: Impacto de baja energía, resiste un 6
+mm, 0,86 g a 45 m/s
+Símbolos
+P: marca del fabricante
+N: Filtro con antivaho
+
+
+
+
+(P) +44 (0) 1635 254220 | (E) info@pyramexeurope.com
+
+=== página 3 ===
+Ztek® Readers
+ Especificaciones Generales                                     Materiales
+Peso: 21 gramos                                                Lente: policarbonato
+DP: 68 mm                                                      Patillas: policarbonato
+Puente: 13mm                                                   Puntas de patillas: cloruro de polivinilo (PVC)
+Base de la lente: curva 10                                     Bisagra: policarbonato
+Diagonal del tamaño de la lente: 64 mm                         Tornillo: acero inoxidable
+Tamaño de lente vertical: 44 mm                                Pieza nasal: policarbonato
+Grosor de la lente: 2,5 mm                                     Protecciones laterales: policarbonato
+Longitud total (lente - punta): 154 mm
+Ancho total (bisagra - bisagra): 137,5 mm
+
+
+ Código                      Marcado Lente                  Marcado Montura                 Marcado Patilla
+ S2510R10                    2C - 1.2 P 1 F CE              + 1.00                          CE P EN166 F
+ S2510R20                    2C - 1.2 P 1 F CE              + 2.00                          CE P EN166 F
+ S2510R25                    2C - 1.2 P 1 F CE              + 2.50                          CE P EN166 F
+
+
+ Símbolos Marcado Lentes                                        Símbolos Marcado Montura                         Símbolos Marcado Patillas
+Código - campo de uso                                           +1.00: aumento de +1.0                           Símbolos
+2 o 3: filtro UV                                                +2.00: aumento de +2.0                           CE: estándar de Europa
+Percepción del color                                            +2.50: aumento de +2.5                           P: marca del fabricante
+C: percepción del color intacta                                                                                  EN166: Especificación CE para gafas protectoras
+Clase de protección
+                                                                                                                 Fuerza mecánica
+1.2 - 6: Grado de filtración de luz visible
+                                                                                                                 F: impacto de baja energía
+Clase óptica
+1: alta calidad óptica, sin distorsión óptica
+Fuerza mecánica
+F: Impacto de baja energía, resiste 6 mm, 0,86 g a 45 m/s
+Símbolos
+P: marca del fabricante
+CE: estándar de Europa

@@ -1,0 +1,80 @@
+# Fuente: /Users/xabier/Desktop/Sibol/03_Marketing/Catalogos por sectores/Fichas tecnicas/EG704T_F_SIBOL_ESP-1.pdf
+# Tipo: ficha
+
+=== página 1 ===
+EG704T
+
+PRODUCTO CE - HOJA DE ESPECIFICACIONES
+                                          Gafas de protección ergonómicas
+
+
+
+                                         Gafa Panorámica de perfil bajo
+
+
+
+
+                                         Gafas de protección ergonómicas
+                                         Referencia     Lentes
+                                         EG704T•••             Transparente, antivaho
+
+                                         • Diseño ergonómico, deportivo y moderno con montura antirreflectante.
+                                         • La ventilación directa evita el empañamiento.
+                                         • Correa elástica ajustable y montura blanda de PVC.
+                                         • Lentes de policarbonato antirrayaduras que proporcionan una protección del 99 % frente a UVA/B/C
+
+                                          ESPECIFICACIONES GENERALES
+                                          Puente: 21 mm
+                                          Punto más cercano entre lentes: 18 mm
+                                          Base del lente: Curvatura 6
+                                          Tamaño del lente, diagonal: 82 mm
+                                          Tamaño del lente, vertical: 52 mm
+                                          Grosor del lente: 2 mm x 2,2 mm
+                                          Anchura total (bisagra a bisagra): 148 mm
+                                          Distancia pupilar: 64 mm
+                                          Peso: 35 g
+
+                                          EMBALAJE
+                                          Bolsa de polietileno: 1 unidad
+                                          Caja interior: 12 unidades
+                                          Maletín: 144 unidades
+
+=== página 2 ===
+EG704T
+
+PRODUCTO CE - HOJA DE ESPECIFICACIONES
+                                          COMPONENTE                   MATERIAL                            CARACTERÍSTICAS
+                                          Puente nasal                 N/A                                 Integrado en la montura de PVC
+                                          Montura                      PVC                                 Diseño de montura ergonómico
+                                          Correa                       N/A                                 Correa elástica
+                                          Lentes                       Policarbonato                       Curvatura de la base 6
+                                          Pantallas laterales          N/A                                 Integradas en la montura de PVC
+                                          Conector                     Nailon                              Diseño estrecho y moderno
+
+                                          REFERENCIA            LENTES                                    INSCRIPCIONES EN LOS LENTES INSCRIPCIONES EN LA MONTURA
+                                          EG704T                     Transparente, antivaho               2C - 1.2 P 1 BT CE          P EN166 3 BT CE
+
+                                          INSCRIPCIONES EN LOS LENTES                                                 INSCRIPCIONES EN LA MONTURA
+                                         Código - ámbito de uso:                                                     Símbolos:
+                                         2 o 3: filtro UV                                                            CE: norma europea
+                                         5 o 6: filtro solar                                                         P: indicación de fabricación
+                                                                                                                     EN 166: especificación CE para gafas de protección
+                                         Percepción del color:
+                                         C: percepción del color intacta                                             Resistencia mecánica:
+                                                                                                                     F: impactos de baja energía
+                                         Grado de protección:                                                        B: impactos de energía media
+                                         1.2 a 6: grado de filtración de luz visible                                 BT: impactos de energía media a temperaturas extremas
+
+                                         Clase óptica:                                                               Grado de protección:
+                                         1: alta calidad óptica; sin distorsión óptica                               3: protección frente a gotas de líquido
+                                                                                                                     4: protección frente a partículas grandes de polvo
+                                         Resistencia mecánica:
+                                         S: extra fuerte, resiste la caída de una bola de 22 mm y 43 g a 1,30 m/s
+                                         F: impactos de baja energía, resiste 6 mm, 0,86 g a 45 m/s
+                                         B: impactos de energía media, resiste 6 mm, 0,86 g a 120 m/s
+                                         A: impactos de alta energía, resiste 6 mm, 0,86 g a 190 m/s
+
+                                         Símbolos:
+                                         P: indicación de fabricación
+                                         N: filtro con prestaciones antivaho
+                                         CE: norma europea

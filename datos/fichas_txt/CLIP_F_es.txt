@@ -1,0 +1,187 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/GAS DETECTOR_ESP/CLIP_F_es.pdf
+# Tipo: ficha
+
+=== página 1 ===
+Clip SGD
+Monitor personal
+de un solo gas
+que no requiere
+mantenimiento
+Fácil mantenimiento
+Fácil de usar
+
+=== página 2 ===
+Clip SGD
+Monitor personal de un solo gas
+que no requiere mantenimiento
+Clip Single Gas Detector (SDG) es un gas industrial detector
+diseñado para uso en áreas peligrosas y ofrece monitoreo de
+
+ligero y libre de mantenimiento. Clip SGD tiene una vida útil
+de 2 años y está disponible para hidrógeno sulfuro (H2S),
+monóxido de carbono (CO) u oxígeno (O2).
+
+El detector de gas personal Clip SDG está diseñado para
+soportar las condiciones de trabajo industriales más duras
+y ofrece tiempo de alarma líder en la industria, cambiable
+niveles de alarma y registro de eventos, así como fácil de
+usar soluciones de prueba funcional y calibración.
+
+
+
+
+ Fácil mantenimiento
+                                                                Garantiza el cumplimiento normativo si se producen cambios en la
+ Niveles de alarma intercambiables
+                                                                normativa o en los procedimientos de la empresa
+
+ Estación base del clip SGD
+                                                                equipo técnico o de servicio
+
+                                                                Avisa al usuario y a los miembros del equipo de que el monitor no
+ Indicación de «prueba de funcionamiento pendiente»
+                                                                cumple la normativa y requiere una prueba de funcionamiento
+
+
+
+
+Fácil de usar
+Compacto y ligero                                               No invasivo y fácil de llevar. Perfecto para cualquier duración de turno
+
+                                                                Ofrece simplicidad a los usuarios
+Funcionamiento mediante un único botón
+                                                                Reduce el tiempo de formación
+
+
+
+
+Amplio rango de temperaturas de funcionamiento
+
+Resistente al agua y al polvo Hasta                             IP66 e IP67
+
+
+
+
+ Preciso
+ Cuenta atrás y lecturas en tiempo real disponibles             Resolución de 0,1 para ácido sulfhídrico
+
+=== página 3 ===
+Estación base del clip SGD
+
+
+                                                               Los monitores portátiles con pruebas de funcionamiento tienen
+                                                               cada vez una mayor relevancia en el mercado. Garantizar que
+                                                               los sensores respondan a una concentración conocida de gas
+                                                               sigue siendo la mejor manera de comprobar que el monitor
+                                                               funciona de la forma prevista y que no está dañado.
+
+                                                               La estación base del clip SGD proporciona pruebas
+                                                               de funcionamiento, gestión de eventos y calibración desde
+                                                               una estación con múltiples unidades fácil de usar y ofrece
+
+
+                                                               Asimismo, mantiene todos los registros de eventos
+                                                               importantes que demuestran a los usuarios que funcionan
+                                                               de conformidad con los requisitos de la empresa.
+
+Uso de gas bajo control                                         Reduce el coste de las pruebas de funcionamiento
+
+Gestiona la calibración                                         Gestiona la calibración y guarda registros del evento
+
+                                                                Puede supervisar una amplia variedad de parámetros de pruebas y
+Flexible
+
+Todos los datos se guardan en una memoria USB                   Transferencia de datos sencilla
+
+                                                                Perfecto para utilizarlo en el interior de un vehículo o en múltiples
+Alimentación o batería recargable
+                                                                emplazamientos
+
+Alberga hasta 4 clips a la vez
+
+
+Gases y rangos
+
+
+Clip SGD                                                       Accesorios
+                  Número                                        Pieza             Descripción
+Gas                                 Alarma 1       Alarma 2
+                  de pieza
+H2S               CL-H-2            2 ppm          5 ppm        Prueba de CL      Estación base del clip SGD
+
+H2S               CL-H-5            5 ppm          10 ppm       Enlace IR CL      Enlace IR del clip SGD
+
+H2S               CLH-10            10 ppm         15 ppm
+
+CO                CL-C-20           20 ppm         100 ppm
+
+CO                CL-C-25           25 ppm         50 ppm
+
+CO                CL-C-30           30 ppm         100 ppm
+
+CO                CL-C-35           35 ppm         50 ppm
+                                                   23,5 % de
+O2                CL-O-19           19 % de vol.
+                                                   vol.
+
+=== página 4 ===
+Tamaño                                                                                               91 x 54 x 32 mm (3,6 x 2,1 x 1,3 pulgadas)
+
+ Peso                                                                                                 93 g (2,7 onzas) gas tóxico, 104 g (3,7 onzas) O2
+
+ Temperatura                                  H2S                                                                                   -86oF a +122oF
+
+                                              CO                                                                                de -86oF a +122oF
+
+                                              O2                                                                                de -86oF a +122oF
+
+ Humedad                                                                                              15 % a 90 % de HR
+
+ Alarmas                                                                                              LED visuales superiores, frontales y laterales
+                                                                                                      Alerta acústica de 90 dB a 10 cm
+                                                                                                      Vibración
+
+ Registro de eventos                                                                                  Los 30 eventos más recientes
+
+ Protección hermética                                                                                 IP66 e IP67
+
+ Pruebas                                                                                              Autocomprobación al activarse y cada 20 h: pruebas
+                                                                                                      automáticas continuas de integridad de la batería
+
+ Vida operativa                                                                                       2 años > 2900 minutos de alarma*
+
+ Tiempo de almacenamiento                                                                             6 meses de almacenamiento antes de la activación
+                                                                                                      Se muestra en la etiqueta de la caja
+
+ Conformidad                                                                                          Directiva CEM 2014/30, FCC CFR 47 Parte 15, IECES-003
+
+                                                                                                      UL-913 y CSA-C22.2 N.º 157
+                                                                                                      Clase 1 Div. 1 y 2, Grupos A, B, C y D, T4
+                                                                                                      ATEX II 1G Ex ia IIC T4 Ga
+
+ Garantía                                      Clip SGD                                               2 años desde la activación*
+
+ Rango del sensor                              H2S                                                    0-100 ppm
+                                              CO                                                      0-300 ppm
+                                              O2                                                      0-30 % de vol.
+
+ Accesorio de comunicación
+ *4 minutos de alarma al día
+
+
+
+
+Se ha hecho todo lo posible para garantizar la exactitud de este documento en el tiempo de              Información técnica contenida en este documento o proporcionado de otro modo por Crowcon
+impresión. En Muchos factores más allá de los instrumentos de detección de Crowcon control y            estos a la aplicación de un cliente individual. es de los clientes responsabilidad exclusiva de llevar a
+únicamente dentro del conocimiento del usuario de acuerdo con la empresa política de mejora             cabo se basan en registros, pruebas o experiencia que la empresa cree que es confiable, pero la las
+continua del producto Crowcon Detection y el control pueden afectar el uso y el rendimiento de          pruebas necesarias para evaluar la utilidad de los productos y revisar todas las
+un producto de Crowcon en un aplicación particular. Instruments Limited se reserva el derecho
+de fabricar productos cambios sin previo aviso. Los productos son Como los productos pueden             No se garantiza la exactitud, integridad y naturaleza representativa de dicha información.
+ser utilizados por el cliente en circunstancias más allá del conocimiento y rutinariamente sujeto a     reglamentos y normas para garantizar su seguridad de operación en una aplicación particular.
+un programa de prueba que puede resultar en algunos cambios en las características control de
+Crowcon Detection Instruments Limited, no podemos determinar la relevancia de lo citado.
+
+
+
+
+                                                                                                                                                     www.crowcon.com

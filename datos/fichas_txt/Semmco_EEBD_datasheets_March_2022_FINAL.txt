@@ -1,0 +1,136 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/SCAPE DEVICE_ESP/SEMMCO DOC_NUEVOS ART TARIFA/Semmco-EEBD-datasheets_March-2022_FINAL.pdf
+# Tipo: ficha
+
+=== página 1 ===
+DATASHEET
+
+
+Marine 15 EEBD/Industrial 20 EEBD
+
+
+
+
+The Semmco EEBD is a self-contained, short duration,                 Features & Benefits
+closed circuit oxygen (O2) rebreather that is available in
+                                                                     • Quick and easy to don – comfortable to wear
+two different versions:
+                                                                     • Automatic quick start mechanism - instant O2 supply
+• Semmco Marine 15 EEBD – 15 minute duration for military,
+                                                                     • Lightweight (1.3kg)
+  maritime and offshore applications
+                                                                     • No face fit test required
+• Semmco Industrial 20 EEBD – 20 minute duration for
+                                                                     • Easily adjustable neck strap
+  industrial applications
+                                                                     • Clear face shield for panoramic vision
+The Semmco EEBD uses potassium superoxide (KO2) to                   • High visibility breathing bag
+provide oxygen to the user. As the EEBD is pulled from its           • Ideal for confined spaces - no bulky cylinder to carry
+carry case, a chlorate candle provides oxygen for the user’s first
+                                                                     • Maintenance free for up to 15 years (visual
+breath. As the user exhales into the bag, moisture from their
+                                                                       inspections recommended)
+exhaled breath activates the KO2 that then ‘scrubs’ the CO2
+                                                                     • Clear visual indicator on case to check viability
+and liberates oxygen. Oxygen continues to be generated while
+                                                                     • Robust, environmentally sealed product packaging featuring
+the EEBD is being used.
+                                                                       side mounted shoulder strap
+The Semmco EEBD is contained in a rigid case that is discarded       • Fits existing EEBD stowage racks on board ships
+once in use and the Semmco EEBD Marine fits into existing            • Belt mounted waist clip for industrial applications
+storage racks. The case features both an exterior indicator
+showing the validity of the set at a quick glance, as well as
+pictoral instructions for use. For industrial applications the set
+can be belt mounted using the belt clip accessory.
+
+The Semmco EEBD should be removed once a safe area
+has been reached.
+
+=== página 2 ===
+EEBD Technical Information                                 Technical Data
+ 1           Face shield
+                                                                                                Part no.
+ 2           Nose clip and mouthpiece
+                                                             Marine 15 EEBD minute with         802.015.00
+ 3           KO2 oxygen generator (inside bag)               carry case
+ 4           O2 starter (inside bag)                         Industrial 20 EEBD minute with     802.015.01
+ 5           Pressure relief valve                           carry case
+
+ 6           Lanyard starter                                 EEBD Training Set                  On request
+
+ 7           Breathing bag
+ 8           Neck strap
+                                                             Weight with case (kg) approx.      2kg
+                                                             Weight without case (kg) approx.   1.3kg
+                                       1                     Case dimensions (mm) approx.       210 x 230 x 100
+                                                             Operating time according to        15 minutes
+                                                             ISO23269-1:2008
+                                                             Operating time according to        20 minutes
+                                           2                 EN13794:20
+                                                             Operating time at rest according   60 minutes
+ 8                                                           to EN13794:2002
+                                                    3        Temperature inhaled gas 35L/min    <50o
+                                                             ISO23269-1
+                                                             Temperature inhaled gas 35L/min    <60o
+                                                        4    EN13794
+                                                             Breathing Bag Volume               ≥6 ltrs
+                                                        5
+                                                             CO2 content (inhaled gas)          <3%
+ 7                                                           Temperature: Storage               -20 to +60ºC
+                                                             Temperature: In use                -6 to +50ºC
+
+
+                                                6
+
+
+
+
+Approvals
+• Semmco Marine 15 EEBD:
+  MED Wheelmark, CE & UKCA Approval. Tested in
+  accordance with Marine Directive ISO23269-1:2008
+• Semmco Industrial 20 EEBD: CE & UKCA Approval.
+  Tested in accordance with EN13794:2002
+
+
+
+
+DATASHEET | Marine 15 EEBD/Industrial 20 EEBD
+
+=== página 3 ===
+Storage and conditions for use:                              Precautions
+The Semmco EEBD can be stored for up to 15 years. Official   • Due to the potential fire risk it is important to prevent the
+regulations on inspection must be observed. The following      ingress of flammable substances such as petrol, grease, or
+visual checks must be carried out on a regular basis:          solvents into the device before and during operation.
+1. The case is not damaged                                   • If the device is damaged there is a risk that flammable
+2. The anti-tamper label and seal are intact                   substances may be ignited if they come into contact with the
+3. The unit is within the expiry date                          oxygen producing chemical.
+4. The moisture indicator is blue and NOT pink               • Do not remove the device from the case until the equipment
+                                                               is required for use. Doing so may reduce the protection
+N.B. If these conditions are not met the unit should not       afforded by the device.
+be used and should be replaced with a new unit.
+                                                             Return conditions
+                                                             The Semmco EEBD can be returned for disposal or rework
+                                                             to Semmco LPS Limited.
+
+                                                             The Semmco EEBD contains potassium superoxide (KO2)
+                                                             therefore transportation hazard regulations apply when in
+                                                             transport. The device can only be transported by road, rail
+                                                             or air cargo and should be double bagged, sealed and marked
+                                                             with the appropriate hazard identification label.
+
+                                                             EEBDs for disposal or rework should be returned to:
+                                                             Semmco LPS Ltd
+                                                             9 Kestrel Way
+                                                             Goldsworth Park Industrial Estate
+                                                             Woking
+                                                             Surrey GU21 3BA
+
+                                                             Tel: +44 (0)1483 757200
+                                                             saleslps@semmco.com
+                                                             www.semmcolps.com
+                                                             Intelligent Engineering
+
+
+
+
+DATASHEET | Marine 15 EEBD/Industrial 20 EEBD

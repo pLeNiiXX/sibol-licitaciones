@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SIBOL Licitaciones · archivo de suministros: se pone al día cada noche a las 05:30.
+    cp dev/com.sibol.archivo.plist ~/Library/LaunchAgents/
+    launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.sibol.archivo.plist
+  Para pararlo:  launchctl bootout gui/$(id -u)/com.sibol.archivo
+  Si el Mac está apagado a esa hora, lo hace al encenderlo.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.sibol.archivo</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/xabier/Documents/Claude/SIBOL/SIBOL-LICITACIONES/scripts/archivo_diario.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>5</integer><key>Minute</key><integer>30</integer></dict>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>LowPriorityIO</key>
+  <true/>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>LANG</key><string>es_ES.UTF-8</string>
+    <key>PATH</key><string>/usr/local/bin:/opt/homebrew/bin:/usr/bin:/bin</string>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/xabier/Documents/Claude/SIBOL/SIBOL-LICITACIONES/logs/archivo_diario.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/xabier/Documents/Claude/SIBOL/SIBOL-LICITACIONES/logs/archivo_diario.log</string>
+</dict>
+</plist>

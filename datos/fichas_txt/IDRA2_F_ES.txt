@@ -1,0 +1,82 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HELMETS_ES/IDRA2_F_ES.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+   CASCO ELÉCTRICO
+   Modelo: IDRA 2
+   Cod.: WSB10000197
+
+
+
+Campo de aplicación
+Casco de protección con pantalla integrada para proteger al
+usuario contra el riesgo de formación de arco eléctrico en
+los cortocircuitos a baja tensión, salpicaduras de líquidos,
+gotitas y partículas.
+
+                                                                       del PREN 50365; los ensayos correspondientes se
+Características                                                        indican a continuación:
+El casco IDRA 2 está formado por:                                      • ensayo de prueba dieléctrica a 20 000 V y ensayo de rigidez
+                                                                       dieléctrica a 30 000 V.
+• un casquete exterior de ABS moldeado a presión
+                                                                       La pantalla IDRA 2 cumple los requisitos de la norma
+(con portalámparas integrado)
+                                                                       europea NF EN 166 : 2002, cuyos principales ensayos
+• un casquete interior de ABS moldeado a presión
+                                                                       se indican a continuación:
+• un arnés que comprende:
+                                                                       • potencias ópticas de las protecciones oculares, clase óptica 1
+- una cofia de tejido trenzado
+                                                                       • factor de transmisión, filtro de protección ultravioleta: número
+- una banda de cabeza de polietileno de baja
+                                                                       de escalón: 2-1,2, de acuerdo con la NF EN 170 : 2003
+densidad, con banda de nuca con cinta de cierre,                       • protección contra partículas lanzadas a gran velocidad,
+extraíble y ajustable de 49 a 63 cm                                    impacto a media energía 120 m/s, símbolo B
+- una banda de confort de 32 cm                                        • protección contra gotas y salpicaduras de líquidos, símbolo 3
+• una pantalla integrada de policarbonato con un espesor               • protección contra el arco eléctrico de cortocircuito, símbolo 8
+de 2,2 mm, de clase óptica 1, tratamiento antivaho                     • protección contra metal fundido y sólidos calientes, símbolo 9
+interior y antiarañazos exterior, con posibilidad de                   • resistencia al deterioro superficial por partículas finas, símbolo
+bloqueo en posición levantada y en posición de trabajo                 K
+• el casco se suministra de fábrica con barboquejo de                  • resistencia al vaho de las protecciones oculares, símbolo N
+4 puntos con mentonera                                                 La pantalla IDRA 2 cumple los requisitos del documento de
+Dimensiones pantalla: 330 x 200 mm                                     referencia GS ET 29, ensayo a 4 kA
+Peso: 650 g                                                            (clase 1). La combinación casco/pantalla IDRA 2 +
+                                                                       pasamontañas NOMEX cumple los requisitos del documento de
+Vida útil: casco + pantalla: 48 meses                                  referencia GS ET 29, ensayo a 7 kA (clase 2).
+
+Certificaciones y ensayos                                              Accesorios
+ El casco de protección cumple los requisitos de la                    Portaetiqueta rígido trasero, kit de 6 adhesivos de alta
+ norma NF EN 397+A1 : 2013, así como las siguientes                    visibilidad, barboquejo de 4 puntos con orejeras, pasamontañas
+ exigencias opcionales:                                                Nomex, ajuste de confort sani-contour 32 cm, etiqueta
+ • resistencia a muy bajas temperaturas, -30 °C                        identificativa grabada, cofia higiénica, lámpara frontal.
+ • aislamiento eléctrico, símbolo 440V~
+El casco de protección cumple los requisitos de la
+norma NF EN 50365 : 2002:
+                                                                       Marcado
+                                                                       El casco admite un marcado frontal (70 x 35 mm), lateral
+• ensayo de prueba dieléctrica a 5000 V y ensayo de                    (70 x 16 mm) o posterior (50 x 40 mm) por estampación
+rigidez dieléctrica a 10 000 V, símbolo de doble                       en caliente o grabación de sus iniciales o razón social.
+triángulo - clase 0
+El casco de protección cumple los requisitos
+
+
+
+                                       AET (casco) 2754/0090/158/04/19/0218/ALIENOR
+                                             PV PR EN50365 (casco) 14/05125/UTAC
+                                      AET (pantalla) n° 2009/090/085/04/12/0002/ALUTEC
+                                     Certificado según GS ET 29 (pantalla) 12_105-1 (RWE)
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestra página WEB www.spasciani.com
+
+NOTA: SPASCIANI SpA no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier
+      www.spasciani.co
+momento,  materiales, características técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene caracter orientativo y puede no
+representar
+      m     exactamente el productos descrito en el texto.
+
+ www.spasciani.com

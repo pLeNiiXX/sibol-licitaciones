@@ -1,0 +1,104 @@
+# Fuente: /Users/xabier/Downloads/ST_203-A2B2E2K2HgP3_ES-2024.pdf
+# Tipo: ficha
+
+=== página 1 ===
+FILTRO
+Modelo: 203 A2B2E2K2HgP3
+Cód. 124540000
+
+
+Filtro combinado con rosca estándar según EN 148-1 para gases
+y vapores de compuestos orgánicos con punto de ebullición su-
+perior a 65°C, gases y vapores inorgánicos, gases y vapores ácidos
+(SO2), Amoniaco (NH3) y sus derivados orgánicos, vapores de Mer-
+curio y partículas (polvos, humos y nieblas).
+El filtro puede ser utilizado con máscaras completas TR 82, TR
+2002 CL2 y TR 2002 CL3 y media máscara ST 85 o similares y tam-
+bién dotadas de rosca EN 148-1.
+
+
+
+
+INFORMACIÓN TÉCNICA
+
+Resistencia a la respiración
+a 30 l/min: 1.8 mbar
+a 95 l/min: 6.0 mbar
+
+Capacidad para gases
+                               Conc. gas      Flujo de    H.r. de     Conc. de       Duración mini-
+  Tipo              Gas de                                                                          Duración medi-
+           Clase               de ensayo     ensayo (l/   ensayo     saturación      ma requerida
+  filtro            ensayo                                                                             da (min)
+                                 (ppm)          min)        (%)        (ppm)             (min)
+    A        2      C6H12         5000          30          70             10                35                  50
+    B        2        Cl2         5000          30          70             0.5               20                  38
+                     H2S          5000          30          70             10                40                  46
+                     HCN          5000          30          70             10                25                 >35
+    E        2       SO2          5000          30          70             5                 20                  24
+    K        2       NH3          5000          30          70             25                40                  47
+   Hg        /        Hg       1.6 ml/m  3
+                                                30          70       0.1 mg/m    3
+                                                                                            100 h              > 120 h
+
+Eficacia de filtración de polvo
+Tipo       Clase       Flujo             Agente             Max Pen              Ensayo 1           Ensayo 2
+ filtro              de ensayo         de ensayo (%)       Permitida (%)           (%)                 (%)
+   P          3       95 l/min            NaCI                0.05                0.009              0.0003
+		                                 Aceite de Parafina         0.05                0.002              0.0012
+
+Ensayo 1: Máxima penetración hasta exposicion de 120 mg de agente.
+Ensayo 2: Máxima penetración después exposicion a 120 mg de agente y almacenamiento de 24 h.
+
+
+
+www.spasciani.com                                                                                                        1/2
+
+=== página 2 ===
+FILTRO
+Modelo: 203 A2B2E2K2HgP3
+Cód. 124540000
+
+Limitaciones del uso
+No usar en ambientes con concentraciones de oxígeno inferiores al 17% en volumen (los valores pueden ser diferentes
+en su país, consulte también sus requisitos legislativos locales ) y en presencia de gas y/o vapores diversos de aquellos
+debidamente indicados. El filtro es reutilizable.
+
+CLASIFICACIÓN
+Filtro conformes a las disposiciones del Reglamento (UE) 2016/425, como EPI de categoría III.
+Filtro combinado de clase 2 + Hg para la parte antigás y de clase P3 para la parte antipolvo según la norma EN
+14387:2021.
+El filtro también cumple con EN 14387:2004+A1:2008 para requisitos de rendimiento.
+Coloración identificativa etiqueta: marrón, gris, amarillo, verde, rojo, blanco.
+
+MARCADO
+        0426
+MATERIALES
+Caja: polipropileno
+Material filtrante: carbón activo y papel de filtro
+
+ALMACENAMIENTO
+Almacenarlo a temperatura comprendida entre -20 y +50°C y con una humedad relativa inferior a 80%.
+
+CARACTERÍSTICAS
+Peso: aprox. 295 g
+Diámetro máximo: aprox. 106 mm
+Altura con rosca incluido: aprox. 100 mm
+Conexión: conexión estándar según EN 148-1:2018
+
+EMBALAJE
+El filtro se suministra en cajas de 4 piezas con las siguientes dimensiones: 220 x 220 x 115 mm.
+
+CADUCIDAD
+El filtro correctamente conservado en su embalaje original tiene una caducidad de cinco años desde la fecha de produc-
+ción. La fecha de caducidad está estampada en la etiqueta del filtro y en su embalaje.
+
+
+
+
+Para cualquier información consultar la nota informativa adjunta al producto y que se publica en nuestro pagina web www.spasciani.com
+NOTA: SPASCIANI S.p.A. no asume ninguna responsabilidad por eventual o involuntario error y se reserva la facultad de variar en cualquier momento, materiales, características
+técnicas o cualquier otra cosa, sin aviso previo. La fotografía tiene carácter orientativo y puede no representar exactamente el producto descrito en el texto.
+
+www.spasciani.com                                                                                                                                                        2/2
+                                                                                                                                                  Rev. 01-2024

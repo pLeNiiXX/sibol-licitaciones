@@ -1,0 +1,72 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ESP/2025.11.03-EAROW- Fiche technique Pianissimo - ES 1.pdf
+# Tipo: ficha
+
+=== página 1 ===
+PianisSimo®
+                   Reducción de ruido: atenuación sin distorsionar el entorno sonoro
+
+
+     Pianissimo
+  Protección
+  Eficiencia
+  Comodidad
+  Garantía de 6 años
+
+
+Pianissimo®      es     un     dispositivo   de     protección      auditiva     tipo      tapón  a  medi-
+da     que     reduce     los     niveles   de    ruido      ambiental     sin     distorsionar  el sonido.
+Esta protección auditiva se recomienda especialmente para personas que necesitan comunicarse en entornos
+con ruido de fondo constante (centros de llamadas, oficinas, espacios abiertos, etc.).
+
+                                                                                     TABLA DE VALORES DE ATENUACIÓN
+Description                                                                               		
+                                                                                           SNR                        H         M LF HZ          63      125
+                                                                     250            500       1000      2000 4000                          8000
+La forma de canal de Le Pianissimo® combina funcionalidad            Pianissimo -15
+                                                                           Protection pour la chasse et le tir
+y discreción.                                                        Mf dB        18,8 19,1 17,6 17,4 18,9 15,5                                16,3     21,0
+                                                                     Sf dB          4,3 4,9  3,4  3,7  3,2   3,3                                3,3      4,8
+Se entrega con cordón conectable extraíble.                          APVf dB      14,5 14,2 14,2 13,7 15,7  12,2                               13,0     16,2
+Marcaje: izquierdo/azul y derecho/rojo.                              Pianissimo -25
+                                                                     Mf dB        25,3 24,1 24,8 23,5 24,9 25,6                                21,9     33,2
+Opción: forma de concha disponible.                                  Sf dB          3,7 4    3,7  3,6  4,1   3,7                                2,8      4,2
+                                                                     APVf dB      21,6 20,1 21,1 19,9 20,8 21,9                                19,1     29,0
+                                                                     Pianissimo -30
+Fabricación                                                          Mf dB        27,5 29,4 28,4 28,3 28,1  31,2                               25,7     40,8
+Pianissimo®     está    fabricado    en    silicona    ultra-        Sf dB          3,8 4,8  5,4  6,4  5,7   4,6                                4,5      5,7
+                                                                     APVf dB      23,7 24,6 23,0 21,9 22,4 26,6                                21,2     35,1
+suave      para   garantizar   un   confort     excepcional.
+
+                                                                   __
+También está disponible en color azul para el sector de la in-                              CURVAS DE ATENUACIÓN
+dustria alimentaria.                                                                 		     SNR                   H        M         L
+
+
+                                                                    _
+                                                                             Pianissimo -15   15                 13        15       15
+                                                                             Pianissimo -25  23                  22        21       21
+Filtro                                                                       Pianissimo -30  25                  24        24       23
+
+Los filtros de Le Pianissimo® proporcionan una atenuación
+lineal del entorno sonoro.
+Están disponibles en -15 dB, -25 dB y -30 dB.
+
+Traceability
+Pianissimo® se personaliza con un número de serie que per-
+mite su trazabilidad. Este número único indica la fecha de        Leyenda de la tabla
+fabricación, nombre del propietario, material utilizado y los     F Hz: frecuencia en hertzios
+                                                                  Mf dB: atenuación media en dB
+                                                                                                                      SNR: índice global de atenuación
+                                                                                                                      H: atenuación media (frecuencias > 2000 Hz)
+técnicos involucrados en la creación del producto.                Sf dB: desviación estándar en dB                    M: atenuación media (500 < F Hz < 2000)
+                                                                  APVf dB: valor de protección asignado = (Mf − Sf)		 L: atenuación media (frecuencias < 500 Hz)
+
+                                                                 *La detección magnética incluye un cordón detectable y
+Norma NF EN 352-2:2020, aplicable a EPP de Categoría III.        una perla magnética.
+Certificación CE conforme a esta norma obligatoria.
+Certificado de conformidad disponible en earow-audio.fr.                                                1 Route d’Aubais - CS 30255
+                                                                                                        30111 CONGENIES
+                                                                                                        Teléfono: +33 (0) 466 80 22 89
+                                                                                                        Fax: +33 (0) 466 80 22 81
+                                                                                                        Sitio web: earow-industrie.fr
+                                                                                                        Correo electrónico: indu@earow.fr

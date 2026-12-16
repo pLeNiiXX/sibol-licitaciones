@@ -1,0 +1,1048 @@
+# Fuente: /Users/xabier/Desktop/Sibol/04_Comercial/SK1203_Guia_tecnica_cliente.pdf
+# Tipo: ficha
+
+=== página 1 ===
+SIBOL / SPASCIANI                                   GUÍA TÉCNICA DE PRODUCTO
+
+
+
+
+   EQUIPO DE ESCAPE DE AIRE COMPRIMIDO · EEBD
+
+
+
+
+SK 1203
+Equipo de escape de aire comprimido con capuz.
+Todo lo necesario para elegirlo, ubicarlo, usarlo
+y mantenerlo siempre listo.
+
+
+
+
+                                                       15
+                                                        MINUTOS DE AIRE
+                                                         PARA EVACUAR
+
+
+
+
+FABRICANTE
+
+Spasciani S.p.A. · Italia
+DISTRIBUCIÓN Y SERVICIO TÉCNICO
+
+Sibol · servicio oficial Spasciani
+
+EDICIÓN
+
+Septiembre de 2026
+
+
+
+     EN 1146:2005           ISO 23269-1   MED   ATEX
+
+=== página 2 ===
+SIBOL / SPASCIANI                                                                               GUÍA TÉCNICA · SK 1203
+
+
+
+
+00                        PRESENTACIÓN
+
+
+
+                       El SK 1203 en síntesis
+
+El SK 1203 de Spasciani es un equipo de escape de aire comprimido con capuz
+(EEBD). Aporta un flujo constante de aire respirable durante 15 minutos
+para abandonar con seguridad una zona con humo, gases tóxicos o falta
+de oxígeno. Se guarda listo para usar en una bolsa que se lleva al cuello y se activa
+al sacar el capuz.
+
+
+
+          AUTONOMÍA                             ACTIVACIÓN                                    COLOCACIÓN
+
+
+
+
+     15          min
+     Flujo constante de aire respirable
+                                          Automática
+                                          Se activa al sacar el capuz. Abrir
+                                                                                         <15              s
+                                                                                         Capuz de talla universal que
+     durante al menos 15 minutos. Clase   la bolsa por error no consume                  se coloca en menos de 15 segundos.
+     15 según EN 1146:2005.               la reserva de aire.
+
+
+
+
+          BOTELLA                               ATEX                                          USO
+
+
+
+
+     2 300 L                     bar
+     550 litros de aire respirable
+                                          Zona 0 · 20
+                                          Certificado para atmósferas
+                                                                                         Solo escape
+                                                                                         Diseñado exclusivamente para
+     en botella de acero (SK 1203)        explosivas de gas y de polvo                   evacuar: no apto para trabajar
+     o de composite (SK 1203 C).          en superficie.                                 ni para rescatar.
+
+
+
+
+     CONTENIDO
+
+
+
+01      Cómo elegir: ¿filtrar o aislar?                03        07      Colocación paso a paso                                09
+
+
+
+02      Uso previsto y ubicación                       04        08      Certificaciones y marcado ATEX                        10
+
+
+
+03      Componentes del equipo                         05        09      Versiones: acero o composite                          11
+
+
+
+04      La válvula reductora                           06        10      Mantenimiento y almacenamiento                        12
+
+
+
+05      Datos técnicos                                 07        11      Preguntas frecuentes                                  13
+
+
+
+06      Funcionamiento                                 08        12      Servicio técnico oficial Sibol                        14
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                        02 / 15
+
+=== página 3 ===
+SIBOL / SPASCIANI                                                                                            GUÍA TÉCNICA · SK 1203
+
+
+
+
+01                       CÓMO ELEGIR · PROTECCIÓN RESPIRATORIA
+
+
+
+                      ¿Filtrar o aislar?
+Ante una emergencia con humo o gases, la primera decisión es si el aire
+del entorno se puede filtrar o si es necesario aislarse de él por completo
+y respirar de una reserva propia.
+
+
+                                                                SITUACIÓN
+
+                                                      Hay que evacuar
+                                                   un ambiente peligroso
+
+
+   CASO A                                                                  CASO B · EQUIPO AISLANTE
+
+   El contaminante se puede filtrar                                        Concentración alta, gases
+   Concentración moderada y conocida, con oxígeno                          desconocidos o falta de oxígeno
+   suficiente: un filtro retiene el contaminante y se respira              Filtrar no es suficiente: hay que respirar de una reserva
+   el aire del entorno.                                                    de aire independiente del entorno.
+
+
+
+
+   EQUIPOS FILTRANTES                                                      AIRE COMPRIMIDO                     OXÍGENO QUÍMICO
+
+   Capuces filtrantes de escape                                            SK 1203                             Autorrescatadores
+
+
+
+
+Falta de oxígeno                                Alta concentración                             Gases desconocidos
+En incendios en recintos cerrados               Los filtros tienen una capacidad limitada:     Si no se puede prever qué gases habrá
+o en fugas de gases que desplazan el aire,      ante concentraciones elevadas o picos          ni en qué cantidad, la opción segura
+el oxígeno puede agotarse. Un filtro            de fuga se saturan en poco tiempo.             es respirar de una reserva propia.
+no aporta oxígeno.
+
+
+   SITUACIONES EN LAS QUE SE RECOMIENDA UN EQUIPO AISLANTE
+
+
+
+                                                                                       O2
+
+
+Incendios y humo            Fugas de gas a alta           Combustiones                Espacios con falta           Evacuación
+denso                       concentración                 y procesos                  de oxígeno                   de espacios
+                                                          industriales                                             confinados
+
+
+
+
+        NUESTRA RECOMENDACIÓN
+
+
+     La elección entre un equipo filtrante y uno aislante debe partir
+     del análisis de riesgos de cada instalación. Le ayudamos a identificar
+     los escenarios de evacuación y a elegir el equipo adecuado.
+     Todos los equipos de escape, filtrantes o aislantes, están diseñados únicamente para evacuar, nunca para trabajar.
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                     03 / 15
+
+=== página 4 ===
+SIBOL / SPASCIANI                                                                                              GUÍA TÉCNICA · SK 1203
+
+
+
+
+02                         USO PREVISTO · UBICACIÓN
+
+
+
+                        Diseñado para evacuar
+
+Cogerlo.                                                                                  Ante una alarma, el usuario solo
+                                                                                          tiene que coger el equipo, ponerse
+
+Ponérselo.                                                                                el capuz y dirigirse a una zona
+                                                                                          segura. Todo el diseño del SK 1203
+
+Salir.                                                                                    está pensado para que esos tres
+                                                                                          pasos sean inmediatos.
+
+
+        USO EXCLUSIVO PARA EVACUACIÓN
+
+
+     No es un equipo de trabajo
+     No debe utilizarse para realizar trabajos, tareas de mantenimiento,
+     rescate de otras personas ni actividades subacuáticas, aunque sean
+     de corta duración. Para esas situaciones existen los equipos
+                                                                                          15             min
+                                                                                          Planifique con 15 minutos. El recorrido hasta
+                                                                                          una zona segura debe poder completarse
+     de respiración autónomos (ERA).                                                      dentro de la autonomía del equipo.
+
+
+
+
+   CRITERIO DE UBICACIÓN
+
+
+
+
+       ZONA DE RIESGO                                                                                                  AMBIENTE
+                                                                                                                        SEGURO
+
+
+
+
+        PUNTO SK 1203                                                     <15 min
+
+
+
+
+Distribuya los equipos en puntos accesibles y señalizados desde los que se pueda llegar a un ambiente seguro,
+libre de contaminantes, en menos de 15 minutos. Cada trabajador debe conocer su punto más cercano
+y la ruta de evacuación.
+
+
+   SECTORES DE APLICACIÓN
+
+
+
+
+Oil & gas y petroquímica                         Industria química                               Frío industrial
+Refinerías, terminales, almacenamiento           Plantas de proceso y almacenes                  Instalaciones con amoníaco o CO2, según
+y tratamiento de gas                             de productos químicos                           el análisis de riesgos
+
+
+
+
+Agua y residuos                                  Sector naval                                    Farmacia y laboratorios
+Depuradoras e incineradoras con riesgo de H2S,   Buques: el convenio SOLAS exige llevar          Instalaciones con almacenamiento de gases
+junto a la detección de gas                      EEBD a bordo                                    o riesgo de incendio
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                    04 / 15
+
+=== página 5 ===
+SIBOL / SPASCIANI                                                                                          GUÍA TÉCNICA · SK 1203
+
+
+
+
+03                             COMPONENTES
+
+
+
+                         Pieza a pieza
+
+                                                                                   CAPUZ
+
+
+                                                                                    1   Capuz de tejido laminado de PVC
+                                                                                        Impermeable y con resistencia a la llama según
+                   1                                                                    el ensayo de la EN 1146. Protege durante
+                                                                                        la evacuación de un incendio.
+                                                                10                      Visor panorámico de PVC transparente
+                                                                                    2
+                                                                                        Amplio campo de visión. El flujo de aire expulsa
+               2
+                                                                                        la humedad y evita que se empañe.
+
+                           3                                                        3   Mascarilla interna
+                                                                                        De silicona: reduce el espacio muerto.
+                              5                                                         Collar de PU
+                                                                                    4
+                                                                                        Talla universal. Estrecho para sellar cualquier cuello,
+                                                                                        pero muy flexible y resistente.
+              4
+                                                    11                              5   Válvula de apertura automática
+                                                                              12        Se abre al agotarse la reserva para seguir respirando
+                                  7                                                     aire ambiente.
+                                                                     9
+                                                                                   SISTEMA DE AIRE
+                                                    8
+                          6
+                                                                              16    6   Tubo de alimentación
+                                                                                        Colocado en la bolsa de forma que el aire se activa
+                                          13
+                                                                                        al sacar el capuz.
+                                                                         15
+                                                                                    7   Sistema de apertura de la botella
+                                                  14
+                                                                                        La botella se abre al sacar el capuz,
+                                                                                        no al abrir la bolsa.
+
+                                                                                    8   Válvula reductora de latón
+Imagen: SK 1203 C, versión con botella de composite.                                    estampado y cromado
+                                                                                        Con manómetro de lectura continua.
+    En naranja, las características que distinguen al SK 1203
+                                                                                    9   Botella de 2 L a 300 bar
+                                                                                        De acero (SK 1203) o de composite (SK 1203 C).
+
+           LO QUE DISTINGUE AL SK 1203                                             BOLSA
+
+
+                                                                                   10   Cinta de cuello
+                                                                                        Para llevar el equipo encima con comodidad.
+      5      Se sigue respirando al agotarse el aire
+             La válvula se abre sola: el usuario nunca queda encerrado             11   Bolsa antiestática de PVC (< 108 Ω)
+                                                                                        De serie. Tejido técnico de muy baja
+             en el capuz sin aire.
+                                                                                        resistencia eléctrica.
+
+                                                                                   12   Precintos en ambos lados
+                                                                                        Indican si el equipo se ha abierto o manipulado.
+      7      Se activa al sacar el capuz
+             Abrir la bolsa por error no consume la reserva de aire.               13   Ventana de control
+                                                                                        Permite comprobar la carga de la botella
+                                                                                        sin abrir la bolsa.
+
+                                                                                   14   Manómetro visible desde el exterior
+      11     Bolsa antiestática de serie
+             Tejido de PVC de muy baja resistencia eléctrica (< 108 Ω).            15   Instrucciones de uso en color fluorescente
+
+                                                                                   16   Bandas reflectantes de alta visibilidad
+
+      17     Espumas interiores de protección                                      17   Espumas interiores de protección
+                                                                                        Protegen la botella y el reductor frente
+             Botella y reductor protegidos frente a golpes y caídas:
+                                                                                        a golpes y caídas.
+             el equipo sigue listo.
+                                                                                   18   Cinchas de apertura rápida
+                                                                                        Una a cada lado, para abrir la bolsa
+                                                                                        con una sola mano.
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                   05 / 15
+
+=== página 6 ===
+SIBOL / SPASCIANI                                                                                            GUÍA TÉCNICA · SK 1203
+
+
+
+
+04                         SISTEMA DE AIRE · DENTRO DE LA BOLSA
+
+
+
+                       La válvula reductora, punto por punto
+
+Dentro de la bolsa, la botella y la válvula reductora van encajadas en espuma.
+El reductor transforma la alta presión de la botella en un caudal constante
+de aire que llega al capuz a través del tubo.
+
+
+
+
+                                                                   1
+                                                                       5
+
+
+
+
+                                                                                       300 BAR
+                          3                                                      AIRE RESPIRABLE · 2 L
+
+
+
+
+                                       4             2
+             AL CAPUZ
+
+
+
+
+ 1                             2                               3                        4                           5
+
+
+Pin de apertura               Manómetro                    Sistema                     Salida de aire              Conector
+La pieza metálica unida       Visible a través             de seguridad                El reductor baja            de recarga
+al tubo se encaja aquí.       de la ventana de la bolsa:   Si el reductor presentara   la presión de la botella    Permite recargar
+Al sacar el capuz                                          una anomalía,               y envía un caudal           la botella con aire
+                                   Verde: cargado
+se suelta y el aire                                        el aire se liberaría        constante de aire           respirable.
+empieza a fluir.                   Fuera del verde: ha     por este punto.             por el tubo hasta           La recarga la realiza
+                                   perdido presión                                     el capuz.                   el servicio técnico.
+                                   Rojo: sin carga
+
+
+
+
+        SIN AJUSTES                                                             PROTEGIDO DENTRO DE LA BOLSA
+
+     Caudal constante                                                        Encajado en espuma técnica
+     de unos 35 L/min                                                        La botella y el reductor van alojados en espuma,
+     El usuario no tiene que abrir válvulas ni regular nada:                 que los protege de golpes y caídas durante
+     el reductor entrega el mismo caudal durante toda                        el almacenamiento y el transporte.
+     la reserva de aire.
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                  06 / 15
+
+=== página 7 ===
+SIBOL / SPASCIANI                                                                                                  GUÍA TÉCNICA · SK 1203
+
+
+
+
+05                         DATOS TÉCNICOS
+
+
+
+                          Aire contado, litro a litro
+
+
+550
+LITROS DE AIRE
+EN LA BOTELLA
+                                           ÷       35
+                                                   LITROS POR MINUTO
+                                                   DE CAUDAL CONSTANTE
+                                                                                           ≈          15,7
+                                                                                                      MINUTOS DE AUTONOMÍA
+                                                                                                      (CERTIFICADO: CLASE 15)
+
+
+
+
+VOLUMEN DE BOTELLA                    PRESIÓN DE CARGA                   RESERVA DE AIRE                           CAUDAL
+
+
+2   L                                 300         bar                    550         NL                            ≈35        L/min
+
+Acero o composite                     300 ± 15 bar a 20 ± 5 °C           Litros normales de aire                   Flujo constante
+
+
+AUTONOMÍA                             TIEMPO DE COLOCACIÓN               PESO SK 1203 C                            PESO SK 1203
+
+
+>15       min                         <15     s                          ≈4     kg                                 >5   kg
+
+Clase 15 · EN 1146:2005               Capuz de talla universal           Con la botella cargada                    Versión con botella de acero
+
+
+DIMENSIONES                           ALMACENAMIENTO                     TEMPERATURA DE USO                        BOLSA ANTIESTÁTICA
+
+
+500×240×200 −20/+50            mm                          °C            −15/+60             °C                    <108      Ω
+
+Equipo completo en su bolsa           Humedad relativa < 80 %            Rango de funcionamiento                   Tejido con recubrimiento de PVC
+
+
+
+
+    MATERIALES
+
+COMPONENTE                 MATERIAL                                                          CONTROL ANTES DE USAR
+
+
+Capuz                      Tejido laminado de PVC
+                                                                                                       200
+                                                                                                                             Verde · cargado
+Visor panorámico           PVC transparente                                                   100
+                                                                                                                             Fuera del verde · ha
+                                                                                                                             perdido carga
+Collar                     Poliuretano (PU)                                                       0    300   400
+                                                                                                                             Rojo · sin carga
+                                                                                                       BAR
+
+
+Mascarilla interna         Silicona
+                                                                                          Compruebe a través de la ventana, sin abrir
+Válvula reductora          Latón estampado y cromado
+                                                                                          la bolsa, que la aguja está en la zona verde.
+Botella                    Acero (SK 1203) · composite (SK 1203 C)                        Presión de carga: 300 ± 15 bar a 20 ± 5 °C.
+
+
+
+
+          CALIDAD DEL AIRE
+
+    La botella se carga con aire respirable conforme a la norma EN 12021, que fija los límites de oxígeno, dióxido de carbono,
+    monóxido de carbono, aceite y humedad del aire para equipos de respiración. La recarga debe realizarla siempre
+    un servicio autorizado.
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                              07 / 15
+
+=== página 8 ===
+SIBOL / SPASCIANI                                                                                              GUÍA TÉCNICA · SK 1203
+
+
+
+
+06                         FUNCIONAMIENTO
+
+
+
+                        De la bolsa al aire en un gesto
+
+                                                        En espera, siempre listo
+
+1                                                       La botella está cargada y conectada a la válvula reductora dentro de la bolsa
+                                                        cerrada. El precinto indica que nadie la ha abierto y la ventana permite ver
+                                                        el manómetro sin abrirla. Su peso y la forma ergonómica de la bolsa permiten
+                                                        llevarlo encima durante largos periodos.
+
+
+
+
+2
+                                                        Activación automática
+                                                        La botella se abre al sacar el capuz, no al abrir la bolsa: la pieza metálica unida
+                                                        al tubo se suelta del reductor y el aire empieza a salir. Si alguien abre la bolsa
+                                                        por error, no se pierde aire ni tiempo de evacuación.
+
+
+
+
+3
+                                                        Flujo constante durante 15 minutos
+                               35                       El reductor entrega un caudal constante de unos 35 L/min. El aire llena
+                               L/MIN                    primero el capuz y expulsa la humedad, por lo que el visor no se empaña.
+                                                        La mascarilla interna reduce el espacio muerto y el collar sella el cuello.
+
+
+
+
+4
+                                                        Fin de la reserva: válvula automática
+                                                        Cuando se agota el aire, una válvula se abre sola y el usuario sigue respirando
+                                                        aire ambiente, que a esas alturas debería estar ya libre de contaminantes.
+                                                        No es necesario quitarse el capuz con prisas.
+
+
+
+
+0s                                     <15 s                                                                                       >15 min
+Sacar el capuz: se activa el aire      Capuz colocado: comienza                                                      Fin de la reserva de aire
+                                       la evacuación
+
+
+
+
+   EQUIPOS QUE SOLO AVISAN CON SILBATO                                       SK 1203 · VÁLVULA DE APERTURA AUTOMÁTICA
+
+   El silbato indica que se acaba el aire, pero el capuz sigue               No necesita silbato: la válvula se abre automáticamente
+   cerrado: el usuario debe quitárselo para no respirar el CO2               y el usuario sigue respirando sin tener que hacer nada.
+   acumulado, algo difícil en una situación de tensión.                      Nunca queda encerrado sin aire dentro del capuz.
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                   08 / 15
+
+=== página 9 ===
+SIBOL / SPASCIANI                                                                                        GUÍA TÉCNICA · SK 1203
+
+
+
+
+07                       COLOCACIÓN · PASO A PASO
+
+
+
+                      Puesto en menos de 15 segundos
+
+
+
+
+   1    Colgar el equipo                          2   Abrir la bolsa                           3   Sacar el capuz
+  Pasar la cinta por el cuello                  Tirar de una de las cinchas                   Con un tirón firme, la pieza metálica
+  o el hombro para llevar                       laterales, una a cada lado:                   del tubo se suelta del reductor
+  la bolsa por delante.                         el precinto se rompe.                         y empieza a salir el aire.
+
+
+
+
+   4    Colocar el capuz                          5   Ajustar y respirar                       6   Evacuar la zona
+  Introducir las manos en el collar,            Comprobar que no queda pelo                   Seguir la ruta de evacuación hasta
+  abrirlo al máximo y pasar el capuz            ni ropa entre el cuello y el collar,          una zona segura antes de que
+  por la cabeza con la mascarilla               y respirar con normalidad.                    se agote la reserva.
+  sobre la cara.
+
+
+
+
+       ATENCIÓN
+
+   El collar es estrecho a propósito para sellar bien, pero
+   es muy flexible y no se rompe: ábralo al máximo
+   con las manos antes de pasarlo por la cabeza. No debe
+                                                                                              <15                s
+
+
+   quedar pelo ni ropa entre el cuello y el collar.                                           tiempo de colocación
+
+
+
+
+                  FORMACIÓN DE LOS USUARIOS
+
+              Los pictogramas de colocación van impresos en la cara frontal de la bolsa, en color fluorescente. Aun así,
+              recomendamos que cada usuario practique la colocación al incorporarse y de forma periódica. Sibol imparte esta
+              formación en las instalaciones del cliente.
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                             09 / 15
+
+=== página 10 ===
+SIBOL / SPASCIANI                                                                                                             GUÍA TÉCNICA · SK 1203
+
+
+
+
+08                           CERTIFICACIONES · MARCADO
+
+
+
+                           Certificado para tierra, mar y ATEX
+
+                       REGLAMENTO EPI                                MED 2014/90/UE                                         ATEX 2014/34/UE
+                       (UE) 2016/425                                 EQUIPOS MARINOS                            Ex          ATMÓSFERAS EXPLOSIVAS
+
+
+
+
+NORMA                               QUÉ CERTIFICA
+
+
+EN 1146:2005                        Equipos de evacuación de aire comprimido con capuz
+                                    Clase 15: al menos 15 minutos de autonomía
+
+ISO 23269-1:2008                    EEBD para uso a bordo de buques
+                                    Equipos de respiración para evacuación de emergencia
+
+MED 2014/90/UE                      Directiva de equipos marinos
+                                    Marca de la rueda de timón
+
+PED 2014/68/UE                      Directiva de equipos a presión
+                                    Botella y componentes sometidos a presión
+
+(UE) 2016/425                       Reglamento de equipos de protección individual
+                                    Marcado CE · organismo notificado 0426
+
+
+
+
+        CÓMO LEER EL MARCADO ATEX
+
+
+
+                      II               1G                Ex h             IIB              T6              Ga                     0          1         2
+                      Superficie       Categoría 1       Equipo no        Grupos de        Superficie      Protección
+         GAS          (no minas)       gas               eléctrico        gas IIA y IIB    ≤ 85 °C         muy alta                   ZONAS VÁLIDAS
+
+
+
+
+                      II               1D                Ex h             IIIC             T85 °C          Da                    20         21        22
+                      Superficie       Categoría 1       Equipo no        Polvo            Superficie      Protección
+        POLVO         (no minas)       polvo             eléctrico        conductor        ≤ 85 °C         muy alta                   ZONAS VÁLIDAS
+
+
+    Marcado ATEX según la ficha técnica del fabricante. La categoría 1 permite su uso en las zonas 0 y 20 y, por tanto, también en las zonas 1, 2, 21 y 22.
+    El grupo IIB no incluye los gases del grupo IIC (por ejemplo, hidrógeno o acetileno). No apto para minería subterránea.
+
+
+
+
+   0           20                                          1         21                                          2         22
+Atmósfera explosiva presente de forma                  Es probable que se forme de forma                      No es probable en funcionamiento normal
+permanente, durante largos periodos                    ocasional en funcionamiento normal                     y, si se forma, dura poco
+o con frecuencia
+
+Clasificación de zonas según la Directiva 1999/92/CE: 0, 1 y 2 para gases; 20, 21 y 22 para polvo.
+
+
+
+
+        CAPUZ Y LLAMA
+
+    La norma EN 1146 incluye un ensayo de resistencia a la llama que el capuz supera. Protege durante la evacuación de un incendio,
+    pero no está diseñado para permanecer en contacto con las llamas: una exposición continuada acabaría dañándolo.
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                                     10 / 15
+
+=== página 11 ===
+SIBOL / SPASCIANI                                                                                                       GUÍA TÉCNICA · SK 1203
+
+
+
+
+09
+                             VERSIONES
+
+
+
+                         Acero o composite:
+                         la misma protección
+
+     BOTELLA DE ACERO · VERSIÓN ESTÁNDAR                                          BOTELLA DE COMPOSITE · VERSIÓN LIGERA
+
+
+
+
+     SK 1203                                                                      SK 1203 C
+     Ref. 403010000                                                               Ref. 40301000C
+
+
+         La opción general para                                                       Más ligero, para cuando el peso es decisivo
+         la mayoría de instalaciones
+                                                                                      Botella de composite gris y negra
+         Botella de acero amarilla, blanca y negra
+
+
+
+
+     >5               kg
+     Peso con la botella cargada, según el manual de instrucciones
+                                                                                  ≈4                   kg
+                                                                                  Peso con la botella cargada, según la ficha técnica
+
+
+
+
+   IDÉNTICOS EN TODO LO DEMÁS
+
+
+
+
+Solo cambia la botella                 2 L · 300 bar · 15 min                Capuz, reductor y bolsa                 Mismas certificaciones
+Acero: amarilla, blanca y negra.       Misma reserva y autonomía: clase 15   El resto del equipo es idéntico         CE · MED · ATEX
+Composite: gris y negra.               según EN 1146
+
+
+
+
+         CÓMO ELEGIR
+
+     Como opción general, elija la versión de acero. La versión de composite está indicada
+     cuando reducir el peso es prioritario, por ejemplo en plataformas o cuando
+     el trabajador lleva el equipo encima durante largos periodos. Consulte con Sibol
+     la disponibilidad de cada versión.
+
+
+
+
+                                        300 BAR                                                                       300 BAR
+
+                    SK 1203 · BOTELLA DE ACERO                                               SK 1203 C · BOTELLA DE COMPOSITE
+                     AMARILLA, BLANCA Y NEGRA                                                          GRIS Y NEGRA
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                        11 / 15
+
+=== página 12 ===
+SIBOL / SPASCIANI                                                                                                        GUÍA TÉCNICA · SK 1203
+
+
+
+
+10                          MANTENIMIENTO · ALMACENAMIENTO
+
+
+
+                        Listo el día que haga falta
+Un equipo de escape solo protege si está en perfecto estado cuando se necesita.
+El programa combina controles sencillos del usuario con revisiones periódicas
+en un servicio autorizado.
+
+
+
+ PUESTA EN SERVICIO                             1 AÑO                                             2 AÑOS                                         3 AÑOS
+
+
+
+
+      Cada mes                                          Después de cada uso                                  Cada 3 años
+Control visual por el usuario: precinto             Sustitución del capuz, recarga                       Revisión completa por Spasciani o un taller
+intacto y aguja del manómetro en la zona            de la botella, revisión y nuevo precintado           autorizado: juntas tóricas, capuz y reductor.
+verde. En equipos almacenados, antes                en un servicio autorizado.
+de ponerlos en servicio.
+
+
+
+         BOTELLAS A PRESIÓN
+
+      Además del programa del fabricante, las botellas están sujetas a la normativa de equipos a presión de cada país, que fija sus
+      inspecciones periódicas. Sibol le informa de los requisitos aplicables a sus equipos.
+
+
+
+QUÉ                     OPERACIÓN                              CUÁNDO                                             QUIÉN
+
+
+Equipo completo         Control visual del precinto            Mensual (en uso) · antes de la puesta              Usuario
+                        y de la carga                          en servicio (almacenado)
+
+
+Equipo completo         Prueba completa                        Cada 3 años                                        Spasciani o taller autorizado
+                        de funcionamiento
+
+
+Capuz                   Sustitución                            Después de cada uso o cada 3 años                  Spasciani o taller autorizado
+
+
+Reductor                Revisión                               Cada 3 años                                        Spasciani o taller autorizado
+
+
+Botella                 Prueba / sustitución                   Según normativa nacional                           Según normativa
+
+Según el manual de instrucciones del SK 1203 y SK 1203 C. La recarga se realiza exclusivamente con aire respirable conforme a EN 12021.
+
+
+
+
+   −20 / +50                °C                          <80      % HR                                        Sombra
+   Temperatura de almacenamiento                        Humedad relativa                                     Lugar fresco y ventilado, sin sol
+                                                                                                             directo ni gases corrosivos
+
+
+
+
+          SERVICIO OFICIAL
+                                                                                                                                   Sibol@sibol.es
+      Sibol es empresa certificada oficial Spasciani para el mantenimiento
+      completo de equipos autónomos y de escape.                                                                                +34 94 452 30 24
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                               12 / 15
+
+=== página 13 ===
+SIBOL / SPASCIANI                                                                                                    GUÍA TÉCNICA · SK 1203
+
+
+
+
+11                         PREGUNTAS FRECUENTES
+
+
+
+                        Lo que suelen preguntarnos
+
+                                                               EJEMPLO DE APLICACIÓN
+                  Capuz filtrante
+                                                            Qué equipo corresponde a cada zona
+                     SK 1203
+                                                                 Zona de emisión · junto al pozo, donde el gas puede estar
+                                                                 presente de forma continua, se trabaja con equipo de respiración
+                                                                 autónomo (ERA)
+
+                                                                 Zona intermedia · se trabaja sin equipo puesto y cada persona lleva
+                                                                 un SK 1203 para evacuar si salta la alarma del detector
+                        POZO
+
+                                                                 Zona exterior · lejos de la fuente, donde la concentración esperable
+                                                                 es baja, puede bastar un capuz filtrante
+                                                            Ejemplo orientativo de una instalación de oil & gas. La asignación real debe basarse
+                                                            en el análisis de riesgos.
+
+
+
+
+ 1     ¿Cuándo hace falta un equipo aislante?                                   2    ¿Sirve para evacuar en caso de incendio?
+       Cuando puede faltar oxígeno, cuando se esperan                                Sí. El capuz supera el ensayo de llama de la EN 1146
+       concentraciones elevadas o picos de fuga, o cuando                            y el equipo aporta aire independiente del entorno, algo
+       no se sabe qué gases habrá. Un filtro tiene una capacidad                     clave en recintos cerrados, donde el fuego consume
+       limitada y no aporta oxígeno. La decisión debe basarse                        oxígeno y genera gases tóxicos. No está pensado para
+       en el análisis de riesgos de la instalación.                                  permanecer ni trabajar en la zona del incendio.
+
+
+ 3     ¿Es obligatorio disponer de equipos de escape?                           4    ¿Cuántos equipos necesito y dónde se colocan?
+       Depende de la actividad y del análisis de riesgos. Existen                    Uno al alcance de cada persona expuesta, desde un punto
+       requisitos específicos, por ejemplo, en buques (convenio                      que permita llegar a una zona segura en menos
+       SOLAS) o en determinadas instalaciones frigoríficas. Sibol                    de 15 minutos. Se colocan en lugares visibles de las rutas
+       le ayuda a revisar los requisitos aplicables a su caso.                       de evacuación o se asignan a cada trabajador.
+
+
+ 5     ¿Qué ocurre si alguien abre la bolsa por error?                          6    ¿El capuz sirve para cualquier usuario?
+       No se pierde aire: el SK 1203 solo se activa al sacar el capuz.               Sí. Es de talla universal: el collar de PU es estrecho para
+       Como el precinto se habrá roto, conviene que el servicio                      sellar bien, pero muy flexible, y se adapta a cualquier cuello.
+       técnico revise el equipo y lo vuelva a precintar.
+
+
+ 7     ¿Cómo sé que el equipo está listo para usar?                             8    ¿Se puede reutilizar tras una evacuación?
+       Basta con un vistazo: el precinto debe estar intacto                          Sí. Tras cada uso, un servicio autorizado sustituye el capuz,
+       y la aguja del manómetro, visible por la ventana de la bolsa,                 recarga la botella, revisa el equipo y lo vuelve a precintar.
+       en la zona verde. Conviene comprobarlo una vez al mes.
+
+
+
+
+        CÓMO SE ORGANIZA UNA EVACUACIÓN
+
+                                                                                       BRIGADA
+      La brigada de emergencia interviene                                              CON ERA
+      con equipos de respiración autónomos (ERA).
+                                                                                       RESTO
+      El resto del personal se coloca su equipo                                        CON EEBD
+      de escape y abandona la zona.
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                                                 13 / 15
+
+=== página 14 ===
+SIBOL / SPASCIANI                                                                               GUÍA TÉCNICA · SK 1203
+
+
+
+
+12                      SERVICIO TÉCNICO OFICIAL
+
+
+
+                     Sibol, a su lado
+
+Sibol distribuye el SK 1203 en España y es empresa certificada oficial Spasciani
+para el mantenimiento completo de equipos autónomos y de escape. Le
+acompañamos desde la elección del equipo hasta su revisión periódica.
+
+
+
+
+   1985                                     24         h                              Oficial
+   Fabricante de EPI en Bizkaia                                                       Servicio certificado para
+   desde 1985, hoy integrado                Pedidos nacionales servidos               el mantenimiento completo
+   en el grupo Spasciani                    en 24 horas                               de equipos autónomos y de escape
+
+
+
+
+   Asesoramiento técnico                     Formación de usuarios                    Mantenimiento oficial
+   Sobre el equipo, el número                Formación práctica a los usuarios        Revisiones periódicas, recarga
+   y la ubicación de los puntos              en sus propias instalaciones.            de botellas y nuevo precintado.
+   y la normativa aplicable.
+
+
+
+
+  ANTES DE ELEGIR SUS EQUIPOS
+
+
+
+      ¿Es para evacuar? Para trabajar en atmósferas contaminadas se necesita un equipo autónomo (ERA).
+
+
+      ¿Cuántos puntos y dónde? Cada uno a menos de 15 minutos de un ambiente seguro.
+
+
+      ¿Hay zonas ATEX? Apto para gas zona 0 (grupos IIA y IIB) y polvo zona 20; no apto para gases del grupo IIC, como
+      hidrógeno o acetileno.
+
+
+      ¿Acero o composite? Acero como opción general; composite cuando el peso es decisivo.
+
+
+      ¿Hay riesgo de fuga de gas? Combine los equipos de escape con detectores de gas.
+
+
+      ¿Quién hará el mantenimiento? Planifique desde el principio las revisiones con el servicio oficial.
+
+
+
+
+    Se activa al sacar el capuz.                                                                       Sibol@sibol.es
+
+
+    Deja respirar cuando se agota el aire.                                                           +34 94 452 30 24
+
+
+
+
+SK 1203 · GUÍA TÉCNICA DE PRODUCTO                                                                                  14 / 15
+
+=== página 15 ===
+SIBOL / SPASCIANI                                                                                           SK 1203 · GUÍA TÉCNICA DE PRODUCTO
+
+
+
+
+   SERVICIO TÉCNICO OFICIAL SPASCIANI
+
+
+
+
+Equipos de escape.
+Revisados, listos y cerca.
+      Sibol@sibol.es             spasciani.com/es/sibol                +34 94 452 30 24
+
+
+
+
+SOBRE ESTA GUÍA
+
+Información basada en la documentación técnica de Spasciani S.p.A.: ficha técnica y manual de instrucciones
+del SK 1203 y SK 1203 C. Consulte siempre el manual de instrucciones antes de usar el equipo.
+
+Guía orientativa. Los datos técnicos pueden variar sin previo aviso; prevalece la documentación oficial del fabricante. Edición
+de septiembre de 2026.

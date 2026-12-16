@@ -1,0 +1,142 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/SCAPE DEVICE_IT/Semmco HEAD datasheets_ita-IT.pdf
+# Tipo: ficha
+
+=== página 1 ===
+Set HEAD Escape
+
+
+
+
+Il set HEAD di Semmco è un dispositivo autonomo di breve            Caratteristiche e Vantaggi
+durata a circuito chiuso per la somministrazione di ossigeno
+                                                                    • Meccanismo automatico di avvio rapido - fornitura istantanea di
+(O2), disponibile in tre versioni diverse:
+                                                                      O2
+• HEAD10 - durata 10 minuti
+                                                                    • Senza manutenzione per 12 anni; riconvalida a 6 e 9 anni
+• HEAD15 - durata 15 minuti
+                                                                    • Ideale per gli spazi ristretti - nessuna bombola ingombrante da
+• HEAD30 - durata 30 minuti                                           trasportare
+Il design rivoluzionario dei prodotti HEAD utilizza il              • Peso leggero (1,6 kg) e facile da utilizzare
+superossido di potassio (KO2) per fornire un apporto sicuro e       • Maschera oronasale integrale e guarnizione del collo in lattice
+costante di ossigeno, in modo che chi lo indossa possa              • Non è richiesto un test di adattamento al viso
+respirare in un'atmosfera contaminata o potenzialmente              • Visiera panoramica per una visione ottimale
+pericolosa senza dover portare con sé un'ingombrante                • Nessun boccaglio che possa limitare la comunicazione
+bombola ad aria compressa. Quando l’utente che lo indossa           • Allarme visivo di sicurezza che indica un basso livello di ossigeno
+respira nella porta anteriore, il respiro espirato viene            • Formazione minima richiesta
+convogliato nelle bombole montate ai lati della testa. Queste
+                                                                    • Possibilità di acquistare o noleggiare l'attrezzatura
+bombolette contengono il KO2che "sfrega" la CO2 dal
+respiro espirato dall’utente che le indossa e sprigiona
+ossigeno pulito. L'ossigeno viene fornito all’utente che
+indossa il sistema e il processo continua.
+I set HEAD Escape sono contenuti in una robusta valigetta
+sigillata che include un indicatore che fornisce
+un'indicazione visiva costante della validità del set di fuga: il
+colore blu indica che il set è valido; il colore rosa indica che
+il set potrebbe essere compromesso e dovrebbe essere
+restituito al produttore per una nuova convalida.
+
+=== página 2 ===
+Vantaggi aggiuntivi
+
+  Fornitura istantanea di ossigeno        Il set HEAD Escape si attiva automaticamente non appena viene
+                                          estratto dalla confezione. Una candela di clorato per l’avvio
+                                          apporta l’ossigeno iniziale, che viene immesso nel sacchetto
+                                          respiratorio.
+  Alti livelli di protezione              La maschera oronasale sagomata e la guarnizione del collo in lattice garantiscono
+                                          alti livelli di protezione e non richiedono un test di adattamento al viso.
+  Allarme visivo, acustico                L'allarme offre a chi lo indossa una sequenza di allarmi acustici e
+                                          visivi in tre fasi:
+                                          Fase 1: inizio all'avvio.
+                                          Fase 2: inizio dopo i 2/3 della durata effettiva.
+                                          Fase 3: inizio quando è stata raggiunta la durata effettiva del
+                                          set.
+  Leggero                                 Il set HEAD Escape pesa 1,6 kg (2,4 kg con la custodia). Il set HEAD Escape è pratico e
+                                          facile da indossare perché si sistema sulla testa con i generatori posizionati ai lati della
+                                          stessa, lasciando l’utilizzatore libero di muoversi rapidamente e con facilità.
+  Indicatore di integrità della           Il set HEAD Escape è contenuto in un contenitore sigillato
+  conservazione                           sottovuoto che incorpora un indicatore che garantisce una
+                                          costante consapevolezza visiva dell'integrità dell'unità. Il colore
+                                          blu indica che il set è utilizzabile, quello rosa indica che il set
+                                          potrebbe essere compromesso e non dovrebbe essere
+                                          utilizzato.
+
+  HEAD 10, 15 e 30 Informazioni tecniche
+  1             Valvola di sovrapressione montata sul retro                      12                             1
+                della cuffia
+  2             Valvola di sovrapressione                                                                           2
+  3             Dispositivo di avviamento per l’ossigeno                    11
+  4             Sacca di riserva
+  5             Generatore di ossigeno                                                                                           3
+
+  6             Tubo di alimentazione                                  10                                             posizionato nella tasca
+
+  7             Maschera oro-nasale e imbracatura                      9
+  8             LED di avviso
+                                                                                                                                       4
+  9             Dissipatore di calore
+  10            Porta anteriore
+  11            Visore                                                                                                       5
+  12            Cuffia
+                                                                                      8
+Approvazioni                                                                                  7      6
+L'apparecchiatura con marchio CE e UKCA è stata progettata e testata in conformità con:
+• EN 13794      • DIN 58639     • DIN 58652-1
+ove applicabile, per dimostrare la conformità ai requisiti essenziali di
+sicurezza del Regolamento (UE) 2016/425 sui DPI.
+FOGLIO        | Set HEAD Escape
+
+=== página 3 ===
+Dati tecnici
+
+  HEAD 10, 15 e 30 Informazioni                        HEAD10                   HEAD15                     HEAD30
+  tecniche
+  Cod. prodotto                                        802.000.19               802.001.15                 802.003.01
+  Peso con custodia (kg) ca.                           2,4kg                    2,4kg                      2,4kg
+  Peso senza custodia (kg) ca.                         1,6kg                    1,6kg                      1,6kg
+  Dimensioni della custodia (mm) ca. (tutte le         330 x 190 x 140          330 x 190 x 140            330 x 190 x 140
+  versioni)
+  Volume del sacchetto respiratorio                    6 litri                  6 litri                    6 litri
+  Contenuto di CO2 (gas inalato)                       <3% in volume            <3% in volume              <3% in volume
+  Tempo di funzionamento secondo EN 13794              10 minuti                15 minuti                  30 minuti
+  Temperatura di conservazione                         -20°c - +50°c            -20°c - +50°c              -20°c - +50°c
+  Temperatura di funzionamento                         -6°c - +50°c             -6°c - +50°c               -6°c - +50°c
+
+
+  Prodotti di supporto                                 Cod. prodotto
+  Set formativo HEAD                                   802.000.15
+  Allenatore di allarmi HEAD                           802.001.26
+
+                                                                   garantire la funzionalità del set. In un periodo di 12 anni, il
+Conservazione e condizioni d'uso:
+                                                                   vantaggio della "assenza di manutenzione" consente un ampio
+Il set HEAD Escape può essere conservato per un periodo            risparmio sui costi.
+massimo di 12 anni senza costi di manutenzione, eccetto
+un'ispezione a 6 anni e 9 anni. Se il set è stato utilizzato       Condizioni di restituzione
+per tutto il periodo utile, può essere restituito a Semmco         Il set HEAD Escape può essere restituito a Semmco LPS
+per essere rimesso a nuovo e/o riconvalidato.                      per essere ricondizionato, riconvalidato o smaltito. Il set
+                                                                   HEAD Escape contiene superossido di potassio (KO2),
+Prima dell'uso e durante il controllo visivo è necessario
+                                                                   pertanto durante il trasporto si applicano le normative sui
+controllare quanto segue:
+                                                                   rischi per il trasporto. I dispositivi possono essere
+• Custodia non danneggiata
+                                                                   trasportati solo su strada, su rotaia o per via aerea e
+• Etichetta di sicurezza presente e non danneggiata                devono essere restituiti in una doppia custodia, sigillati e
+• Indicatore di stato blu.                                         contrassegnati con etichetta di pericolo appropriata.
+N.B. Se queste condizioni non sono soddisfatte, l'unità non
+deve essere utilizzata e deve essere restituita a Semmco LPS
+per essere rigenerata, riconvalidata o sostituita con una
+nuova.
+
+
+Costi per l’intera durata
+Il set HEAD Escape può essere conservato per un periodo
+massimo di 12 anni senza costi di manutenzione, eccetto
+un'ispezione a 6 anni e 9 anni. A differenza dei respiratori
+automatici ad aria compressa, che devono essere
+sottoposti a manutenzione e certificazione periodica, e
+data la natura del design del set HEAD Escape, è sufficiente
+una semplice ispezione visiva a 6 anni e a 9 anni per
+FOGLIO      | Set HEAD Escape

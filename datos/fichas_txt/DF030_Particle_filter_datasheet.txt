@@ -1,0 +1,39 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HALF MASKS_ESP/BUCONASAL NUEVA_2025/DF030 Particle filter datasheet.pdf
+# Tipo: ficha
+
+=== página 1 ===
+SHANGHAI DASHENG HEALTH
+                                       PRODUCTS MANUFACTURE CO LTD
+
+DF030 Particle Filter Product Technical Bulletin
+
+
+
+
+Product Information
+        Model                   Standard               Description                  Packing
+                                                                                   2 pcs/bag
+        DF030                EN143:2021 P3            Particle filter
+                                                                                  50 bags/ctn
+
+Product Features
+    Built-in mount structure:
+     Open-structure design enhances particle capture while optimizing airflow, maximizing
+     material efficiency and reducing breathing resistance without compromising filtration.
+    Easily assembled with DR300, DR600, DR800 to have an overall protection
+    Layered filtration:
+     Electrostatically charged meltblown material ensures low breathing resistance, high
+     filtration efficiency, and superior dust loading capacity for durable performance.
+    For protection against:
+     All kinds of non-oily and oily particles, including welding smoke, nuclear radiation dust, glass
+     fiber, tec.
+
+Standard Information
+CE 2834 by CCQS
+EN 143:2021 P3
+
+Container Loading QTY
+           MEAS: 55 x 25 x 24 cm (0.033cbm)
+    20’ GP /28 cbm           40’ GP/ 58 cbm           40’ HQ / 68 cbm            45’HQ / 72cbm
+       848ctns                  1757ctns                  2060ctns                  2181ctns
+     (84,800 pcs)             (175,700 pcs)             (206,000 pcs)             (218,100 pcs)

@@ -1,0 +1,39 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HALF MASKS_ESP/BUCONASAL NUEVA_2025/DR600 Half mask datasheet.pdf
+# Tipo: ficha
+
+=== página 1 ===
+SHANGHAI DASHENG HEALTH
+                                       PRODUCTS MANUFACTURE CO LTD
+
+DR600 Half Mask Product Technical Bulletin
+
+
+
+
+Product Information
+        Model                   Standard                Description                  Packing
+                                                    Reusable respirator            1 pcs/box
+        DR600                 EN 140:1998
+                                                     silicone half mask           20 boxes/ctn
+
+Product Features
+    Silicone Faceseal:
+     Anatomically shaped silicone seal fits facial contours, withstands high temperatures, and
+     offers biocompatible, lightweight durability.
+    Bayonet connection:
+     Utilizes a bayonet-style rotational locking system for universal particulate filter connectivity,
+     facilitating swift and secure filter changes with guaranteed airtight sealing performance.
+    Adjustable head strap design, fit closer to the face
+    Sequential overmolding design:
+     Minimal-part, compact design for easy cleaning and welding helmet integration.
+    Cool flow and hidden exhalation valve design
+
+Standard Information
+CE 2834 by CCQS
+EN 140:1998
+
+Container Loading QTY
+           MEAS: 53 x 31 x 33 cm (0.054219cbm)
+    20’ GP /28 cbm           40’ GP/ 58 cbm            40’ HQ / 68 cbm            45’HQ / 72cbm
+       516ctns                   1069ctns                  1254ctns                   1327ctns
+     (10,320 pcs)              (21,380 pcs)              (25,080 pcs)               (26,540 pcs)

@@ -1,0 +1,139 @@
+{
+    "content": [
+        {
+            "id": 300915291,
+            "titol": "CONTRACTES SDA 3r TRIM 2026",
+            "fasesVigents": {
+                "ADJUDICACIO": {
+                    "lotsActius": 0,
+                    "dataPublicacio": "2026-10-21T11:54:07.000Z",
+                    "idPublicacio": 300915291
+                }
+            },
+            "esPlacsp": false,
+            "esAgregatContractes": true,
+            "esAgregatEncarrecs": null,
+            "nomPublicacioAgregada": "CONTRACTES SDA 3r TRIM 2026",
+            "descripcio": "Lot 4: Equips i material de seguretat i protecció",
+            "pressupostLicitacio": null,
+            "pressupostAdjudicacio": 5776.5,
+            "organ": "Fundació Institut Català d'Investigació Química (ICIQ)",
+            "idOrgan": 208066,
+            "codiExpedient": "SDA Exp 23/02_4DD B_3T26",
+            "expedientId": "573c9c97-6963-4fd5-837b-ff33d976aa33;319134529"
+        },
+        {
+            "id": 300912148,
+            "titol": "Subministrament guants quirúrgics i protecció diversa",
+            "fasesVigents": {
+                "ANUNCI_EN_TERMINI": {
+                    "lotsActius": 6,
+                    "dataPublicacio": "2026-10-21T10:02:14.000Z",
+                    "idPublicacio": 300912148
+                }
+            },
+            "esPlacsp": false,
+            "esAgregatContractes": null,
+            "esAgregatEncarrecs": null,
+            "nomPublicacioAgregada": "Subministrament guants quirúrgics i protecció diversa",
+            "descripcio": "Subministrament de guants quirúrgics i protecció diversa amb un únic proveïdor per lot per als centres del Consorci Sanitari Integral per a la correcta prestació assistencial per poder dur a terme un correcte tractament i protecció dels professionals sanitaris i pacients que assisteixen als centres que composen el Consorci Sanitari Integral.",
+            "pressupostLicitacio": 287261.0,
+            "pressupostAdjudicacio": null,
+            "organ": "Consorci Sanitari Integral",
+            "idOrgan": 208002,
+            "codiExpedient": "CSI-2027-3",
+            "expedientId": "634eaeed-d90f-4eb4-afd2-0b60b9703c3d"
+        },
+        {
+            "id": 300914634,
+            "titol": "Mascaretes i guants de nitril  per la DGP",
+            "fasesVigents": {
+                "ADJUDICACIO": {
+                    "lotsActius": 2,
+                    "dataPublicacio": "2026-10-21T08:56:09.000Z",
+                    "idPublicacio": 300914634
+                }
+            },
+            "esPlacsp": false,
+            "esAgregatContractes": null,
+            "esAgregatEncarrecs": null,
+            "nomPublicacioAgregada": "Mascaretes i guants de nitril  per la DGP",
+            "descripcio": "Subministrament de divers material fungible de protecció (mascaretes i guants de nitril) per a la Policia de la Generalitat-Mossos d'Esquadra (PG-ME), per a l'any 2026, dividit en dos lots",
+            "pressupostLicitacio": 123100.0,
+            "pressupostAdjudicacio": 123100.0,
+            "organ": "Departament d'Interior i Seguretat Pública",
+            "idOrgan": 202209,
+            "codiExpedient": "IT-2026-387",
+            "expedientId": "411b2578-4d6a-426c-96b9-dff433ffdf96"
+        },
+        {
+            "id": 300911339,
+            "titol": "Publicació agregada menors 2026 tercer trimestre",
+            "fasesVigents": {
+                "ADJUDICACIO": {
+                    "lotsActius": 0,
+                    "dataPublicacio": "2026-10-19T10:28:14.000Z",
+                    "idPublicacio": 300911339
+                }
+            },
+            "esPlacsp": false,
+            "esAgregatContractes": true,
+            "esAgregatEncarrecs": null,
+            "nomPublicacioAgregada": "Publicació agregada menors 2026 tercer trimestre",
+            "descripcio": "3.300 caixes de 100 guants sanitaris de nitril",
+            "pressupostLicitacio": null,
+            "pressupostAdjudicacio": 8415.0,
+            "organ": "Departament d'Interior i Seguretat Pública",
+            "idOrgan": 202209,
+            "codiExpedient": "IT-2026-1453",
+            "expedientId": "e9eb347a-d2d6-4d86-8621-20b34ece5f5e;319125545"
+        },
+        {
+            "id": 300911339,
+            "titol": "Publicació agregada menors 2026 tercer trimestre",
+            "fasesVigents": {
+                "ADJUDICACIO": {
+                    "lotsActius": 0,
+                    "dataPublicacio": "2026-10-19T10:28:14.000Z",
+                    "idPublicacio": 300911339
+                }
+            },
+            "esPlacsp": false,
+            "esAgregatContractes": true,
+            "esAgregatEncarrecs": null,
+            "nomPublicacioAgregada": "Publicació agregada menors 2026 tercer trimestre",
+            "descripcio": "100 guants d'intervenció talla XS",
+            "pressupostLicitacio": null,
+            "pressupostAdjudicacio": 3880.0,
+            "organ": "Departament d'Interior i Seguretat Pública",
+            "idOrgan": 202209,
+            "codiExpedient": "IT-2026-1300",
+            "expedientId": "e9eb347a-d2d6-4d86-8621-20b34ece5f5e;319125766"
+        }
+    ],
+    "pageable": {
+        "pageNumber": 0,
+        "pageSize": 5,
+        "sort": {
+            "sorted": false,
+            "unsorted": true,
+            "empty": true
+        },
+        "offset": 0,
+        "paged": true,
+        "unpaged": false
+    },
+    "totalPages": 810,
+    "totalElements": 4048,
+    "last": false,
+    "numberOfElements": 5,
+    "size": 5,
+    "number": 0,
+    "sort": {
+        "sorted": false,
+        "unsorted": true,
+        "empty": true
+    },
+    "first": true,
+    "empty": false
+}

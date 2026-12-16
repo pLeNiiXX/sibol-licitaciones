@@ -1,0 +1,101 @@
+# Fuente: /Users/xabier/Downloads/FICHAS TÉCNICAS/Cód.-117080000-H900-ABEK_ES.pdf
+# Tipo: ficha
+
+=== página 1 ===
+RESPIRADOR PARA ESCAPE
+H900 ABEK 15
+Cód. 117080000
+
+Capucha para escape de fácil uso que permite alejarse con
+máxima rapidez de la zona contaminada en caso de acci-
+dente.
+El respirador está dotado de filtro para vapores orgánicos
+con punto de ebullición superior a 65°C, gas inorgáni-
+cos, gas ácido, Anhídrido Sulforoso, Amoniaco.
+El respirador está contenido en un bolso en tejido an-
+tiestático equipado con trabilllas para cintura, un anillo
+para colgar el dispositivo a la pared y anillos laterales para
+aplicar una correa de hombro y, gracias a su peso y dimen-
+siones reducidos, puede ser llevado puesto por un entero
+turno de trabajo, para utilizarse rápidamente en caso de ac-
+cidente
+
+INFORMACION TECNICA:
+
+Resisistencia respiratoria
+ Flujo de prueba                         Inhalación (mbar)                          Exhalación (mbar)
+      (l/min)                     Max de norma          Medido                 Max de norma        Medido
+         95                            8                   1.8                      5                1.1
+
+Prueba de filtración a gases
+  Tipo      Clase      Gas Test     Conc. prueba  Flujo            UR     Conc. Rotura      Duración (min)
+  filtro                               (ppm)     prueba          prueba       ppm        Indicado      Test
+                                                                   %        (l/min)       norma
+ A 15                    C6H12          2500            30         70          10           15          38
+ B 15                     Cl2           2500            30         70          0.5          15          24
+			                       H2S            2500           30         70          10           15          32
+			                       H2S           10000           30         70          20            5           9
+			                      HCN            2500            30         70          10           15         >20
+ E 15                     SO2            2500           30         70           5           15          20
+ K 15                    NH3            2500            30         70          25           15          33
+
+
+
+
+www.spasciani.com                                                                                        1/2
+
+=== página 2 ===
+RESPIRADOR PARA ESCAPE
+H900 ABEK 15
+Cód. 117080000
+
+Limitaciones del uso
+No usar en ambientes con concetraciones de oxígeno inferiores al 17% en volumen ni en presencia de gas y/o
+vapores diferentes a los expresamente indicados. El respirador no es para retener vapores orgánicos con punto
+de ebullición inferior a 65°C, Monóxido de carbonio (CO), óxido de nitrógeno y polvo, humo y neblinas. El filtro,
+por definición de la norma de referencia, es de un solo uso.
+
+CLASSIFICACION
+Respirador conforme a las disposiciones del Reglamento EPI (UE) 2016/425.
+Dispositivo de filtración para auto-rescate contra gases ABEK, clase 15 minutos, según norma DIN 58647-
+7:1997.
+
+MARCADO
+
+
+
+MATERIAL
+Bolso:                             PVC antiestático
+Capucha:                           Algodón recubierto en pvc
+Collar:                            PU
+Visor:                             Policarbonato antivaho
+Mascarilla:                        Silicona
+Carcasa del filtro:                Polipropileno
+Material de filtro:                Carbón activado
+
+ALMACENAMIENTO
+Almacenar a temperatura comprendida entre -20 e 50 °C y con humedad relativa inferior a 80%.
+
+PESO
+Respirador: 480 g aprx. Con caja contenedora: 670 g aprx.
+
+DIMENSIONES / CONFECCION
+El respirador, dentro de su caja, se vende unitariamente sellado en bolsa de plástico que contiene las instruccio-
+nes. Demension con la caja contenedora: 130 x 120 x 300 mm.
+
+CADUCIDAD
+El filtro de respiración correctamente conservado en el embalaje original tiene una caducidad de cinco años
+desde la fecha de producción. La fecha de caducidad está estampada en la etiqueta en la caja contenedora.
+En la fecha de vencimiento, es posible reacondicionar del producto para extender la vida del respirador pro otros
+cinco años.
+
+
+Per ulteriori informazioni consultare le note informative inviate con il prodotto e quelle pubblicate sul sito internet: www.spasciani.com
+
+NOTA: SPASCIANI SpA non si assume alcuna responsabilità per eventuali ed involontari errori e si riserva la facoltà di variare in qual-
+siasi momento materiale, caratteristiche tecniche o quant’altro senza obbligo di preavviso.
+
+
+
+
+www.spasciani.com                                                                                                                     2/2

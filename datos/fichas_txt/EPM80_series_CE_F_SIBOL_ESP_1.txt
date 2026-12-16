@@ -1,0 +1,41 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ESP/EPM80-series_CE_F_SIBOL_ESP-1.pdf
+# Tipo: ficha
+
+=== página 1 ===
+EPM80                                        Ideal para uso industrial y caza.
+
+
+Series
+
+
+
+        Auricular Gris                                Auricular Lima                           Auricular Naranja
+                                                      alta visibilidad                         alta visibilidad
+        EPM8010••                                     EPM8031••                                EPM8041••
+
+       Frecuencia (Hz)             63          125    250       500        1000       2000       4000     8000
+  Atenuación Media (dB)            17.8        16.2   23.8      29.9       38.6       35.8       31.3     36.8
+  Desviación Standard (dB)         4.3         3.7    2.9       3.5        2.9        2.8        2.6      3.6
+  Proteccion Asumida(dB)           13.5        12.5   20.9      26.4       25.7       33.0       28.7     33.2
+
+  H= 32 dB / M= 29 dB/ L=21 dB/ SNR= 30 dB
+ ESPECIFICACIONES GENERALES
+                                                                            • NRR 25dB / SNR 30dB
+ Dimensiones Generales: 14 cm x 15.5 cm x 9.8 cm
+                                                                            • Diseño de bajo perfil
+ Grosor Cazoleta: 3.6 mm
+                                                                            • Auriculares de espuma blanda
+ Peso: 250 g                                                                • Diadema plegable y acolchada
+
+ PACKAGING
+ Caja: empaquetado individual
+ Cajón: 36
+
+ COMPONENTE                    MATERIAL                                  CARACTERÍSTICAS
+ Diadema                       POM                                       Durable material with excellent shape memory
+ Almohadilla Diadema           Tela con almohadilla de espuma            Espuma de esponja
+ Ajuste diadema                Nylon + GF                                Fácil de ajustar, se adapta a diferentes tamaños de cabeza.
+ Auricular y anillo de volumen ABS                                       Fuerte, bloquea el ruido.
+ Almohadilla oreja             PVC con almohadilla de                    Cómodo y suave
+ Inserto de espuma             espuma
+                               EspumaPUde esponja                        Absorción de ruido, reduce el ruido a diferentes frecuencias

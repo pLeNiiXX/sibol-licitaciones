@@ -1,0 +1,95 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FILTERS_ENG/87 FILTERS/DS_87 P3_EN 2024.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+    FILTER
+    Model: 87 P3
+    Cod.: WSB14052017
+
+
+Filter for protection against dusts, fumes and mists.
+The filter is equipped with a thread connector M66x6 and it shall
+be used, as twin filter, with Sibol half-mask FIT MASK 87 and
+RESPIR II models.
+
+
+
+TECHNICAL INFORMATION
+Breathing resistance
+
+                                                         Inhalation resistance (mbar)
+  Filter type         Class                    15 l/min                                47,5 l/min
+                                    Standard max        Measured             Standard max        Measured
+       P                3                1,2              0,7                     4,2              2,7
+
+Filter penetration
+                                                           Max penetration of test aerosols
+     Class
+                                Test with NaCl 47,5 l/min (%)                         Test with paraffin oil 47,5 l/min (%)
+                    Standard max           Measured*            Measured**         Standard max        Measured*           Measured**
+       P3
+                        0,05                 0,006                0,009                0,05              0,001               0,001
+* Test 1: Maximum penetration till 120 mg aerosols exposition
+**Test 2: Penetration after 120 mg aerosols exposition and 24h storage
+
+
+LIMITATIONS OF USE
+Do not use in environments with oxygen concentrations below 19,5% (refer to local regulations for further indications) and in presence
+of gases and/or vapors. Choice of filter depends on the kind of contaminant, its TLV and concentration in the workplace, the filter capacity
+and the inward leakage (TIL) of the facepiece used. The filter has passed the tests of the EN 143:2021 standard, so it is reusable.
+
+CLASSIFICATION
+Filter complying with the provisions of Regulation (EU) 2016/425, as III Category PPE.
+Particle filter class P3 according to EN 143:2021 standard.
+Identification label color: white.
+
+
+
+
+www.spasciani.com                                                                                                                       1/2
+
+=== página 2 ===
+BY
+
+
+
+
+     FILTER
+     Model: 87 P3
+     Cod.: WSB14052017
+
+MARKING
+        0099
+
+MATERIALS
+Filter material: pleated filtering paper
+Case: ABS
+
+STORAGE
+Store at temperatures between -5ºC and +35ºC with a maximum relative humidity of 75%.
+
+WEIGHT AND DIMENSIONS
+Weight: 48 g approx.
+Maximum diameter: 80 mm approx.
+Maximum height with thread: 24 mm approx.
+
+PACKAGING
+Each filter is supplied individually wrapped in a transparent plastic bag in a carton box of 10 units.
+
+EXPIRY DATE
+The filter, properly preserved in its original packaging, expires 10 years from its production date indicated on the packaging. This date is
+indicated on the filter label and on its packaging.
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+NOTA: SIBOL does not take any responsibility for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics of its products
+at any time and without any notice. The pictures are purely indicative and may not represent the actual product described in the text.
+
+ www.spasciani.com                                                                                                                             Rev. 05-2024                2/2

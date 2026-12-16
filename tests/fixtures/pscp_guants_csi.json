@@ -1,0 +1,2409 @@
+{
+    "expedientId": "634eaeed-d90f-4eb4-afd2-0b60b9703c3d",
+    "publicacioId": 300912148,
+    "fase": 1000040,
+    "placsp": false,
+    "accesExclusiu": false,
+    "publicacioAntiga": false,
+    "navegacioFases": [
+        {
+            "fase": 1000040,
+            "numeroLotsActius": 6,
+            "publicacioId": 300912148,
+            "dataPublicacio": "2026-10-21T10:02:14.149Z",
+            "faseActiva": true
+        }
+    ],
+    "navegacioEsmenes": [
+        {
+            "publicacioId": 300912148,
+            "dataPublicacio": "2026-10-21T10:02:14.149Z",
+            "tipusEsmena": null
+        }
+    ],
+    "navegacioCpp": [],
+    "idiomaPerDefecte": 1000031,
+    "noAdmetrePreguntes": null,
+    "titol": "Subministrament guants quirúrgics i protecció diversa",
+    "esAgregada": false,
+    "motiuEsmena": null,
+    "codiExpedient": "CSI-2027-3",
+    "potAfegirMevesLicitacions": false,
+    "licitacioAfegidaMevesLicitacions": false,
+    "dades": {
+        "versio": null,
+        "codiExpedient": "CSI-2027-3",
+        "idExpedient": "634eaeed-d90f-4eb4-afd2-0b60b9703c3d",
+        "dataPublicacioPlanificada": "2026-10-21T10:00:00.000Z",
+        "dataPublicacioReal": "2026-10-21T10:02:14.149Z",
+        "organ": {
+            "nom": "Consorci Sanitari Integral",
+            "unitat": null,
+            "nif": "Q5856254G",
+            "direccioPostal": "Avda. Josep Molins, 29-41",
+            "localitat": "Barcelona, Hospitalet de Llobregat, l'",
+            "codiPostal": "08906",
+            "nuts": "ES511",
+            "web": "www.csi.cat",
+            "telefon": "935531208",
+            "fax": null,
+            "email": "contractaciocsi@csi.cat",
+            "personesContacte": [
+                {
+                    "nom": "Meritxell",
+                    "cognom": "Serra",
+                    "carrec": "Director/a Logistica i Contractació Administrativa",
+                    "telefon": "935531200",
+                    "email": "contractaciocsi@csi.cat"
+                }
+            ],
+            "centralCompres": false,
+            "tipusPoderAdjudicador": 1500006,
+            "activitatPrincipal": null,
+            "observacions": {
+                "text": "\\r"
+            },
+            "horari": null,
+            "adrecesUnitat": null,
+            "personesContacteUnitat": null,
+            "organContractacioId": 208002,
+            "activitatPrincipalOrgan": {
+                "id": 1051233,
+                "text": "Sanitat"
+            }
+        },
+        "publicacio": {
+            "id": null,
+            "fase": {
+                "id": 1000040,
+                "text": "Anunci de licitació"
+            },
+            "expedientId": "634eaeed-d90f-4eb4-afd2-0b60b9703c3d",
+            "teLots": true,
+            "dadesBasiquesPublicacio": {
+                "fasePublicacio": {
+                    "id": 1000040,
+                    "text": "Anunci de licitació"
+                },
+                "normativaAplicable": {
+                    "id": 1008186,
+                    "text": "LCSP (contractes del sector públic)"
+                },
+                "codiExpedient": "CSI-2027-3",
+                "denominacio": {
+                    "text": "Subministrament guants quirúrgics i protecció diversa"
+                },
+                "descripcio": {
+                    "text": "Subministrament de guants quirúrgics i protecció diversa amb un únic proveïdor per lot per als centres del Consorci Sanitari Integral per a la correcta prestació assistencial per poder dur a terme un correcte tractament i protecció dels professionals sanitaris i pacients que assisteixen als centres que composen el Consorci Sanitari Integral."
+                },
+                "observacions": null,
+                "tipusPublicacioExpedient": {
+                    "id": 1000000,
+                    "text": "Contracte"
+                },
+                "tipusTramitacio": {
+                    "id": 470,
+                    "text": "Ordinària"
+                },
+                "racionalitzacioContractacio": null,
+                "unitatContractacio": null,
+                "tipusContracte": {
+                    "id": 394,
+                    "text": "Subministraments "
+                },
+                "modalitat": {
+                    "id": 294,
+                    "text": "Contracte Públic"
+                },
+                "procedimentAdjudicacio": {
+                    "id": 401,
+                    "text": "Obert"
+                },
+                "tipusConcurs": null,
+                "publicacioAgregada": false,
+                "accesExclusiu": false,
+                "tipusOfertaElectronica": {
+                    "id": 413,
+                    "text": "Sobre digital"
+                },
+                "descripcioAltres": null,
+                "noAdmetLicitacioElectronica": null,
+                "compraPublicaInnovacio": false,
+                "compraPublicaPrecomercial": false,
+                "projecteFinancatFonsMecanismeRecuperacio": null,
+                "projecteFinancatFonsReact": null,
+                "contracteMixt": false,
+                "actuaCentralCompres": null,
+                "justificacioTramitacioUrgencia": null,
+                "regimEspecial": null,
+                "expedientIdReferencia": null,
+                "codiExpedientReferencia": null,
+                "denominacioExpedientReferencia": null,
+                "nomOrganContractacioReferencia": null,
+                "tipusSubministraments": {
+                    "id": 1008434,
+                    "text": "Lliurament béns de forma succesiva i per preu unitari"
+                },
+                "metodologiaBim": null
+            },
+            "dadesPublicacio": {
+                "pressupostLicitacio": 287261,
+                "observacions": null,
+                "contracteHarmonitzat": true,
+                "dataTerminiPresentacioOSolicitud": "2026-11-23T13:00:28.000Z",
+                "adrecaElectronicaPresentacioOfertes": null,
+                "preveuenModificacionsAlsPlecs": true,
+                "preveuenProrroguesAlsPlecs": true,
+                "informacioComplementariaProrroga": {
+                    "text": "La pròrroga serà acordada per l'òrgan de contractació i és obligatòria pel contractista, sempre que el preavís es produeix amb una antelació de 2 mesos a la finalització de la durada inicial del contracte. No obstant no és exigible aquest preavís en el cas de contractes la durada dels quals sigui inferior a 2 mesos. La pròrroga del contracte haurà de ser expressa"
+                },
+                "informacioComplementariaModificacio": {
+                    "text": "Modificació contemplada als plecs, en compliment dels art. 204 i 205 de la LCPS.\nAugment del 10% previst a l'article 301, 2 LCSP"
+                },
+                "valorEstimatContracte": 545795.9,
+                "iva": 21,
+                "varisTipusIva": false,
+                "pressupostBaseLicitacioAmbIva": 347585.81,
+                "acpAplicable": false,
+                "justificacioProcedimentUtilitzat": null,
+                "plecsDeClausulesAdministratives": {
+                    "docs": [
+                        {
+                            "id": 302692248,
+                            "titol": "PCAP SUB OBERT ELEC CSI VALIDAT.pdf",
+                            "path": "pxQXKQ1xoVOcQ7X_0jbuHYKSzwrIIF1iAKhbZ7I0edJarJHoupHsQFCAvK38NH2UARxaIb1ffUxjkj3lnVYNppmVnLqUlR6z2KbtYIol2Ca7h38P75qaIi8B4OprmXzvgLD1N8ulS2jsqPNLNtJoTbbrLmilsTunqbykSTdO06iTW7IcoacwUY6A2vHmBXpZmdsUaw5QM9byn1zusSbEwVRFT4xiSYMPwV2cbP1CI1zktj584ZAYGhGTfo98kJAAhdAxiz6m4hn2aAJ--G_gJHBV5IoHCttVCCDQ7r3f0TRHNjfhfJCa9_5pKEwzJziO48K4JiruRxCgJAkiqrDFSg==",
+                            "hash": "FFAF96BD49A0D8F470D42CF0BD5C44F7",
+                            "idioma": "ca",
+                            "mida": 411722
+                        }
+                    ]
+                },
+                "plecsDePrescripcionsTecniques": {
+                    "docs": [
+                        {
+                            "id": 302692249,
+                            "titol": "e PPT CSI-2027-3 v3.pdf",
+                            "path": "JDB-iuX0KEF5vm8cSmdZT6Za7r2HLbMou7jzwFk8LlNVsS9QKh1aFmTBRx0UjlCt-vFKnTQApn9DRcQPhqwtuf8-c8OV74mtW5QfgrUw-S18rHTXfGj2z0VHfFzGjMEt0cPlRyWMEx4ornO68cARRD049pJvJ0ML0zdJWQVZ_LosjvK7qeibfex6csJED-DJ6CPs-aDmRS5OWokX6Cwbo3ZuBylu69xMBQboPCTITFFHsC1i0iuotEhEPPDsZBsb12yfWOYKiy1VhglxKjTh9DEgQoGPjWu4iQ9p5pnbKsvIb6qEGlv6YAphYIqtlX0YE1EX516AG41w0Bwtm6mL6A==",
+                            "hash": "9D06B1AFA1ED181B91F74614D7D0C194",
+                            "idioma": "ca",
+                            "mida": 536419
+                        }
+                    ]
+                },
+                "memoriaJustificativaContracte": {
+                    "docs": [
+                        {
+                            "id": 302692247,
+                            "titol": "0_a_Memoria_justificativa_del_contracte_CSI-2027-3_v6.pdf",
+                            "path": "R2Wx2LALINSSuMCumxh03RFTYpKtzmqpxZZniCfG9IU7PBaMu_-z4AM7gfsotY0N-4AYba8oAYvm52yNWsRtKwrWMDwjRKeE5RRK9Nx7UrdtZbvZkEtysQy5m1HQ1kESvm5MWU9xpxkBlAt48bNcnoPB0uMWQQnzxnZWK796orq7J5cuoYjThx2EIX-bEyrwFX69ZZsxZ3IvvffcZC1Kxpf5ImAwczhEpYUdO_jixWAegaMEHHu5ZMMOHGRW-dP93FUQ7tDVBFeJXAcu8AutajtCPOoofOJvG09rP6DYiku9p5SbdErhK_EQHdJ69w5eaYq5busGfnaPxqOxzFNKqQ==",
+                            "hash": "BAFF2E4F537335D317BBEE89A327E3B0",
+                            "idioma": "ca",
+                            "mida": 821968
+                        }
+                    ]
+                },
+                "documentsAprovacio": {
+                    "docs": [
+                        {
+                            "id": 302692246,
+                            "titol": "RE02-001.pdf",
+                            "path": "kPIPgXrNKAxw1iuZb70bQBHdaxt-nsMAm9jdsrEH2txHqBkoOzYJXDDolTQJ_NscH0rfU0_0KpxyBOtIrPAG_ihON_BJClrZitLh_azEgL-uxnv89wp1y-_J_XzXWRSSAjcPdsyogXx6hXXnshP9WAYsfgsnr_gWtVum0eyCAWJImJvbFpbz3g_km-GZnaCpK9CE9rt-YexUofYK1-Jjl7Esx5LT8koMPp_lew8wrzEZUBXa5B6ZAcY07xwHtkTsbt9mWEt-ve-vrFifrNAjTeTFr1RusEa0gjsQN2qG8uSy95vuSqpRi3mLOhTsUO9RiFUsuupc5QYqSGBIAEflgA==",
+                            "hash": "F677DB4CFDC195F3A240D7CC46E9E12B",
+                            "idioma": "ca",
+                            "mida": 230760
+                        }
+                    ]
+                },
+                "altresDocuments": {
+                    "docs": [
+                        {
+                            "id": 302692243,
+                            "titol": "g QCE CSI-2027-3  v3.pdf",
+                            "path": "jdrWnwwmSNIB_Fn7osVxdlGbpEwW1rB5k8-rYfTZac_nR-KeiIMijy4qGWDHM-wpIAWdg_VfUpcRNcrNbMz4z4Zjm7hDfg9_vQS6WOKAogYiuuEeZoGwM2Nq0VEaDyS3dFhWrM_5Tb6TXnZ11-1sFj_TwskD0KLD6yjCQxm5GU-Qm2hA579yfdDRBptNYAOH-Ftjt3L8PMwnBu0wni-04zrx9DEQQIK1UNq3I9H9Qo22cLzqp2g5yMB1aFOkJuRebMB_J9vYi3z5_Zv03vDr-KsrnIuK24Oex1SPfMHAXgn3EtMCvQWfw90SJdcETJHm1o-R9elDFc_nTdI14VPbRQ==",
+                            "hash": "0212EFFC24ED527B078E3B42841381CA",
+                            "idioma": "ca",
+                            "mida": 562786
+                        },
+                        {
+                            "id": 302692244,
+                            "titol": "b resolució inici CSI-2027-3.pdf",
+                            "path": "gVUkqa3RzsLhEPJxeOACkPG23-78CZu7-PeRx41o2GMc5l1TDAadOBw0LpJwvnSK9okYv1w12LK5s6MP4Bk9CiqBzplwdgDW1YwigMmFyLHlkoLfka_iituhnPt-uIhEE9WuEK994DlBk9h3jkwxWgvw8QWdx9hp-IFGSbzee0ATD7NBma34h1rfOhythM0BSDI7jNB2Gye32MB3-vb7luTceaDGBOCm_o2VTzBMI-cVxgABSz927GUi5T6tQrHYbvt-PCa2qPHFOcOhRl6B41pZqtF5_8S7loBukDUpuA1k1qUfGQWIZchEL1zu9p3ahrRBwnyzsHofJYm3BLonng==",
+                            "hash": "088317F6CDEB5EC04D4AAE4832023DFE",
+                            "idioma": "ca",
+                            "mida": 136065
+                        },
+                        {
+                            "id": 302692245,
+                            "titol": "x Annexos i Models CSI-2027-3.zip",
+                            "path": "a_K_kgA1L1dCW_ECp79dPdyM-CZduDhoO3sL-Vnyi6Iko8Fx8Tt7pnpkkpZ8bFU3e57FYYAEx8AhCIqFbDZu6lcPht1-PywGwwnyaIFQUs583g7CTI1JgVzTKYRAiW5lZatqUZkchF4VucGCPKeCPb0HsXj8l9hrRRy-J6hN9xf4uXzka4dDFFUBvT8TYu9dr-_VlapKz_XfgusPsLUpye6lo6QK5ukFyAy7ZmIaTHGDYKScd38dwgIFmuuBb__TeQGoQtLpVYvn0vLQlIOSg6j7hARoEABpMpHwBxdNvFvGMXrzEXWW-ouI538MhHDFZxTaNWRzzvpS82ST3G5iJA==",
+                            "hash": "17F52B38ED14CAFD727B2E04AAFD495F",
+                            "idioma": "ca",
+                            "mida": null
+                        }
+                    ]
+                },
+                "llenguesRedactarOfertes": null,
+                "seleccioLlenguesRedactarOfertes": {
+                    "ca": false,
+                    "es": false,
+                    "en": false,
+                    "oc": false
+                },
+                "causaHabilitant": null,
+                "justificacioNoExistenciaLots": null,
+                "motiuLotsNoInformats": null,
+                "maximLotsLicitadorPotPresentar": null,
+                "maximLotsLicitadorSePotAdjudicar": null,
+                "utilitzenComandesElectroniques": null,
+                "acceptaFacturacioElectronica": null,
+                "utilitzaPagamentElectronic": true,
+                "acceptaCatalegElectronic": null,
+                "contracteRelacionatFinanciatFonsUnioEuropea": false,
+                "tipusFinancament": null,
+                "tipusFinancaments": null,
+                "numeroDeLots": 6,
+                "divisioEnLots": {
+                    "id": 1008402,
+                    "text": "Amb lots"
+                },
+                "motiuContracteNoInformatLots": null,
+                "publicacionsOficials": null,
+                "contractacioConjunta": false,
+                "peuRecurs": {
+                    "text": "Recurs especial en matèria de contractació davant el Tribunal de Contractes del Sector Públic."
+                },
+                "adrecaPresentacioRecurs": null,
+                "ofertaIntegradora": false,
+                "elementsCondicionsOfertesIntegradores": null
+            },
+            "dadesPublicacioLot": [
+                {
+                    "ultimaObertura": {
+                        "dataObertura": null,
+                        "lloc": null,
+                        "descripcio": null,
+                        "personesAutoritzades": null,
+                        "dataOberturaText": {
+                            "text": "A partir de la data de l'obertura del sobre anterior"
+                        },
+                        "mostrarDataObertura": false,
+                        "sobre": {
+                            "text": "Sobre C"
+                        }
+                    },
+                    "numeroLot": "1",
+                    "lotId": 1169895,
+                    "descripcio": {
+                        "text": "Guants d'examen de polietilè, no estèrils, sense pols i Guants d' examen de polietilè, estèrils, sense pols."
+                    },
+                    "pressupostLicitacio": 2181,
+                    "publicacioExpedientId": 300912148,
+                    "titol": "Guants d'examen de polietilè, no estèrils, sense p",
+                    "expedientIdReferencia": null,
+                    "codiExpedientReferencia": null,
+                    "numeroLotExpedientReferencia": null,
+                    "denominacioExpedientReferencia": null,
+                    "nomOrganContractacioReferencia": null,
+                    "iva": 21,
+                    "pressupostBaseLicitacioAmbIva": 2639.01,
+                    "varisTipusIva": false,
+                    "valorEstimat": 4143.9,
+                    "importCanonExplotacio": null,
+                    "periodicitatCanonExplotacio": null,
+                    "canonExplotacio": null,
+                    "calendariEstimatPerPublicacioAnuncisUlterior": null,
+                    "llocExecucio": {
+                        "codiNuts": "ES51",
+                        "text": "Catalunya"
+                    },
+                    "duradaTermini": {
+                        "esDurada": null,
+                        "anys": 2,
+                        "mesos": 0,
+                        "dies": 0,
+                        "iniciTermini": null,
+                        "fiTermini": null,
+                        "observacions": null
+                    },
+                    "condicionsExecucio": [
+                        {
+                            "tipusCondicioExecucio": {
+                                "id": 1008192,
+                                "text": "Altres condicions d'execució"
+                            },
+                            "subtipusCondicioExecucio": null,
+                            "descripcio": {
+                                "text": "Les que consten en el Plec de Clàusules Administratives Particulars i en el Plec de Prescripcions Tècniques, així com les condicions especials d'execució relatives a criteris socials i ambientals que estan regulades a l'apartat DD del present document."
+                            }
+                        }
+                    ],
+                    "oberturaSobres": [
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre B"
+                            }
+                        },
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre C"
+                            }
+                        }
+                    ],
+                    "prorroguesPrevistes": true,
+                    "informacioProrrogaComplementaria": {
+                        "text": "La pròrroga serà acordada per l'òrgan de contractació i és obligatòria pel contractista, sempre que el preavís es produeix amb una antelació de 2 mesos a la finalització de la durada inicial del contracte. No obstant no és exigible aquest preavís en el cas de contractes la durada dels quals sigui inferior a 2 mesos. La pròrroga del contracte haurà de ser expressa"
+                    },
+                    "modificacioPrevista": true,
+                    "informacioModificacioComplementaria": {
+                        "text": "Modificació contemplada als plecs, en compliment dels art. 204 i 205 de la LCPS.\nAugment del 10% previst a l'article 301, 2 LCSP"
+                    },
+                    "acceptaVariants": false,
+                    "elementsVariants": null,
+                    "garantiaProvisional": false,
+                    "importGarantiaProvisional": null,
+                    "percentatgeGarantiaProvisional": null,
+                    "garantiaDefinitiva": false,
+                    "importGarantiaDefinitiva": null,
+                    "percentatgeGarantiaDefinitiva": null,
+                    "garantiaComplementaria": false,
+                    "importGarantiaComplementaria": null,
+                    "percentatgeGarantiaComplementaria": null,
+                    "reservaSocial": false,
+                    "frequenciaContractesAdjudicar": null,
+                    "numContractesAdjudicar": null,
+                    "numMaxOperadorsParticipar": null,
+                    "justificacioAcordMarc": null,
+                    "solvenciesTecniques": [
+                        {
+                            "lotId": 1169895,
+                            "criteriSolvencia": {
+                                "id": 1008235,
+                                "text": "Relació subministraments principals efectuats de la mateixa naturalesa en el curs de com a màxim els últims tres anys"
+                            },
+                            "valorMinimExigit": {
+                                "text": "763.35"
+                            },
+                            "mitjaAcreditacio": null,
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "solvenciesEconomiques": [
+                        {
+                            "lotId": 1169895,
+                            "criteriSolvencia": {
+                                "id": 1008218,
+                                "text": "Volum anual de negocis"
+                            },
+                            "valorMinimExigit": {
+                                "text": "1635.75"
+                            },
+                            "mitjaAcreditacio": {
+                                "id": 1008226,
+                                "text": "Comptes anuals"
+                            },
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "classificacionsEmpresarials": [],
+                    "minimCandidats": null,
+                    "maximCandidats": null,
+                    "criteriSeleccioNombreCandidats": null,
+                    "terminiContactarPoderAdjudicador": null,
+                    "numPremis": null,
+                    "importPremis": null,
+                    "numParticipantsConsiderats": null,
+                    "nomParticipantsConsiderat": null,
+                    "criterisSeleccioParticipants": null,
+                    "decisioJuratVinculantPoderAdjudicador": null,
+                    "descripcioPagamentsParticipants": null,
+                    "contractesSubseguentsConcursAdjudicarGuanyador": null,
+                    "condicionsParticipacio": {
+                        "contracteNomesExecutaEnMarcDeProgrames": null,
+                        "reservaPrestacioServeiAProfessio": null,
+                        "contracteRestringitACentresEspecials": null,
+                        "criterisRelatiusSituacioPersonalOperadorsEconomicsExecucio": null
+                    },
+                    "teDiversosCriterisAdjudicacio": true,
+                    "criterisAdjudicacio": [
+                        {
+                            "index": 2,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008427,
+                                "text": "Preu"
+                            },
+                            "ponderacio": 68,
+                            "observacions": {
+                                "text": "Proposta econòmica"
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008359,
+                                        "text": "Preu"
+                                    },
+                                    "puntuacio": 68,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta econòmica"
+                                    },
+                                    "identificador": "201901524875861"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 1,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008428,
+                                "text": "Resta de criteris de valoració automàtica"
+                            },
+                            "ponderacio": 5,
+                            "observacions": {
+                                "text": "Embalatge procedent de material reciclat o bosc sostenible."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1600857,
+                                        "text": "Criteris ambientals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta Medi Ambient"
+                                    },
+                                    "identificador": "201901524874187"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 0,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008429,
+                                "text": "Criteris de valoració sotmesos a judici de valor"
+                            },
+                            "ponderacio": 27,
+                            "observacions": {
+                                "text": "Els criteris subjectius s'indiquen detalladament al document Annex de criteris subjectius."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "fàcil calçat del guant"
+                                    },
+                                    "identificador": "201901524871575"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "superfície microtexturada"
+                                    },
+                                    "identificador": "201901524871814"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "confort i adaptabilitat"
+                                    },
+                                    "identificador": "201901524872021"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "resistència"
+                                    },
+                                    "identificador": "201901524872192"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 3,
+                                    "descripcioCriteri": {
+                                        "text": "visualització clara de les característiques ala bossa o embalatge (material, talla …)."
+                                    },
+                                    "identificador": "201901524872361"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 2,
+                                    "descripcioCriteri": {
+                                        "text": "de mes talles fora dels paràmetres obligatoris de talla L o talla única"
+                                    },
+                                    "identificador": "201901524872560"
+                                }
+                            ]
+                        }
+                    ],
+                    "codisCpv": null,
+                    "cpvPrincipal": {
+                        "codi": "33141420-0",
+                        "text": "Guants quirúrgics"
+                    },
+                    "cpvsSecundaris": [],
+                    "importMaximContractista": null,
+                    "revisioPreus": {
+                        "id": 1008438,
+                        "text": "No prevista revisió de preus"
+                    },
+                    "preuUnitari": false,
+                    "importAdjudicacioAjustat": null,
+                    "importAdjudicacioAjustatValor": null,
+                    "prescripcionsTecniquesSocials": false,
+                    "prescripcionsTecniquesAmbientals": false,
+                    "estudisDictamens": null,
+                    "clausulaLinguistica": false,
+                    "clausulaEtica": false,
+                    "llistatPrescripcionsTecniquesSocials": [],
+                    "valorTerminiVigenciaOferta": null,
+                    "tipusTerminiVigenciaOferta": null,
+                    "tipusAcordMarc": null,
+                    "procedimentFasesEliminarParticipants": null,
+                    "garantia": null,
+                    "importGarantia": null
+                },
+                {
+                    "ultimaObertura": {
+                        "dataObertura": null,
+                        "lloc": null,
+                        "descripcio": null,
+                        "personesAutoritzades": null,
+                        "dataOberturaText": {
+                            "text": "A partir de la data de l'obertura del sobre anterior"
+                        },
+                        "mostrarDataObertura": false,
+                        "sobre": {
+                            "text": "Sobre C"
+                        }
+                    },
+                    "numeroLot": "2",
+                    "lotId": 1169896,
+                    "descripcio": {
+                        "text": "Guants quirúrgics de protecció radiològica sense làtex estèrils, sense pols"
+                    },
+                    "pressupostLicitacio": 29400,
+                    "publicacioExpedientId": 300912148,
+                    "titol": "Guants quirúrgics de protecció radiològica sense l",
+                    "expedientIdReferencia": null,
+                    "codiExpedientReferencia": null,
+                    "numeroLotExpedientReferencia": null,
+                    "denominacioExpedientReferencia": null,
+                    "nomOrganContractacioReferencia": null,
+                    "iva": 21,
+                    "pressupostBaseLicitacioAmbIva": 35574,
+                    "varisTipusIva": false,
+                    "valorEstimat": 55860,
+                    "importCanonExplotacio": null,
+                    "periodicitatCanonExplotacio": null,
+                    "canonExplotacio": null,
+                    "calendariEstimatPerPublicacioAnuncisUlterior": null,
+                    "llocExecucio": {
+                        "codiNuts": "ES51",
+                        "text": "Catalunya"
+                    },
+                    "duradaTermini": {
+                        "esDurada": null,
+                        "anys": 2,
+                        "mesos": 0,
+                        "dies": 0,
+                        "iniciTermini": null,
+                        "fiTermini": null,
+                        "observacions": null
+                    },
+                    "condicionsExecucio": [
+                        {
+                            "tipusCondicioExecucio": {
+                                "id": 1008192,
+                                "text": "Altres condicions d'execució"
+                            },
+                            "subtipusCondicioExecucio": null,
+                            "descripcio": {
+                                "text": "Les que consten en el Plec de Clàusules Administratives Particulars i en el Plec de Prescripcions Tècniques, així com les condicions especials d'execució relatives a criteris socials i ambientals que estan regulades a l'apartat DD del present document."
+                            }
+                        }
+                    ],
+                    "oberturaSobres": [
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre B"
+                            }
+                        },
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre C"
+                            }
+                        }
+                    ],
+                    "prorroguesPrevistes": true,
+                    "informacioProrrogaComplementaria": {
+                        "text": "La pròrroga serà acordada per l'òrgan de contractació i és obligatòria pel contractista, sempre que el preavís es produeix amb una antelació de 2 mesos a la finalització de la durada inicial del contracte. No obstant no és exigible aquest preavís en el cas de contractes la durada dels quals sigui inferior a 2 mesos. La pròrroga del contracte haurà de ser expressa"
+                    },
+                    "modificacioPrevista": true,
+                    "informacioModificacioComplementaria": {
+                        "text": "Modificació contemplada als plecs, en compliment dels art. 204 i 205 de la LCPS.\nAugment del 10% previst a l'article 301, 2 LCSP"
+                    },
+                    "acceptaVariants": false,
+                    "elementsVariants": null,
+                    "garantiaProvisional": false,
+                    "importGarantiaProvisional": null,
+                    "percentatgeGarantiaProvisional": null,
+                    "garantiaDefinitiva": false,
+                    "importGarantiaDefinitiva": null,
+                    "percentatgeGarantiaDefinitiva": null,
+                    "garantiaComplementaria": false,
+                    "importGarantiaComplementaria": null,
+                    "percentatgeGarantiaComplementaria": null,
+                    "reservaSocial": false,
+                    "frequenciaContractesAdjudicar": null,
+                    "numContractesAdjudicar": null,
+                    "numMaxOperadorsParticipar": null,
+                    "justificacioAcordMarc": null,
+                    "solvenciesTecniques": [
+                        {
+                            "lotId": 1169896,
+                            "criteriSolvencia": {
+                                "id": 1008235,
+                                "text": "Relació subministraments principals efectuats de la mateixa naturalesa en el curs de com a màxim els últims tres anys"
+                            },
+                            "valorMinimExigit": {
+                                "text": "10290.00"
+                            },
+                            "mitjaAcreditacio": null,
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "solvenciesEconomiques": [
+                        {
+                            "lotId": 1169896,
+                            "criteriSolvencia": {
+                                "id": 1008218,
+                                "text": "Volum anual de negocis"
+                            },
+                            "valorMinimExigit": {
+                                "text": "22050.00"
+                            },
+                            "mitjaAcreditacio": {
+                                "id": 1008226,
+                                "text": "Comptes anuals"
+                            },
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "classificacionsEmpresarials": [],
+                    "minimCandidats": null,
+                    "maximCandidats": null,
+                    "criteriSeleccioNombreCandidats": null,
+                    "terminiContactarPoderAdjudicador": null,
+                    "numPremis": null,
+                    "importPremis": null,
+                    "numParticipantsConsiderats": null,
+                    "nomParticipantsConsiderat": null,
+                    "criterisSeleccioParticipants": null,
+                    "decisioJuratVinculantPoderAdjudicador": null,
+                    "descripcioPagamentsParticipants": null,
+                    "contractesSubseguentsConcursAdjudicarGuanyador": null,
+                    "condicionsParticipacio": {
+                        "contracteNomesExecutaEnMarcDeProgrames": null,
+                        "reservaPrestacioServeiAProfessio": null,
+                        "contracteRestringitACentresEspecials": null,
+                        "criterisRelatiusSituacioPersonalOperadorsEconomicsExecucio": null
+                    },
+                    "teDiversosCriterisAdjudicacio": true,
+                    "criterisAdjudicacio": [
+                        {
+                            "index": 1,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008427,
+                                "text": "Preu"
+                            },
+                            "ponderacio": 58,
+                            "observacions": {
+                                "text": "Proposta econòmica"
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008359,
+                                        "text": "Preu"
+                                    },
+                                    "puntuacio": 58,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta econòmica"
+                                    },
+                                    "identificador": "201901524701885"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 2,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008428,
+                                "text": "Resta de criteris de valoració automàtica"
+                            },
+                            "ponderacio": 5,
+                            "observacions": {
+                                "text": "Embalatge procedent de material reciclat o bosc sostenible."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1600857,
+                                        "text": "Criteris ambientals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta Medi Ambient"
+                                    },
+                                    "identificador": "201901524703920"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 0,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008429,
+                                "text": "Criteris de valoració sotmesos a judici de valor"
+                            },
+                            "ponderacio": 37,
+                            "observacions": {
+                                "text": "Els criteris subjectius s'indiquen detalladament al document Annex de criteris subjectius."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "confort i adaptabilitat"
+                                    },
+                                    "identificador": "201901524695866"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "lliscament dels guants fàcil calçat del guant Són"
+                                    },
+                                    "identificador": "201901524697707"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "sensació tàctil"
+                                    },
+                                    "identificador": "201901524697949"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "mínima sudoració"
+                                    },
+                                    "identificador": "201901524698153"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 3,
+                                    "descripcioCriteri": {
+                                        "text": "visualització clara de les característiques i pictogrames a la caixa (lliure de làtex, sense pols, talla, lot, caducitat, normatives, …)"
+                                    },
+                                    "identificador": "201901524698332"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 2,
+                                    "descripcioCriteri": {
+                                        "text": "fàcil obertura de l'embolcall"
+                                    },
+                                    "identificador": "201901524698515"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 8,
+                                    "descripcioCriteri": {
+                                        "text": "l'atenuació radiològica ( % d'atenuació a determinats kVp (ex. 60-120 kVp)"
+                                    },
+                                    "identificador": "201901524698757"
+                                }
+                            ]
+                        }
+                    ],
+                    "codisCpv": null,
+                    "cpvPrincipal": {
+                        "codi": "33141420-0",
+                        "text": "Guants quirúrgics"
+                    },
+                    "cpvsSecundaris": [],
+                    "importMaximContractista": null,
+                    "revisioPreus": {
+                        "id": 1008438,
+                        "text": "No prevista revisió de preus"
+                    },
+                    "preuUnitari": false,
+                    "importAdjudicacioAjustat": null,
+                    "importAdjudicacioAjustatValor": null,
+                    "prescripcionsTecniquesSocials": false,
+                    "prescripcionsTecniquesAmbientals": false,
+                    "estudisDictamens": null,
+                    "clausulaLinguistica": false,
+                    "clausulaEtica": false,
+                    "llistatPrescripcionsTecniquesSocials": [],
+                    "valorTerminiVigenciaOferta": null,
+                    "tipusTerminiVigenciaOferta": null,
+                    "tipusAcordMarc": null,
+                    "procedimentFasesEliminarParticipants": null,
+                    "garantia": null,
+                    "importGarantia": null
+                },
+                {
+                    "ultimaObertura": {
+                        "dataObertura": null,
+                        "lloc": null,
+                        "descripcio": null,
+                        "personesAutoritzades": null,
+                        "dataOberturaText": {
+                            "text": "A partir de la data de l'obertura del sobre anterior"
+                        },
+                        "mostrarDataObertura": false,
+                        "sobre": {
+                            "text": "Sobre C"
+                        }
+                    },
+                    "numeroLot": "3",
+                    "lotId": 1169897,
+                    "descripcio": {
+                        "text": "Guants quirúrgics de làtex, estèrils, sense pols"
+                    },
+                    "pressupostLicitacio": 129600,
+                    "publicacioExpedientId": 300912148,
+                    "titol": "Guants quirúrgics de làtex, estèrils, sense pols",
+                    "expedientIdReferencia": null,
+                    "codiExpedientReferencia": null,
+                    "numeroLotExpedientReferencia": null,
+                    "denominacioExpedientReferencia": null,
+                    "nomOrganContractacioReferencia": null,
+                    "iva": 21,
+                    "pressupostBaseLicitacioAmbIva": 156816,
+                    "varisTipusIva": false,
+                    "valorEstimat": 246240,
+                    "importCanonExplotacio": null,
+                    "periodicitatCanonExplotacio": null,
+                    "canonExplotacio": null,
+                    "calendariEstimatPerPublicacioAnuncisUlterior": null,
+                    "llocExecucio": {
+                        "codiNuts": "ES51",
+                        "text": "Catalunya"
+                    },
+                    "duradaTermini": {
+                        "esDurada": null,
+                        "anys": 2,
+                        "mesos": 0,
+                        "dies": 0,
+                        "iniciTermini": null,
+                        "fiTermini": null,
+                        "observacions": null
+                    },
+                    "condicionsExecucio": [
+                        {
+                            "tipusCondicioExecucio": {
+                                "id": 1008192,
+                                "text": "Altres condicions d'execució"
+                            },
+                            "subtipusCondicioExecucio": null,
+                            "descripcio": {
+                                "text": "Les que consten en el Plec de Clàusules Administratives Particulars i en el Plec de Prescripcions Tècniques, així com les condicions especials d'execució relatives a criteris socials i ambientals que estan regulades a l'apartat DD del present document."
+                            }
+                        }
+                    ],
+                    "oberturaSobres": [
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre B"
+                            }
+                        },
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre C"
+                            }
+                        }
+                    ],
+                    "prorroguesPrevistes": true,
+                    "informacioProrrogaComplementaria": {
+                        "text": "La pròrroga serà acordada per l'òrgan de contractació i és obligatòria pel contractista, sempre que el preavís es produeix amb una antelació de 2 mesos a la finalització de la durada inicial del contracte. No obstant no és exigible aquest preavís en el cas de contractes la durada dels quals sigui inferior a 2 mesos. La pròrroga del contracte haurà de ser expressa"
+                    },
+                    "modificacioPrevista": true,
+                    "informacioModificacioComplementaria": {
+                        "text": "Modificació contemplada als plecs, en compliment dels art. 204 i 205 de la LCPS.\nAugment del 10% previst a l'article 301, 2 LCSP"
+                    },
+                    "acceptaVariants": false,
+                    "elementsVariants": null,
+                    "garantiaProvisional": false,
+                    "importGarantiaProvisional": null,
+                    "percentatgeGarantiaProvisional": null,
+                    "garantiaDefinitiva": false,
+                    "importGarantiaDefinitiva": null,
+                    "percentatgeGarantiaDefinitiva": null,
+                    "garantiaComplementaria": false,
+                    "importGarantiaComplementaria": null,
+                    "percentatgeGarantiaComplementaria": null,
+                    "reservaSocial": false,
+                    "frequenciaContractesAdjudicar": null,
+                    "numContractesAdjudicar": null,
+                    "numMaxOperadorsParticipar": null,
+                    "justificacioAcordMarc": null,
+                    "solvenciesTecniques": [
+                        {
+                            "lotId": 1169897,
+                            "criteriSolvencia": {
+                                "id": 1008235,
+                                "text": "Relació subministraments principals efectuats de la mateixa naturalesa en el curs de com a màxim els últims tres anys"
+                            },
+                            "valorMinimExigit": {
+                                "text": "45360.00"
+                            },
+                            "mitjaAcreditacio": null,
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "solvenciesEconomiques": [
+                        {
+                            "lotId": 1169897,
+                            "criteriSolvencia": {
+                                "id": 1008218,
+                                "text": "Volum anual de negocis"
+                            },
+                            "valorMinimExigit": {
+                                "text": "97200.00"
+                            },
+                            "mitjaAcreditacio": {
+                                "id": 1008226,
+                                "text": "Comptes anuals"
+                            },
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "classificacionsEmpresarials": [],
+                    "minimCandidats": null,
+                    "maximCandidats": null,
+                    "criteriSeleccioNombreCandidats": null,
+                    "terminiContactarPoderAdjudicador": null,
+                    "numPremis": null,
+                    "importPremis": null,
+                    "numParticipantsConsiderats": null,
+                    "nomParticipantsConsiderat": null,
+                    "criterisSeleccioParticipants": null,
+                    "decisioJuratVinculantPoderAdjudicador": null,
+                    "descripcioPagamentsParticipants": null,
+                    "contractesSubseguentsConcursAdjudicarGuanyador": null,
+                    "condicionsParticipacio": {
+                        "contracteNomesExecutaEnMarcDeProgrames": null,
+                        "reservaPrestacioServeiAProfessio": null,
+                        "contracteRestringitACentresEspecials": null,
+                        "criterisRelatiusSituacioPersonalOperadorsEconomicsExecucio": null
+                    },
+                    "teDiversosCriterisAdjudicacio": true,
+                    "criterisAdjudicacio": [
+                        {
+                            "index": 1,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008427,
+                                "text": "Preu"
+                            },
+                            "ponderacio": 46,
+                            "observacions": {
+                                "text": "Proposta econòmica"
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008359,
+                                        "text": "Preu"
+                                    },
+                                    "puntuacio": 46,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta econòmica"
+                                    },
+                                    "identificador": "201901524754583"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 0,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008428,
+                                "text": "Resta de criteris de valoració automàtica"
+                            },
+                            "ponderacio": 5,
+                            "observacions": {
+                                "text": "Embalatge procedent de material reciclat o bosc sostenible."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1600857,
+                                        "text": "Criteris ambientals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta Medi Ambient"
+                                    },
+                                    "identificador": "201901524752594"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 2,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008429,
+                                "text": "Criteris de valoració sotmesos a judici de valor"
+                            },
+                            "ponderacio": 49,
+                            "observacions": {
+                                "text": "Els criteris subjectius s'indiquen detalladament al document Annex de criteris subjectius."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Elasticitat i resistència al trencament"
+                                    },
+                                    "identificador": "201901524760492"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 3,
+                                    "descripcioCriteri": {
+                                        "text": "lateralitat a l'embolcall interior i al guant."
+                                    },
+                                    "identificador": "201901524760711"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 7,
+                                    "descripcioCriteri": {
+                                        "text": "sensació tàctil"
+                                    },
+                                    "identificador": "201901524760930"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "fàcil calçat del guant"
+                                    },
+                                    "identificador": "201901524761130"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "liscament en la tècnica de doble guant"
+                                    },
+                                    "identificador": "201901524761321"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "confort i adaptabilitat"
+                                    },
+                                    "identificador": "201901524761509"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "mínima sudoració"
+                                    },
+                                    "identificador": "201901524761693"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 3,
+                                    "descripcioCriteri": {
+                                        "text": "visualització clara de les característiques i pictogrames a l'embolcall (conté làtex o no, pols, talla, lot, caducitat, normatives, …)"
+                                    },
+                                    "identificador": "201901524761881"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 2,
+                                    "descripcioCriteri": {
+                                        "text": "Fàcil obertura de l'embolcall"
+                                    },
+                                    "identificador": "201901524762068"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Fàrmacs citostàtics"
+                                    },
+                                    "identificador": "201901524762316"
+                                }
+                            ]
+                        }
+                    ],
+                    "codisCpv": null,
+                    "cpvPrincipal": {
+                        "codi": "33141420-0",
+                        "text": "Guants quirúrgics"
+                    },
+                    "cpvsSecundaris": [],
+                    "importMaximContractista": null,
+                    "revisioPreus": {
+                        "id": 1008438,
+                        "text": "No prevista revisió de preus"
+                    },
+                    "preuUnitari": false,
+                    "importAdjudicacioAjustat": null,
+                    "importAdjudicacioAjustatValor": null,
+                    "prescripcionsTecniquesSocials": false,
+                    "prescripcionsTecniquesAmbientals": false,
+                    "estudisDictamens": null,
+                    "clausulaLinguistica": false,
+                    "clausulaEtica": false,
+                    "llistatPrescripcionsTecniquesSocials": [],
+                    "valorTerminiVigenciaOferta": null,
+                    "tipusTerminiVigenciaOferta": null,
+                    "tipusAcordMarc": null,
+                    "procedimentFasesEliminarParticipants": null,
+                    "garantia": null,
+                    "importGarantia": null
+                },
+                {
+                    "ultimaObertura": {
+                        "dataObertura": null,
+                        "lloc": null,
+                        "descripcio": null,
+                        "personesAutoritzades": null,
+                        "dataOberturaText": {
+                            "text": "A partir de la data de l'obertura del sobre anterior"
+                        },
+                        "mostrarDataObertura": false,
+                        "sobre": {
+                            "text": "Sobre C"
+                        }
+                    },
+                    "numeroLot": "4",
+                    "lotId": 1169898,
+                    "descripcio": {
+                        "text": "Guants quirúrgics de làtex, extra llargs, estèrils, sense pols"
+                    },
+                    "pressupostLicitacio": 220,
+                    "publicacioExpedientId": 300912148,
+                    "titol": "Guants quirúrgics de làtex, extra llargs, estèrils",
+                    "expedientIdReferencia": null,
+                    "codiExpedientReferencia": null,
+                    "numeroLotExpedientReferencia": null,
+                    "denominacioExpedientReferencia": null,
+                    "nomOrganContractacioReferencia": null,
+                    "iva": 21,
+                    "pressupostBaseLicitacioAmbIva": 266.2,
+                    "varisTipusIva": false,
+                    "valorEstimat": 418,
+                    "importCanonExplotacio": null,
+                    "periodicitatCanonExplotacio": null,
+                    "canonExplotacio": null,
+                    "calendariEstimatPerPublicacioAnuncisUlterior": null,
+                    "llocExecucio": {
+                        "codiNuts": "ES51",
+                        "text": "Catalunya"
+                    },
+                    "duradaTermini": {
+                        "esDurada": null,
+                        "anys": 2,
+                        "mesos": 0,
+                        "dies": 0,
+                        "iniciTermini": null,
+                        "fiTermini": null,
+                        "observacions": null
+                    },
+                    "condicionsExecucio": [
+                        {
+                            "tipusCondicioExecucio": {
+                                "id": 1008192,
+                                "text": "Altres condicions d'execució"
+                            },
+                            "subtipusCondicioExecucio": null,
+                            "descripcio": {
+                                "text": "Les que consten en el Plec de Clàusules Administratives Particulars i en el Plec de Prescripcions Tècniques, així com les condicions especials d'execució relatives a criteris socials i ambientals que estan regulades a l'apartat DD del present document."
+                            }
+                        }
+                    ],
+                    "oberturaSobres": [
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre B"
+                            }
+                        },
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre C"
+                            }
+                        }
+                    ],
+                    "prorroguesPrevistes": true,
+                    "informacioProrrogaComplementaria": {
+                        "text": "La pròrroga serà acordada per l'òrgan de contractació i és obligatòria pel contractista, sempre que el preavís es produeix amb una antelació de 2 mesos a la finalització de la durada inicial del contracte. No obstant no és exigible aquest preavís en el cas de contractes la durada dels quals sigui inferior a 2 mesos. La pròrroga del contracte haurà de ser expressa"
+                    },
+                    "modificacioPrevista": true,
+                    "informacioModificacioComplementaria": {
+                        "text": "Modificació contemplada als plecs, en compliment dels art. 204 i 205 de la LCPS.\nAugment del 10% previst a l'article 301, 2 LCSP"
+                    },
+                    "acceptaVariants": false,
+                    "elementsVariants": null,
+                    "garantiaProvisional": false,
+                    "importGarantiaProvisional": null,
+                    "percentatgeGarantiaProvisional": null,
+                    "garantiaDefinitiva": false,
+                    "importGarantiaDefinitiva": null,
+                    "percentatgeGarantiaDefinitiva": null,
+                    "garantiaComplementaria": false,
+                    "importGarantiaComplementaria": null,
+                    "percentatgeGarantiaComplementaria": null,
+                    "reservaSocial": false,
+                    "frequenciaContractesAdjudicar": null,
+                    "numContractesAdjudicar": null,
+                    "numMaxOperadorsParticipar": null,
+                    "justificacioAcordMarc": null,
+                    "solvenciesTecniques": [
+                        {
+                            "lotId": 1169898,
+                            "criteriSolvencia": {
+                                "id": 1008235,
+                                "text": "Relació subministraments principals efectuats de la mateixa naturalesa en el curs de com a màxim els últims tres anys"
+                            },
+                            "valorMinimExigit": {
+                                "text": "77.00"
+                            },
+                            "mitjaAcreditacio": null,
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "solvenciesEconomiques": [
+                        {
+                            "lotId": 1169898,
+                            "criteriSolvencia": {
+                                "id": 1008218,
+                                "text": "Volum anual de negocis"
+                            },
+                            "valorMinimExigit": {
+                                "text": "165.00"
+                            },
+                            "mitjaAcreditacio": {
+                                "id": 1008226,
+                                "text": "Comptes anuals"
+                            },
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "classificacionsEmpresarials": [],
+                    "minimCandidats": null,
+                    "maximCandidats": null,
+                    "criteriSeleccioNombreCandidats": null,
+                    "terminiContactarPoderAdjudicador": null,
+                    "numPremis": null,
+                    "importPremis": null,
+                    "numParticipantsConsiderats": null,
+                    "nomParticipantsConsiderat": null,
+                    "criterisSeleccioParticipants": null,
+                    "decisioJuratVinculantPoderAdjudicador": null,
+                    "descripcioPagamentsParticipants": null,
+                    "contractesSubseguentsConcursAdjudicarGuanyador": null,
+                    "condicionsParticipacio": {
+                        "contracteNomesExecutaEnMarcDeProgrames": null,
+                        "reservaPrestacioServeiAProfessio": null,
+                        "contracteRestringitACentresEspecials": null,
+                        "criterisRelatiusSituacioPersonalOperadorsEconomicsExecucio": null
+                    },
+                    "teDiversosCriterisAdjudicacio": true,
+                    "criterisAdjudicacio": [
+                        {
+                            "index": 0,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008427,
+                                "text": "Preu"
+                            },
+                            "ponderacio": 48,
+                            "observacions": {
+                                "text": "Proposta econòmica"
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008359,
+                                        "text": "Preu"
+                                    },
+                                    "puntuacio": 48,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta econòmica"
+                                    },
+                                    "identificador": "201901524784629"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 2,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008428,
+                                "text": "Resta de criteris de valoració automàtica"
+                            },
+                            "ponderacio": 5,
+                            "observacions": {
+                                "text": "Embalatge procedent de material reciclat o bosc sostenible."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1600857,
+                                        "text": "Criteris ambientals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta Medi Ambient"
+                                    },
+                                    "identificador": "201901524793344"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 1,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008429,
+                                "text": "Criteris de valoració sotmesos a judici de valor"
+                            },
+                            "ponderacio": 47,
+                            "observacions": {
+                                "text": "Els criteris subjectius s'indiquen detalladament al document Annex de criteris subjectius."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 7,
+                                    "descripcioCriteri": {
+                                        "text": "Elasticitat i resistència al trencament."
+                                    },
+                                    "identificador": "201901524790082"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 7,
+                                    "descripcioCriteri": {
+                                        "text": "confort i adaptabilitat"
+                                    },
+                                    "identificador": "201901524790277"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 7,
+                                    "descripcioCriteri": {
+                                        "text": "sensació tàctil"
+                                    },
+                                    "identificador": "201901524790499"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 4,
+                                    "descripcioCriteri": {
+                                        "text": "lateralitat a l'embolcall interior i al guant."
+                                    },
+                                    "identificador": "201901524790688"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "lliscament dels guants"
+                                    },
+                                    "identificador": "201901524790873"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "mínima sudoració"
+                                    },
+                                    "identificador": "201901524791048"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 3,
+                                    "descripcioCriteri": {
+                                        "text": "visualització clara de les característiques i pictogrames a l'embolcall (conté làtex o no, pols, talla, lot, caducitat, normatives, …)"
+                                    },
+                                    "identificador": "201901524791230"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 2,
+                                    "descripcioCriteri": {
+                                        "text": "fàcil obertura de l'embolcall"
+                                    },
+                                    "identificador": "201901524791408"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Fàrmacs citostàtics"
+                                    },
+                                    "identificador": "201901524791622"
+                                }
+                            ]
+                        }
+                    ],
+                    "codisCpv": null,
+                    "cpvPrincipal": {
+                        "codi": "33141420-0",
+                        "text": "Guants quirúrgics"
+                    },
+                    "cpvsSecundaris": [],
+                    "importMaximContractista": null,
+                    "revisioPreus": {
+                        "id": 1008438,
+                        "text": "No prevista revisió de preus"
+                    },
+                    "preuUnitari": false,
+                    "importAdjudicacioAjustat": null,
+                    "importAdjudicacioAjustatValor": null,
+                    "prescripcionsTecniquesSocials": false,
+                    "prescripcionsTecniquesAmbientals": false,
+                    "estudisDictamens": null,
+                    "clausulaLinguistica": false,
+                    "clausulaEtica": false,
+                    "llistatPrescripcionsTecniquesSocials": [],
+                    "valorTerminiVigenciaOferta": null,
+                    "tipusTerminiVigenciaOferta": null,
+                    "tipusAcordMarc": null,
+                    "procedimentFasesEliminarParticipants": null,
+                    "garantia": null,
+                    "importGarantia": null
+                },
+                {
+                    "ultimaObertura": {
+                        "dataObertura": null,
+                        "lloc": null,
+                        "descripcio": null,
+                        "personesAutoritzades": null,
+                        "dataOberturaText": {
+                            "text": "A partir de la data de l'obertura del sobre anterior"
+                        },
+                        "mostrarDataObertura": false,
+                        "sobre": {
+                            "text": "Sobre C"
+                        }
+                    },
+                    "numeroLot": "5",
+                    "lotId": 1169899,
+                    "descripcio": {
+                        "text": "Guants quirúrgics de poliisoprè, estèrils, sense làtex, sense pols"
+                    },
+                    "pressupostLicitacio": 125300,
+                    "publicacioExpedientId": 300912148,
+                    "titol": "Guants quirúrgics de poliisoprè, estèrils, sense l",
+                    "expedientIdReferencia": null,
+                    "codiExpedientReferencia": null,
+                    "numeroLotExpedientReferencia": null,
+                    "denominacioExpedientReferencia": null,
+                    "nomOrganContractacioReferencia": null,
+                    "iva": 21,
+                    "pressupostBaseLicitacioAmbIva": 151613,
+                    "varisTipusIva": false,
+                    "valorEstimat": 238070,
+                    "importCanonExplotacio": null,
+                    "periodicitatCanonExplotacio": null,
+                    "canonExplotacio": null,
+                    "calendariEstimatPerPublicacioAnuncisUlterior": null,
+                    "llocExecucio": {
+                        "codiNuts": "ES51",
+                        "text": "Catalunya"
+                    },
+                    "duradaTermini": {
+                        "esDurada": null,
+                        "anys": 2,
+                        "mesos": 0,
+                        "dies": 0,
+                        "iniciTermini": null,
+                        "fiTermini": null,
+                        "observacions": null
+                    },
+                    "condicionsExecucio": [
+                        {
+                            "tipusCondicioExecucio": {
+                                "id": 1008192,
+                                "text": "Altres condicions d'execució"
+                            },
+                            "subtipusCondicioExecucio": null,
+                            "descripcio": {
+                                "text": "Les que consten en el Plec de Clàusules Administratives Particulars i en el Plec de Prescripcions Tècniques, així com les condicions especials d'execució relatives a criteris socials i ambientals que estan regulades a l'apartat DD del present document."
+                            }
+                        }
+                    ],
+                    "oberturaSobres": [
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre B"
+                            }
+                        },
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre C"
+                            }
+                        }
+                    ],
+                    "prorroguesPrevistes": true,
+                    "informacioProrrogaComplementaria": {
+                        "text": "La pròrroga serà acordada per l'òrgan de contractació i és obligatòria pel contractista, sempre que el preavís es produeix amb una antelació de 2 mesos a la finalització de la durada inicial del contracte. No obstant no és exigible aquest preavís en el cas de contractes la durada dels quals sigui inferior a 2 mesos. La pròrroga del contracte haurà de ser expressa"
+                    },
+                    "modificacioPrevista": true,
+                    "informacioModificacioComplementaria": {
+                        "text": "Modificació contemplada als plecs, en compliment dels art. 204 i 205 de la LCPS.\nAugment del 10% previst a l'article 301, 2 LCSP"
+                    },
+                    "acceptaVariants": false,
+                    "elementsVariants": null,
+                    "garantiaProvisional": false,
+                    "importGarantiaProvisional": null,
+                    "percentatgeGarantiaProvisional": null,
+                    "garantiaDefinitiva": false,
+                    "importGarantiaDefinitiva": null,
+                    "percentatgeGarantiaDefinitiva": null,
+                    "garantiaComplementaria": false,
+                    "importGarantiaComplementaria": null,
+                    "percentatgeGarantiaComplementaria": null,
+                    "reservaSocial": false,
+                    "frequenciaContractesAdjudicar": null,
+                    "numContractesAdjudicar": null,
+                    "numMaxOperadorsParticipar": null,
+                    "justificacioAcordMarc": null,
+                    "solvenciesTecniques": [
+                        {
+                            "lotId": 1169899,
+                            "criteriSolvencia": {
+                                "id": 1008235,
+                                "text": "Relació subministraments principals efectuats de la mateixa naturalesa en el curs de com a màxim els últims tres anys"
+                            },
+                            "valorMinimExigit": {
+                                "text": "43855.00"
+                            },
+                            "mitjaAcreditacio": null,
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "solvenciesEconomiques": [
+                        {
+                            "lotId": 1169899,
+                            "criteriSolvencia": {
+                                "id": 1008218,
+                                "text": "Volum anual de negocis"
+                            },
+                            "valorMinimExigit": {
+                                "text": "93975.00"
+                            },
+                            "mitjaAcreditacio": {
+                                "id": 1008226,
+                                "text": "Comptes anuals"
+                            },
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "classificacionsEmpresarials": [],
+                    "minimCandidats": null,
+                    "maximCandidats": null,
+                    "criteriSeleccioNombreCandidats": null,
+                    "terminiContactarPoderAdjudicador": null,
+                    "numPremis": null,
+                    "importPremis": null,
+                    "numParticipantsConsiderats": null,
+                    "nomParticipantsConsiderat": null,
+                    "criterisSeleccioParticipants": null,
+                    "decisioJuratVinculantPoderAdjudicador": null,
+                    "descripcioPagamentsParticipants": null,
+                    "contractesSubseguentsConcursAdjudicarGuanyador": null,
+                    "condicionsParticipacio": {
+                        "contracteNomesExecutaEnMarcDeProgrames": null,
+                        "reservaPrestacioServeiAProfessio": null,
+                        "contracteRestringitACentresEspecials": null,
+                        "criterisRelatiusSituacioPersonalOperadorsEconomicsExecucio": null
+                    },
+                    "teDiversosCriterisAdjudicacio": true,
+                    "criterisAdjudicacio": [
+                        {
+                            "index": 0,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008427,
+                                "text": "Preu"
+                            },
+                            "ponderacio": 46,
+                            "observacions": {
+                                "text": "Proposta econòmica"
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008359,
+                                        "text": "Preu"
+                                    },
+                                    "puntuacio": 46,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta econòmica"
+                                    },
+                                    "identificador": "201901524815015"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 2,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008428,
+                                "text": "Resta de criteris de valoració automàtica"
+                            },
+                            "ponderacio": 5,
+                            "observacions": {
+                                "text": "Embalatge procedent de material reciclat o bosc sostenible."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1600857,
+                                        "text": "Criteris ambientals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta Medi Ambient"
+                                    },
+                                    "identificador": "201901524824544"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 1,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008429,
+                                "text": "Criteris de valoració sotmesos a judici de valor"
+                            },
+                            "ponderacio": 49,
+                            "observacions": {
+                                "text": "Els criteris subjectius s'indiquen detalladament al document Annex de criteris subjectius."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Elasticitat i resistència al trencament"
+                                    },
+                                    "identificador": "201901524821151"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 3,
+                                    "descripcioCriteri": {
+                                        "text": "Lateralitat a l'embolcall interior i al guant"
+                                    },
+                                    "identificador": "201901524821348"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 7,
+                                    "descripcioCriteri": {
+                                        "text": "Sensació tàctil"
+                                    },
+                                    "identificador": "201901524821570"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "Calçat del guant"
+                                    },
+                                    "identificador": "201901524821758"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "Lliscament en la tècnica de doble guant"
+                                    },
+                                    "identificador": "201901524821944"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "Confort i adaptabilitat "
+                                    },
+                                    "identificador": "201901524822115"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "Mínima sudoració"
+                                    },
+                                    "identificador": "201901524822289"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 3,
+                                    "descripcioCriteri": {
+                                        "text": "Visualització clara de les característiques i pictogrames a l'embolcall  (no conté làtex, sense pols, talla, lot, caducitat,…?"
+                                    },
+                                    "identificador": "201901524822468"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 2,
+                                    "descripcioCriteri": {
+                                        "text": "Fàcil obertura de l'embolcall"
+                                    },
+                                    "identificador": "201901524822645"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Fàrmacs citostàtics: A més dels fàrmacs obligatoris a testar segons la norma ASTM D 6978/05 , presenta test contra més fàrmacs citostàtics, en concret el que garanteix més protecció davant als indicats."
+                                    },
+                                    "identificador": "201901524822859"
+                                }
+                            ]
+                        }
+                    ],
+                    "codisCpv": null,
+                    "cpvPrincipal": {
+                        "codi": "33141420-0",
+                        "text": "Guants quirúrgics"
+                    },
+                    "cpvsSecundaris": [],
+                    "importMaximContractista": null,
+                    "revisioPreus": {
+                        "id": 1008438,
+                        "text": "No prevista revisió de preus"
+                    },
+                    "preuUnitari": false,
+                    "importAdjudicacioAjustat": null,
+                    "importAdjudicacioAjustatValor": null,
+                    "prescripcionsTecniquesSocials": false,
+                    "prescripcionsTecniquesAmbientals": false,
+                    "estudisDictamens": null,
+                    "clausulaLinguistica": false,
+                    "clausulaEtica": false,
+                    "llistatPrescripcionsTecniquesSocials": [],
+                    "valorTerminiVigenciaOferta": null,
+                    "tipusTerminiVigenciaOferta": null,
+                    "tipusAcordMarc": null,
+                    "procedimentFasesEliminarParticipants": null,
+                    "garantia": null,
+                    "importGarantia": null
+                },
+                {
+                    "ultimaObertura": {
+                        "dataObertura": null,
+                        "lloc": null,
+                        "descripcio": null,
+                        "personesAutoritzades": null,
+                        "dataOberturaText": {
+                            "text": "A partir de la data de l'obertura del sobre anterior"
+                        },
+                        "mostrarDataObertura": false,
+                        "sobre": {
+                            "text": "Sobre C"
+                        }
+                    },
+                    "numeroLot": "6",
+                    "lotId": 1169900,
+                    "descripcio": {
+                        "text": "Guant cotó blanc."
+                    },
+                    "pressupostLicitacio": 560,
+                    "publicacioExpedientId": 300912148,
+                    "titol": "Guant cotó blanc.",
+                    "expedientIdReferencia": null,
+                    "codiExpedientReferencia": null,
+                    "numeroLotExpedientReferencia": null,
+                    "denominacioExpedientReferencia": null,
+                    "nomOrganContractacioReferencia": null,
+                    "iva": 21,
+                    "pressupostBaseLicitacioAmbIva": 677.6,
+                    "varisTipusIva": false,
+                    "valorEstimat": 1064,
+                    "importCanonExplotacio": null,
+                    "periodicitatCanonExplotacio": null,
+                    "canonExplotacio": null,
+                    "calendariEstimatPerPublicacioAnuncisUlterior": null,
+                    "llocExecucio": {
+                        "codiNuts": "ES51",
+                        "text": "Catalunya"
+                    },
+                    "duradaTermini": {
+                        "esDurada": null,
+                        "anys": 2,
+                        "mesos": 0,
+                        "dies": 0,
+                        "iniciTermini": null,
+                        "fiTermini": null,
+                        "observacions": null
+                    },
+                    "condicionsExecucio": [
+                        {
+                            "tipusCondicioExecucio": {
+                                "id": 1008192,
+                                "text": "Altres condicions d'execució"
+                            },
+                            "subtipusCondicioExecucio": null,
+                            "descripcio": {
+                                "text": "Les que consten en el Plec de Clàusules Administratives Particulars i en el Plec de Prescripcions Tècniques, així com les condicions especials d'execució relatives a criteris socials i ambientals que estan regulades a l'apartat DD del present document."
+                            }
+                        }
+                    ],
+                    "oberturaSobres": [
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre B"
+                            }
+                        },
+                        {
+                            "dataObertura": null,
+                            "lloc": null,
+                            "descripcio": null,
+                            "personesAutoritzades": null,
+                            "dataOberturaText": {
+                                "text": "A partir de la data de l'obertura del sobre anterior"
+                            },
+                            "mostrarDataObertura": false,
+                            "sobre": {
+                                "text": "Sobre C"
+                            }
+                        }
+                    ],
+                    "prorroguesPrevistes": true,
+                    "informacioProrrogaComplementaria": {
+                        "text": "La pròrroga serà acordada per l'òrgan de contractació i és obligatòria pel contractista, sempre que el preavís es produeix amb una antelació de 2 mesos a la finalització de la durada inicial del contracte. No obstant no és exigible aquest preavís en el cas de contractes la durada dels quals sigui inferior a 2 mesos. La pròrroga del contracte haurà de ser expressa"
+                    },
+                    "modificacioPrevista": true,
+                    "informacioModificacioComplementaria": {
+                        "text": "Modificació contemplada als plecs, en compliment dels art. 204 i 205 de la LCPS.\nAugment del 10% previst a l'article 301, 2 LCSP"
+                    },
+                    "acceptaVariants": false,
+                    "elementsVariants": null,
+                    "garantiaProvisional": false,
+                    "importGarantiaProvisional": null,
+                    "percentatgeGarantiaProvisional": null,
+                    "garantiaDefinitiva": false,
+                    "importGarantiaDefinitiva": null,
+                    "percentatgeGarantiaDefinitiva": null,
+                    "garantiaComplementaria": false,
+                    "importGarantiaComplementaria": null,
+                    "percentatgeGarantiaComplementaria": null,
+                    "reservaSocial": false,
+                    "frequenciaContractesAdjudicar": null,
+                    "numContractesAdjudicar": null,
+                    "numMaxOperadorsParticipar": null,
+                    "justificacioAcordMarc": null,
+                    "solvenciesTecniques": [
+                        {
+                            "lotId": 1169900,
+                            "criteriSolvencia": {
+                                "id": 1008235,
+                                "text": "Relació subministraments principals efectuats de la mateixa naturalesa en el curs de com a màxim els últims tres anys"
+                            },
+                            "valorMinimExigit": {
+                                "text": "196.00"
+                            },
+                            "mitjaAcreditacio": null,
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "solvenciesEconomiques": [
+                        {
+                            "lotId": 1169900,
+                            "criteriSolvencia": {
+                                "id": 1008218,
+                                "text": "Volum anual de negocis"
+                            },
+                            "valorMinimExigit": {
+                                "text": "420.00"
+                            },
+                            "mitjaAcreditacio": {
+                                "id": 1008226,
+                                "text": "Comptes anuals"
+                            },
+                            "ponderacio": null,
+                            "descripcioCriteriSolvencia": null,
+                            "descripcioMitjaAcreditacio": null
+                        }
+                    ],
+                    "classificacionsEmpresarials": [],
+                    "minimCandidats": null,
+                    "maximCandidats": null,
+                    "criteriSeleccioNombreCandidats": null,
+                    "terminiContactarPoderAdjudicador": null,
+                    "numPremis": null,
+                    "importPremis": null,
+                    "numParticipantsConsiderats": null,
+                    "nomParticipantsConsiderat": null,
+                    "criterisSeleccioParticipants": null,
+                    "decisioJuratVinculantPoderAdjudicador": null,
+                    "descripcioPagamentsParticipants": null,
+                    "contractesSubseguentsConcursAdjudicarGuanyador": null,
+                    "condicionsParticipacio": {
+                        "contracteNomesExecutaEnMarcDeProgrames": null,
+                        "reservaPrestacioServeiAProfessio": null,
+                        "contracteRestringitACentresEspecials": null,
+                        "criterisRelatiusSituacioPersonalOperadorsEconomicsExecucio": null
+                    },
+                    "teDiversosCriterisAdjudicacio": true,
+                    "criterisAdjudicacio": [
+                        {
+                            "index": 0,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008427,
+                                "text": "Preu"
+                            },
+                            "ponderacio": 80,
+                            "observacions": {
+                                "text": "Proposta econòmica"
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008359,
+                                        "text": "Preu"
+                                    },
+                                    "puntuacio": 80,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta econòmica"
+                                    },
+                                    "identificador": "201901524844643"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 1,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008428,
+                                "text": "Resta de criteris de valoració automàtica"
+                            },
+                            "ponderacio": 5,
+                            "observacions": {
+                                "text": "Embalatge procedent de material reciclat o bosc sostenible."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1600857,
+                                        "text": "Criteris ambientals"
+                                    },
+                                    "puntuacio": 5,
+                                    "descripcioCriteri": {
+                                        "text": "Proposta Medi Ambient"
+                                    },
+                                    "identificador": "201901524846485"
+                                }
+                            ]
+                        },
+                        {
+                            "index": 2,
+                            "tipusCriteri": null,
+                            "descripcioCriteri": null,
+                            "tipusAvaluacio": null,
+                            "criteri": {
+                                "id": 1008429,
+                                "text": "Criteris de valoració sotmesos a judici de valor"
+                            },
+                            "ponderacio": 15,
+                            "observacions": {
+                                "text": "Els criteris subjectius s'indiquen detalladament al document Annex de criteris subjectius."
+                            },
+                            "desglossament": [
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "Resistència al trencament"
+                                    },
+                                    "identificador": "201901524848909"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 6,
+                                    "descripcioCriteri": {
+                                        "text": "confort i comoditat"
+                                    },
+                                    "identificador": "201901524849116"
+                                },
+                                {
+                                    "tipusCriteri": {
+                                        "id": 1008363,
+                                        "text": "Característiques estètiques i funcionals"
+                                    },
+                                    "puntuacio": 3,
+                                    "descripcioCriteri": {
+                                        "text": "característiques i pictogrames a l'envàs ( talla, lot, caducitat, normatives"
+                                    },
+                                    "identificador": "201901524849334"
+                                }
+                            ]
+                        }
+                    ],
+                    "codisCpv": null,
+                    "cpvPrincipal": {
+                        "codi": "33141420-0",
+                        "text": "Guants quirúrgics"
+                    },
+                    "cpvsSecundaris": [],
+                    "importMaximContractista": null,
+                    "revisioPreus": {
+                        "id": 1008438,
+                        "text": "No prevista revisió de preus"
+                    },
+                    "preuUnitari": false,
+                    "importAdjudicacioAjustat": null,
+                    "importAdjudicacioAjustatValor": null,
+                    "prescripcionsTecniquesSocials": false,
+                    "prescripcionsTecniquesAmbientals": false,
+                    "estudisDictamens": null,
+                    "clausulaLinguistica": false,
+                    "clausulaEtica": false,
+                    "llistatPrescripcionsTecniquesSocials": [],
+                    "valorTerminiVigenciaOferta": null,
+                    "tipusTerminiVigenciaOferta": null,
+                    "tipusAcordMarc": null,
+                    "procedimentFasesEliminarParticipants": null,
+                    "garantia": null,
+                    "importGarantia": null
+                }
+            ],
+            "dadesExpedient": {
+                "idiomaPerDefecte": {
+                    "id": 1000031,
+                    "text": "Català"
+                },
+                "expedientId": "634eaeed-d90f-4eb4-afd2-0b60b9703c3d",
+                "dataFiPublicacioPerfil": null,
+                "dataFiGestio": null,
+                "lleiAssociada": "Llei 2017/2019",
+                "noAdmetrePreguntes": null,
+                "tenderingSpaceId": null,
+                "esPublicacioAntiga": false,
+                "tipusOfertaElectronica": null,
+                "dataVisiblePortalAccesExclusiu": null,
+                "esReduit": false
+            },
+            "publicacionsOficials": [
+                {
+                    "tipus": {
+                        "id": 35002,
+                        "text": "DOUE"
+                    },
+                    "url": "https://ted.europa.eu/en/notice/-/detail/725056-2026",
+                    "dataPublicacio": "2026-10-19T22:00:00.000Z",
+                    "dataTramesaTED": "2026-10-19T00:00:00.000Z",
+                    "procedureId": "52a10ab0-3978-4e2e-8fcd-2b9f16d2a777",
+                    "noticeId": "a0e1a77f-502a-40a3-8f56-df2f501b1d05"
+                }
+            ],
+            "tipusEsmena": null,
+            "motiuEsmena": null
+        },
+        "pathPdf": "SEZxrsDRP_WYuIHe0nb0GxdED68uej7Lnwwqzb0VR2EzCQeyHIm78LgBCnfLTOzb5TxbMgqvVB1DTVDmI2ONZLPPH2GUVD1nRJMESJ0LmtCEaiP6sPwsnzNapckooKCCQLgSdQX05sTECKeMmqynYos0NWByyvNhrn6sBC2q4SwSPaoJtrRjKhCOM3Ql2ygIs6ycdq55eYt8wKgf67hpa6gcgVvzZijs144WS_aY5R3CBxmCV1x9s7pZL0Aby8_sszNOkHw8HSQD19U01etASPn_B7XmT9gtKsZs-0kNAbIK_ZxkddFq4laVIU9fibqKRhdLjXNUCaFX1d0yXnjDCg==",
+        "pathCertificacio": "OJKxYZr5vkWvfIDdOgbu6OZESibXXK_no18IGEFqtEUwIb0Al87erb2jIp8OgSz5IWI69B0enHuxmIxH1-ciRsWe-3ngdXXYOKgm5XXN8LhOchAd7og2tIRmsaaPBpY2WY92eEAodP9IjxGx_imikicavk9AmFtLhytvGgSQGUMFbYLS7JuRoUFDko_pyo0Lj9dlAnnk3DXdOMIeOEJwYwHXtT1rSVpceBYS5YvhIAzNVWUN1sXBZY_6aSKOgiND22ggHJTB5LF_eyaezUTQqx2tzfA9yEjDij5eTu6MVSuk9nZNbLI_0XrG94Jh08bP04EFtN5QGS9tAqU2-_WtIg==",
+        "dadesExpedientCpp": null,
+        "pathJson": "TGqLIvG5oJaWohaF7_7s-uOKLYrUQGPweGwc-iTzMwOV_QNpDS9la86i-At4AbRbQpXTNAgI6u3Nb07eHyVRZjwQhBEg9zrkHYpDgrvGdARSxOxZPpFgbUSHwDco5u8RxupFjiP4sF8gLkXGgBFn-ciJl0y7nFjVRh9y_688Fl5QpLXWlehrcLoBYq3DKWuUPb7R_UwAWzr4SFwBZ00aVA8r2fvANa-p55rDesu85sq2MyLBIywpngHKxe7KMRO9cNfUQBFJ8VrbfeUUft0bp9oqIRie7lwS0zAkJlkkTDDsGWiz1zgYP5jbuIU-rBvbyQbnYbz-jqpdKHhlFuDA3A=="
+    }
+}

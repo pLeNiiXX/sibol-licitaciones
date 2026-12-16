@@ -1,0 +1,97 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/DUST MASKS_ENG/802 P2DV_SBL_eng.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+    CUP DUST MASK
+    Modelo: 802 P2DV
+    Cod.: WSB14012802V
+The 802 P2DV mask is a protective device against toxic solid dusts and solid or
+liquid aerosols (water based or oleic). It has a perfect fit and a one-piece tie to
+improve the fit and comfort of the user.
+It contains an exhalation valve that provides greater comfort.
+“D”: Mask resistant to obstruction over time (Dolomite dust test) that improves
+the comfort of use.
+Suitable for the chemical industry, mining, mechanical industry, steel and
+foundry works, glass works and welding works.
+
+
+TECHNICAL INFORMATION
+Respiratory resistance
+
+                                                                         Maximum resistance allowed (mbar)
+                                                                    Inhalation                                                     Exhalation
+      Classification
+                                             30 l/min                                      95 l/min                                160 l/min
+                               Max Standard               Measure            Max Standard              Measure           Max Standard           Measure
+          FFP2                       0,7                   < 0,7                   2,4                   < 2,4               3,0                 < 3,0
+
+
+Penetration of the filtering material
+
+                                               Maximum initial penetration of test aerosols
+ Classification    Test with NaCl 95 l / min (%) of the test aerosols            Test with paraffin oil 95 l / min (%)
+                        Max Standard                 Measure               Max Standard                     Measure
+      FFP2                    6                         <6                        6                              <6
+
+
+Total inward leak
+For FFP2: < 11%
+
+Limitations of Use
+Do not use in environments with oxygen concentrations below 19.5%.
+It can be used for a work shift (8 hours maximum).
+
+
+
+
+www.spasciani.com                                                                                                                                         1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    CUP DUST MASK
+    Modelo: 802 P2DV
+    Cod.: WSB14012802V
+
+
+Classification
+Mask in accordance with the provisions of Regulation (EU) 2016/425.
+Protection class mask FFP2 NR (not reusable) in accordance with EN 149: 2001 + A1: 2009
+
+Marking
+
+
+
+
+Material
+Body: Special filter material
+Harness: rubber
+Nasal piece
+
+Storage
+Store at a temperature between +2ºC and + 55ºC with a maximum relative humidity of 75%.
+
+Dimensions / Packaging
+Each mask is supplied in a box of 10 units.
+
+EXPIRATION
+The mask properly preserved in its original packaging has an expiration date of five years from the date of production. This date is
+indicated on the packaging.
+
+
+
+
+For more information please check the notes along with the products or the ones published on the website www.spasciani.com
+
+NOTE: SPASCIANI SpA does not take any responsability for any possible and unintentional mistake and reserve the faculty of modify materials and technical characteristics
+of its products at any time and without any notice.
+
+www.spasciani.com                                                                                                                                                  2/2

@@ -1,0 +1,100 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/GAFAS LASER/KB_LOW_205415 (1).pdf
+# Tipo: ficha
+
+=== página 1 ===
+EU-Konformitätserklärung
+                                                                               EC Declaration of Conformity
+                                                                               Déclaration de conformité UE
+                                                                            Declaración de conformidad de la UE
+                                                                              Dichiarazione di conformità UE
+                                                                                EU-conformiteitsverklaring
+Typ:       Laserschutzbrille für Nd:YAG, Er:YAG, Ho:YAG, Diode, CO2                Filtertyp:         Glas      Fassungstyp:          KBlow Korbbrille aus Polyamid
+Type :     Laser Safety Spectacles for Nd:YAG, Er:YAG, Ho:YAG, Diode, CO2          Filter type:       Glass     Frame type:           KBlow goggles made of polyamide
+Type :     Lunettes de protection laser à Nd:YAG, Er:YAG, Ho:YAG, diode, CO2       Type de filtre:    Verre     Type de monture:      Lunettes à coques KBlow en polyamide
+Tipo :     Gafas protectoras de láser para Nd:YAG, Er:YAG, Ho:YAG, diodo, CO2      Tipo de filtro:    Vidrio    Tipo de montura:      Tipo careta de polyamid KBlow
+Tipo:      Occhiali di protezione per laser a Nd:YAG, Er:YAG, Ho:YAG, diodo, CO2   Tipo di filtro:    Vetro     Tipo di montatura:    Protettore oculare KBlow di polyamid
+Type:      Laser veiligheidsbril voor Nd:YAG, Er:YAG, Ho:YAG, diode, CO2           Type filter:       Glas      Type montuur:         KBlow korfbril van polyamid
+Materialnummer:                                                    Filterfarbe:            Hellgrün                   Lichttransmissionsgrad TD65:
+Material number:                                                   Filter colour:          Bright Green               Light transmittance TD65:
+Numéro de matériel:                                                Couleur du filtre:      Vert Clair                 Transmission de la lumière TD65:
+Número de material:
+Numero di
+                          205415-0000.002                          Color del filtro:       Luz Verde                  Transmitancia de luz TD65:              70%
+                                                                   Colore del filtro:      Luce Verde                 Trasmissione della luce TD65:
+materiale:
+Materiaalnummer:                                                   Filterkleur:            Light Green                Lichtdoorlatendheid TD65:
+
+
+
+
+Gekennzeichnet und geprüft nach Norm:
+                                                                                                                     900-940         DIR LB5 + M LB5Y
+Marked and tested as per standard:
+                                                                                                                   > 940-1000        D LB5 + IR LB6 + M LB6Y
+Marqué et testé selon la norme:                                      DIN EN 207:2009
+                                                                                                                   > 1000-1400 D LB5 + IR LB8 + M LB7Y
+Marcado y probado según la norma:                                    DIN EN 207:2009 + AC:2011
+                                                                                                                   > 1400-3000 D LB3 + I LB4
+Contrassegnato e testato secondo la norma:                                                                           9000-11500 D LB3 + I LB4                   OB
+Gemarkeerd en getest volgens de norm:
+Notifizierte Stelle                                         hat die EU-Baumusterprüfung (Modul B) durchgeführt.                    Zertifikat Nr.
+Notified body                                               has carried out the EU type examination (module B).                    Certificate no.
+                           ECS GmbH,
+Organisme notifié                                           a effectué l'examen de type UE (module B).                             Certificat no.         C1587.2OB
+                           Hüttfeldstraße 50,
+Cuerpo notificado                                           ha realizado el examen de tipo UE (módulo B).                          Certificado no.        C1487.2OB
+                           D-73430 Aalen, NB 1883
+Corpo notificato                                            ha effettuato l'esame di omologazione UE (modulo B).                   Contrasegno no.
+Aangemelde instantie                                        heeft het EU-typeonderzoek uitgevoerd (module B).                      Certificaat nr.
+Hinweise für den Gebrauch:
+• Überprüfen Sie die Schutzbrille vor jedem Gebrauch auf Beschädigungen. Zerkratzte oder beschädigte Sichtscheiben müssen ausgetauscht werden.
+• Die Erkennbarkeit vorhandener Warnlichter und Warnzeichen kann durch die Filterfarbe vermindert sein. Verstärken Sie gegebenenfalls die Arbeitsplatzbeleuchtung.
+• Verwenden Sie zum Transport der Brille das mitgelieferte Etui bzw. den mitgelieferten Beutel.
+Notes for use:
+• Always check your laser safety eyewear for damage before use. Scratched or damaged lenses must be exchanged.
+• The identification of existing warning lights and warning signs may be impaired by the filter colour. If need be, increase the brightness of your workplace.
+• Use the case or pouch provided to transport the laser safety eyewear.
+Consignes d’emploi:
+• Vérifiez avant tout usage que les lunettes de protection ne sont pas détériorées. Des oculaires rayés ou endommagés doivent être remplacés.
+• La perceptibilité des feux de signalisation et des signaux d’avertissement en présence peut être réduite par la couleur des filtres.
+   Amplifiez l’éclairage de votre poste de travail, le cas échéant.
+• Utilisez l’étui ou la sacoche joints à la livraison des lunettes pour les transporter.
+Notas para el uso:
+• Antes de cada uso, verifique las gafas protectoras en cuanto a daños. Los cristales rayados o daños deberán reemplazarse.
+• El reconocimiento de las luces y señales de advertencia existentes puede estar reducido debido al color del filtro.
+   De ser necesario, refuerce la iluminación del lugar de trabajo.
+• Para el transporte de las gafas, utilice la bolsa o el estuche adjunto.
+Istruzioni per l’uso:
+• Prima dell’uso controllare che gli occhiali non siano danneggiati. Filtri danneggiati o rigati devono essere sostituiti.
+• Il riconoscimento di luci di segnalazione e di segnali di avvertimento può essere ridotto dal colore dei filtri.
+   Eventualmente rinforzare l’illuminazione dell’ambiente di lavoro.
+• Per il trasporto degli occhiali usare l’astuccio o il sacchetto allegati alla fornitura.
+Aannwijzingen voor het gebruik:
+• Controleer de laser veiligheidsbril voor ieder gebruik op beschadigingen.Bekraste of beschadigde lenzen dienen te worden vernieuwd.
+• De herkenbaarheid van waarschuwingslichten en waarschuwingstekens kan door de kleur van het filter zijn verminderd.
+   Gebruik zo nodig meer verlichting op de werkplek.
+• Voor het vervoeren van de bril verdient het aanbeveling het meegeleverde etui resp. de tas te gebruiken.
+Das Produkt entspricht den einschlägigen Harmonisierungsvorschriften nach PSA-Verordnung (EU) 2016/425 und Richtlinie 2001/95/EG .
+Die alleinige Verantwortung für die Ausstellung dieser Erklärung trägt der Hersteller.
+The product is in conformity with the relevant Union harmonisation legislation as per PPE regulation (EU) 2016/425 and directive 2001/95/EC.
+This declaration is issued under sole responsibility of the manufacturer.
+Ce produit est conforme à la législation d'harmonisation de l’Union conformément au règlement EPI (UE) 2016/425 at à la directive 2001/95/CE.
+La présente declaration de conformité est établie sous la seule responsabilité du fabricant.
+Este producto es conforme con la legislación de armonización de la Union según el reglamento de EPI (UE) 2016/425 y la directive 2001/95/CE.
+La presente declaración se expide bajo la exclusive responsibilidad del fabricante.
+Questo prodotto è conforme alla pertinente normativa di armonizzazione dell'Unione secondo il regolamento PPE (UE) 2017/425 e la direttiva 2001/95/CE.
+La presente dichiarazione è rilasciata sotto l’esclusiva responsabilità del fabricante.
+Dit product is conform met de desbetreffende harmonisatiewetgeving van de Unie volgens PPE verordening (EU) 2016/425 en richtlijen 2001/95/EG.
+Deze verklaring wordt op eigen verantwoording van de fabrikant verstrekt.
+Hersteller:                                                                                                           Seriennummer:
+                    Offenhaeuser+Berger GmbH, Meeboldstrasse 30, D-89522 Heidenheim
+Manufacturer:  +49 (0) 7321 480615, Fax +49 (0) 7321 480615                                                          Serial number:
+                    INet www.offenhaeuser-berger.de, eMail info@offenhaeuser-berger.de
+Fabricant:                                                                                                            Numéro de série:
+Fabricante:                                                                                                           Número de serie:
+Fabbricante:       Heidenheim, 2018-10-24                                                                 CQO         Numero di serie:
+Fabrikant:                                                                                                            Serienummer:
+2054150000002-db.docx
+
+=== página 2 ===
+

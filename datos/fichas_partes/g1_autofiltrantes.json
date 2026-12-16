@@ -1,0 +1,2135 @@
+{
+ "WSB14011004": {
+  "descripcion_tarifa": "440 P1D FFP1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "440_P1D_SBL_esp_FOAM",
+   "440_P1D_SBL_esp",
+   "440_P1D_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP1 NR (no reutilizable)",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "sin válvula",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,6 mbar (30 l/min) y < 2,1 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 20 %",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 25%",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "440_P1D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011013": {
+  "descripcion_tarifa": "440 P1DV FFP1 CON VALVULA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "440_P1DV_SBL_esp_FOAM",
+   "440_P1DV_SBL_esp",
+   "440_P1DV_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP1 NR (no reutilizable)",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,6 mbar (30 l/min) y < 2,1 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 20 %",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 25%",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "440_P1DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011019": {
+  "descripcion_tarifa": "550 P2D FFP2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "550_P2D_SBL_esp_FOAM",
+   "550_P2D_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP2 NR (no reutilizable)",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "sin válvula",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,7 mbar (30 l/min) y < 2,4 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 6 %",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 11%",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "550_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011018": {
+  "descripcion_tarifa": "550 P2DV FFP2 CON VALVULA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "550_P2DV_SBL_esp_FOAM",
+   "550_P2DV_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP2 NR (no reutilizable)",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,7 mbar (30 l/min) y < 2,4 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 6 %",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 11%",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "550_P2DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011017": {
+  "descripcion_tarifa": "330 P2DVC FFP2 CON VALVULA Y CARBON. NUEVA VERSION",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "330_P2DVC_SBL_esp_NEW_FOAM",
+   "330_P2DVC_SBL_eng_NEW",
+   "330_P2DVC_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP2 NR (no reutilizable)",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Capa de carbón activado (más de un 35 % más en g/m² en la versión actualizada)",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "16 gr. aprox.",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,7 mbar (30 l/min) y < 2,4 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 6 %",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 11%",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Contra humos generales de soldadura y ozono por debajo del TLV; elimina olores y sustancias orgánicas por debajo del TLV",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "330_P2DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": "Ficha usada: versión NEW (FOAM), coincide con «NUEVA VERSION» de la tarifa (más de un 35 % más de carbón activado). La ficha 330_P2DVC_SBL_eng es la versión antigua."
+ },
+ "WSB14011022": {
+  "descripcion_tarifa": "990P3D FFP3",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "990_P3D_SBL_esp_FOAM",
+   "990_P3D_SBL_esp_LATEX_FREE",
+   "990_P3D_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP3 NR (no reutilizable)",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "sin válvula",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia medida: inhalación 0,42-0,50 mbar (30 l/min), 1,37-1,58 mbar (95 l/min); exhalación 2,32-2,58 mbar (160 l/min)",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración medida: NaCl 0,36-0,73 %, aceite de parafina 0,36-0,86 % (máx. 1 %)",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 5%",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "990_P3D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": "Hay dos fichas en español con el mismo código: FOAM (atalaje de goma natural, clip nasal con foam; usada) y LATEX FREE (atalaje «Goma natural (Latex Free)», contradictorio en sí mismo). Confirmar qué versión se suministra si el pliego pide sin látex."
+ },
+ "WSB14011021": {
+  "descripcion_tarifa": "990 P3DV FFP3 CON VALVULA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "990_P3DV_SBL_esp_FOAM",
+   "990_P3DV_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP3 NR (no reutilizable)",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 1,0 mbar (30 l/min) y < 3,0 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 1 %",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 5%",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "990_P3DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011020": {
+  "descripcion_tarifa": "330 P3DVC FFP3 CON VALVULA Y CARBON. NUEVA VERSION",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "330_P3DVC_SBL_esp_NEW_FOAM",
+   "330_P3DVC_SBL_esp_NEW_1",
+   "330_P3DVC_SBL_eng_NEW",
+   "330_P3DVC_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP3 NR (no reutilizable)",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Capa de carbón activado (más de un 35 % más en g/m² en la versión actualizada)",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [
+   {
+    "v": "16 gr.",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 1,0 mbar (30 l/min) y < 3,0 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 1 %",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 5%",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Contra humos generales de soldadura y ozono por debajo del TLV; elimina olores y sustancias orgánicas por debajo del TLV",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "330_P3DVC_SBL_esp_NEW_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": "Ficha usada: versión NEW (FOAM), coincide con «NUEVA VERSION» de la tarifa; 330_P3DVC_SBL_esp_NEW_1 (sin foam) da los mismos datos. 330_P3DVC_SBL_eng es la versión antigua."
+ },
+ "WSB14011006P20": {
+  "descripcion_tarifa": "110 P1D FFP1",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "110_P1D_SBL_esp",
+   "110_P1D_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP1 NR (no reutilizable)",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "sin válvula",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "110_P1D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,6 mbar (30 l/min) y < 2,1 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "110_P1D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 20 %",
+    "f": "110_P1D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 25%",
+    "f": "110_P1D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "110_P1D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "110_P1D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "110_P1D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase: Caja de 50 unidades",
+    "f": "110_P1D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": "La ficha es del código WSB14011006 (sin sufijo P20) y dice caja de 50 unidades; la tarifa es WSB14011006P20 (probable envase de 20). Mismo modelo, datos técnicos válidos; confirmar envase."
+ },
+ "WSB14011008P20": {
+  "descripcion_tarifa": "110 P1DV FFP1 CON VALVULA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "110_P1DV_SBL_esp",
+   "110_P1DV_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP1 NR (no reutilizable)",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "110_P1DV_SBL_esp",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "110_P1DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,6 mbar (30 l/min) y < 2,1 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "110_P1DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 20 %",
+    "f": "110_P1DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 25%",
+    "f": "110_P1DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "110_P1DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "110_P1DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "110_P1DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase: Caja de 35 unidades",
+    "f": "110_P1DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": "La ficha es del código WSB14011008 (sin sufijo P20) y dice caja de 35 unidades; la tarifa es WSB14011008P20 (probable envase de 20). Mismo modelo, datos técnicos válidos; confirmar envase."
+ },
+ "WSB14011058P20": {
+  "descripcion_tarifa": "110 P2D FFP2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "110_P2D_EMP20_SBL_esp",
+   "110_P2D_EMP20_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP2 NR (no reutilizable)",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "sin válvula",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,7 mbar (30 l/min) y < 2,4 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 6 %",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 11%",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "110_P2D_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011059P20": {
+  "descripcion_tarifa": "110 P2DV FFP2 CON VALVULA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "110_P2DV_EMP20_SBL_esp",
+   "110_P2DV_EMP20_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP2 NR (no reutilizable)",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,7 mbar (30 l/min) y < 2,4 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 6 %",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 11%",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "110_P2DV_EMP20_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": "Existe también ficha 110_P2DV_SBL_esp del código WSB14011059 (sin P20, caja de 35 uds.); se usa la EMP20, que coincide con el P/N."
+ },
+ "WSB14011067P20": {
+  "descripcion_tarifa": "150 P3D FFP3",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "150_P3D_SBL_esp",
+   "150_P3D_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP3 NR (no reutilizable)",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "sin válvula",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "150_P3D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 1,0 mbar (30 l/min) y < 3,0 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "150_P3D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 1 %",
+    "f": "150_P3D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 5%",
+    "f": "150_P3D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "150_P3D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "150_P3D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "150_P3D_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "150_P3D_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011057PI": {
+  "descripcion_tarifa": "150 P3DV FFP3 CON VALVULA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "150_P3DV_SBL_esp",
+   "150_P3DV_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP3 NR (no reutilizable)",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "150_P3DV_SBL_esp",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "150_P3DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 1,0 mbar (30 l/min) y < 3,0 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "150_P3DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 1 %",
+    "f": "150_P3DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 5%",
+    "f": "150_P3DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "150_P3DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Uso máximo un turno de trabajo (8 horas)",
+    "f": "150_P3DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "150_P3DV_SBL_esp",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "150_P3DV_SBL_esp",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011019R": {
+  "descripcion_tarifa": "R2000 P2D FFP2",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "R2000_P2D_SBL_esp_FOAM",
+   "R2000_P2D_SBL_esp",
+   "R2000_P2D_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP2 R (reutilizable)",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "sin válvula",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,7 mbar (30 l/min) y < 2,4 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 6 %",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 11%",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso durante más de un turno de trabajo",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "R2000_P2D_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011018R": {
+  "descripcion_tarifa": "R2000 P2DV FFP2 CON VALVULA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "R2000_P2DV_SBL_esp_FOAM",
+   "R2000_P2DV_SBL_esp",
+   "R2000_P2DV_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP2 R (reutilizable)",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 0,7 mbar (30 l/min) y < 2,4 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 6 %",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 11%",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso durante más de un turno de trabajo",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "R2000_P2DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ },
+ "WSB14011021R": {
+  "descripcion_tarifa": "R3000 P3DV FFP3 CON VALVULA",
+  "ficha": "con_ficha",
+  "fuentes": [
+   "R3000_P3DV_SBL_esp_FOAM",
+   "R3000_P3DV_SBL_esp",
+   "R3000_P3DV_SBL_eng"
+  ],
+  "normas": [
+   {
+    "v": "EN 149:2001 + A1:2009",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "clase": [
+   {
+    "v": "FFP3 R (reutilizable)",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "valvula": [
+   {
+    "v": "con válvula de exhalación",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "tallas": [],
+  "materiales": [
+   {
+    "v": "Cuerpo: material filtrante especial",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Orejetas: polipropileno",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Atalaje: goma natural",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Válvula: polipropileno",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Clip nasal con amortiguación de foam",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   }
+  ],
+  "peso": [],
+  "conexion": [],
+  "certificacion": [
+   {
+    "v": "Reglamento (UE) 2016/425",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "otros": [
+   {
+    "v": "Ensayo de obstrucción con dolomita (D)",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Resistencia respiratoria: inhalación < 1,0 mbar (30 l/min) y < 3,0 mbar (95 l/min); exhalación < 3,0 mbar (160 l/min)",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Penetración inicial NaCl y aceite de parafina (95 l/min): < 1 %",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Fuga total hacia el interior: < 5%",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "No usar con oxígeno inferior al 19,5 %",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Uso durante más de un turno de trabajo",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Totalmente soldada, antifluex, no desprende fibras",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 1
+   },
+   {
+    "v": "Almacenamiento entre -10 ºC y +40 ºC, humedad relativa máx. 80 %",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Caducidad: 5 años desde la fecha de producción en su embalaje original",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   },
+   {
+    "v": "Envase: Empaquetado individual, caja de 20 unidades",
+    "f": "R3000_P3DV_SBL_esp_FOAM",
+    "p": 2
+   }
+  ],
+  "no_consta": [
+   "tallas",
+   "peso",
+   "conexion",
+   "organismo notificado",
+   "categoría EPI",
+   "nº de certificado CE"
+  ],
+  "aviso": ""
+ }
+}

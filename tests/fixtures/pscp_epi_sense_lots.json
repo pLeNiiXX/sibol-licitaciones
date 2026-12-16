@@ -1,0 +1,451 @@
+{
+    "expedientId": "448881bb-781a-4cf6-ae9a-ee456bf00cc6",
+    "publicacioId": 300905688,
+    "fase": 1000040,
+    "placsp": false,
+    "accesExclusiu": false,
+    "publicacioAntiga": false,
+    "navegacioFases": [
+        {
+            "fase": 1000040,
+            "numeroLotsActius": null,
+            "publicacioId": 300905688,
+            "dataPublicacio": "2026-10-14T10:42:12.119Z",
+            "faseActiva": true
+        }
+    ],
+    "navegacioEsmenes": [
+        {
+            "publicacioId": 300905688,
+            "dataPublicacio": "2026-10-14T10:42:12.119Z",
+            "tipusEsmena": null
+        }
+    ],
+    "navegacioCpp": [],
+    "idiomaPerDefecte": 1000031,
+    "noAdmetrePreguntes": false,
+    "titol": "Subministrament d’equips de protecció individual (EPI)",
+    "esAgregada": false,
+    "motiuEsmena": null,
+    "codiExpedient": "20260026",
+    "potAfegirMevesLicitacions": false,
+    "licitacioAfegidaMevesLicitacions": false,
+    "dades": {
+        "versio": "1.0.0",
+        "codiExpedient": "20260026",
+        "idExpedient": "448881bb-781a-4cf6-ae9a-ee456bf00cc6",
+        "dataPublicacioPlanificada": "2026-10-14T10:39:26.417Z",
+        "dataPublicacioReal": "2026-10-14T10:42:12.119Z",
+        "organ": {
+            "nom": "Tractament de Residus i d'Aigües Residuals del Sistema de Girona, SA",
+            "unitat": null,
+            "nif": "A17068511",
+            "direccioPostal": "Paratge de Campdorà s/n",
+            "localitat": "Altres/Diversos, No Consta",
+            "codiPostal": "99999",
+            "nuts": "OT",
+            "web": "www.girona.cat/trargisa",
+            "telefon": "972207015",
+            "fax": null,
+            "email": "jpons@trargisa.cat",
+            "personesContacte": [
+                {
+                    "nom": "Alba",
+                    "cognom": "Puigvert Verdaguer",
+                    "carrec": null,
+                    "telefon": "972207015",
+                    "email": "apuigvert@trargisa.cat"
+                },
+                {
+                    "nom": "Laura",
+                    "cognom": "Macau Pascual",
+                    "carrec": null,
+                    "telefon": "972207015",
+                    "email": "lmacau@trargisa.cat"
+                }
+            ],
+            "centralCompres": false,
+            "tipusPoderAdjudicador": 1500007,
+            "activitatPrincipal": null,
+            "observacions": null,
+            "horari": null,
+            "adrecesUnitat": null,
+            "personesContacteUnitat": null,
+            "organContractacioId": 24016420,
+            "activitatPrincipalOrgan": {
+                "id": 1051260,
+                "text": "Aigua"
+            }
+        },
+        "publicacio": {
+            "id": null,
+            "fase": {
+                "id": 1000040,
+                "text": "Anunci de licitació"
+            },
+            "expedientId": "448881bb-781a-4cf6-ae9a-ee456bf00cc6",
+            "teLots": false,
+            "dadesBasiquesPublicacio": {
+                "fasePublicacio": {
+                    "id": 1000040,
+                    "text": "Anunci de licitació"
+                },
+                "normativaAplicable": {
+                    "id": 1008186,
+                    "text": "LCSP (contractes del sector públic)"
+                },
+                "codiExpedient": "20260026",
+                "denominacio": {
+                    "text": "Subministrament d’equips de protecció individual (EPI)"
+                },
+                "descripcio": {
+                    "text": "Subministrament d’equips de protecció individual (EPI)"
+                },
+                "observacions": null,
+                "tipusPublicacioExpedient": {
+                    "id": 1000000,
+                    "text": "Contracte"
+                },
+                "tipusTramitacio": {
+                    "id": 470,
+                    "text": "Ordinària"
+                },
+                "racionalitzacioContractacio": null,
+                "unitatContractacio": null,
+                "tipusContracte": {
+                    "id": 394,
+                    "text": "Subministraments "
+                },
+                "modalitat": null,
+                "procedimentAdjudicacio": {
+                    "id": 1000008,
+                    "text": "Obert simplificat abreujat"
+                },
+                "tipusConcurs": null,
+                "publicacioAgregada": false,
+                "accesExclusiu": false,
+                "tipusOfertaElectronica": {
+                    "id": 414,
+                    "text": "Telemàtica"
+                },
+                "descripcioAltres": null,
+                "noAdmetLicitacioElectronica": null,
+                "compraPublicaInnovacio": false,
+                "compraPublicaPrecomercial": false,
+                "projecteFinancatFonsMecanismeRecuperacio": null,
+                "projecteFinancatFonsReact": null,
+                "contracteMixt": false,
+                "actuaCentralCompres": null,
+                "justificacioTramitacioUrgencia": null,
+                "regimEspecial": null,
+                "expedientIdReferencia": null,
+                "codiExpedientReferencia": null,
+                "denominacioExpedientReferencia": null,
+                "nomOrganContractacioReferencia": null,
+                "tipusSubministraments": {
+                    "id": 1008430,
+                    "text": "Adquisició o arrendament de productes i béns"
+                },
+                "metodologiaBim": null
+            },
+            "dadesPublicacio": {
+                "pressupostLicitacio": 30360,
+                "observacions": null,
+                "contracteHarmonitzat": false,
+                "dataTerminiPresentacioOSolicitud": "2026-10-28T22:59:59.000Z",
+                "adrecaElectronicaPresentacioOfertes": {
+                    "text": "https://contractaciopublica.gencat.cat/ecofin_pscp/AppJava/perfil/trargisa/customProf"
+                },
+                "preveuenModificacionsAlsPlecs": true,
+                "preveuenProrroguesAlsPlecs": true,
+                "informacioComplementariaProrroga": {
+                    "text": "El contracte podrà ser prorrogat, per un any més, fent un màxim de tres anys."
+                },
+                "informacioComplementariaModificacio": {
+                    "text": "Modificacions previstes (20%) per unitats de compra"
+                },
+                "valorEstimatContracte": 54648,
+                "iva": 21,
+                "varisTipusIva": false,
+                "pressupostBaseLicitacioAmbIva": 36735.6,
+                "acpAplicable": false,
+                "justificacioProcedimentUtilitzat": null,
+                "plecsDeClausulesAdministratives": {
+                    "docs": [
+                        {
+                            "id": 302677704,
+                            "titol": "03_PCAP_EPI_20260026_POSA.pdf",
+                            "path": "UtncIycGsrKXIx_1D2Uufd6KtUmexrLQ79VWpLr5fU0R8PRMr15rFm-qFnZzg4UAZ5D7esN_WhFXKgHLhU06Ef8-AhwvHSG4xHqbHByYr0CeWcr2ndp5wHB3Tf3PViJaeQ8oV5Euhl9bZUwRA4RmKvwMipmG4DNf0R_Nn8rc27bPdmSrUETCL2xC-mVfkNBIWgbiX_zRODOsDnvKiIJ1JPxZIC69aLacKH6C-HNE9g_VNSHilJPvxWb_k2TE7p4-LZlsHZtJ4KQYUY9LAQAOpsw0XYatWmAmwYgOx9O7gvc7cSP7TLbHzGt-S5VoLAiRp8Q9sZpeXElamL33B7tW5w==",
+                            "hash": "18D45F8E502C15D8077DC4EFAFEBA96F",
+                            "idioma": "ca",
+                            "mida": 424756
+                        }
+                    ]
+                },
+                "plecsDePrescripcionsTecniques": {
+                    "docs": [
+                        {
+                            "id": 302669501,
+                            "titol": "02_PPTP_Subministrament EPIs_20260026_signat.pdf",
+                            "path": "bUDIhg942ubvU0uhP_SIDVXuc8So1H3cdMkOLMjFomoQvQUB-yAYyxYtswMJZGkO51jXW3y9u_Zv8PLwMjW0abpGrZfIMOd2bfgzJvSlbG-5Yep9xzFYGO12gl3njSbpIYBio7dpuZqA2teF3aNLv1Rg7KF6yQlgaOI2RwJ2dM8whf3snydmaAsDzJz28tXmqPVbU-VF13moyusmcdD9um89L65fRWc61VpUxilAnmcOESv_U0VaqxiLXrX_Ze43DGvONSMe2LYua04bsd7WoSKHiSjoxCIQsEMOXI14sK-UUR1-wJ7SiXKj70JxoNSxRvR8Ayxjorg6MXDHba4UHg==",
+                            "hash": "AC90978FD8A1B3F48B006DFD08BD9B18",
+                            "idioma": "ca",
+                            "mida": 236679
+                        }
+                    ]
+                },
+                "memoriaJustificativaContracte": {
+                    "docs": [
+                        {
+                            "id": 302669504,
+                            "titol": "01_Informe_necessitat_EPI_20260026_SMS.pdf",
+                            "path": "e8bypDjUD7oX7zqd6mKt0mp67Yo5znkl38P2pxqQgHVMiE3Fqviomyua40lse2qlrD1FBYXMTYQMOJ7iHIJbHiCBxajvCAiJwGKWWCPd0xGiJcEKMY1uWZJuiF1XsN1FualMseFYvsl_6OoWlNnC5wFNNox79rRLWwwI2-NP7tNSsHd8AyVuoY6iWoGKPCuxqc8cXGfor0Vrs0xWZJ9fX8xPryvgE23W7RQJ7D9UrslY3jPH8hmbSevE1gFJYiBEGMmUC2H97gfKm7Wjs7LJTjnunF9mnJSEElI-TMjpQLnxWbrMZn8fhJkbD7fJhhkGi5sCQ_XrG495htzIMMDNPA==",
+                            "hash": "F57B1CB7717163D62C880F66ACBF9005",
+                            "idioma": "ca",
+                            "mida": 232490
+                        }
+                    ]
+                },
+                "documentsAprovacio": {
+                    "docs": [
+                        {
+                            "id": 302669507,
+                            "titol": "06_Resolució_Subministrament_EPIs_20260026_sig.pdf",
+                            "path": "DlecqtYFlY2cA0gdZPh8Po-TUyk1RQcfU-lHt5U2_mZmjJO1OiNznYW3s1h6LM997dxycu9_B20FeRFEMySrpk5IS88RjI10PyxXK0hw0dXmQXYCdLmG7XG5uoD--RhQs0HIofM9OMN7PLN7ebM2jkhtA13bNezucT4bFIvI_F7bZlF4fle_YuLx5_i-j5lwdoORWNDkA5kPwmAJ9tmiXgjMtPuOxsQvcSFtZ0DBw2kAU67Hx7grCd8qSomuNvvAoR9Lib5huJShV8nGATq3YShakv8-D5Rng4oKrCDsOQNz4bBHojuc88TN3Q5h7ACiOdI5ef1vKvbUyOMxJ32j4A==",
+                            "hash": "59A3BF7706F498BBF4F94EC06AEB88E9",
+                            "idioma": "ca",
+                            "mida": 220458
+                        }
+                    ]
+                },
+                "altresDocuments": {
+                    "docs": [
+                        {
+                            "id": 302669497,
+                            "titol": "ANNEX 1_declaració_responsable_20260026.pdf",
+                            "path": "HkqxNUART0QIUqXJ7HF256ACPllxuD8_mp5EXnEjbayFBaApCWUWL3s0OJKIiLwn-5mUzZnjIjn97DDdqVvZDlJoRClm5S0PkPKQKmeeEfSWxWXUKN3MwCdiha_YnvG2ALAgjazpG7j3In_WWS6SDxQnAo2tnfUhssfmudYkTI7vp_uSQTBqR1I2Dt1mkpPTzP-aS9BZd4eshLS24qk_YDGAUbdtZ8GDksW0ppKfRWKYSF_BjmjiWHV4Uv4-dwRI9he_DmxsZuERj-UMYv1UG9mJri_eSrvo5Ekg1F7ii7xmiQWbutU9t4KaklxXCQh9GvsR5eovjl9_MHVYLCVzuQ==",
+                            "hash": "294BBE4E0B8BADF802BBD4BCADDC919A",
+                            "idioma": "ca",
+                            "mida": 137400
+                        },
+                        {
+                            "id": 302669498,
+                            "titol": "ANNEX 1.2_declaració_responsable_registre_20260026.pdf",
+                            "path": "rfLRAqF2xq40XA7f3OipozRb768jspXvavgIME3JEOLaURH353ypbPCZ0xnBCkqHJHgqujHMA1pZX29iJ6o46XAMYB398Dy9gXE1MtMvpPDGIBOFJvu0zUuojcbQy1CQe5BIu6cUabQKxjW9pXPVkLAen4Pd0EPUvoUzht_bWRN_P2SXOu-DjamzufYoNf6PrTDOCGRkw7gzF0nipjLOKabY1QaVsi0QceAn85KSgiWWDpgLt8JxakJWXQG9zDjs0OSJLmbY3m6uPzIBGOstUP08O10kWsOKnIG94nRr8LNN-jD46DZCeSyNMp2VK2kIjGvO5JMfWpeMgdmOxTCI8g==",
+                            "hash": "C9ADE298F66BFC4FA17E0FE752A424CB",
+                            "idioma": "ca",
+                            "mida": 163576
+                        },
+                        {
+                            "id": 302669499,
+                            "titol": "ANNEX_2_UTE_20260026.pdf",
+                            "path": "mZ96seqRQujRBeDH1eoq9ZE0HZDr-kVzsr46kIy4xn-hZ0ub4ADXnGq76SpF4qZcqvgF3cySqO_xBAOCTYziysyvixVG_dU_4Fin9DsNtPl3F71mxuEPlqNJT2JYgB8M_bfozeHmr9kFNDuS-kiVS8Em9ELDmoJY1IptgyqvP71diMM3a2Vsb4ONupCG5WduE1Pjm08GK9AEcS3fWl8skOPawVuf71IHLlsvf5QPLKGuNP5dbqqRIMoo7vB6rrD-RcVFCcMNPJ9SyPRhgNXj2VZF072pPpq9ULsPowCsNZlHKOJ7nYHC9Vk7Pm2tJ9hFvFpRLWuFCGYiOrMAyio-0Q==",
+                            "hash": "3D1ECAEA6CC15324C952AEEC7A8A2D2D",
+                            "idioma": "ca",
+                            "mida": 114593
+                        },
+                        {
+                            "id": 302669500,
+                            "titol": "ANNEX_3_proposició_oferta_20260026.pdf",
+                            "path": "KxmgMXeruTAhX03qVSLCDIW8CElK6nIaVjMqDuhvDuATXN-ZTXgyjlkmhVS8X5VQIeZXOgZ_YSgqEDfoawpRcJ3V6PImMJ4GdHvj3g1ZCoup-6kgTiFOe2_ja_LJMsotHGfFjZU-O6Nr3aYhTk_93vdApVDJD1HE1VQc1Yq3sp61-1oH4ICeXriLZ6O3xkKHQE_OjmkceWlOkPm6BNGxfdsR-M0N4V88pNT9t-FdYr0FcKbtBLlYVw2YM7HtOWLmKCNR2-MvINGCOXcgfop18ye2LVmRAI8kZEIzvAE69Bt3sscNqMskqnCZiriYZQJM7_6Q6BoUQ8AneZT0_-qTEg==",
+                            "hash": "55B595B123E90D2DBF3AEF9BDA9FF1D8",
+                            "idioma": "ca",
+                            "mida": 183248
+                        }
+                    ]
+                },
+                "llenguesRedactarOfertes": null,
+                "seleccioLlenguesRedactarOfertes": {
+                    "ca": true,
+                    "es": false,
+                    "en": false,
+                    "oc": false
+                },
+                "causaHabilitant": null,
+                "justificacioNoExistenciaLots": {
+                    "id": 1008190,
+                    "text": "Art.99.3 b) El fet que la realització independent de les diverses prestacions compreses en l’objecte el contracte en dificulti l’execució correcta des del punt de vista tècnic; o bé que el risc per a l’execució correcta del contracte procedeixi de la naturalesa del seu objecte, en implicar la necessitat de coordinar l’execució de les diferents prestacions, qüestió que es podria veure impossibilitada per la seva divisió en lots i l’execució per una pluralitat de contractistes diferents. Tots dos aspectes, si s’escau, s’han de justificar degudament en l’expedient"
+                },
+                "motiuLotsNoInformats": null,
+                "maximLotsLicitadorPotPresentar": null,
+                "maximLotsLicitadorSePotAdjudicar": null,
+                "utilitzenComandesElectroniques": null,
+                "acceptaFacturacioElectronica": null,
+                "utilitzaPagamentElectronic": null,
+                "acceptaCatalegElectronic": null,
+                "contracteRelacionatFinanciatFonsUnioEuropea": false,
+                "tipusFinancament": null,
+                "tipusFinancaments": null,
+                "numeroDeLots": null,
+                "divisioEnLots": {
+                    "id": 1008401,
+                    "text": "Sense lots"
+                },
+                "motiuContracteNoInformatLots": null,
+                "publicacionsOficials": null,
+                "contractacioConjunta": false,
+                "peuRecurs": {
+                    "text": "Els actes relatius a la preparació, adjudicació i modificacions contractuals, la impugnació de les quals es basi en l’incompliment del que s’estableix als articles 204 i 205 de la LCSP, són susceptibles de recurs d’alçada davant el Ple de l’Ajuntament de Girona, en el termini d’un mes comptat a partir del dia següent al de la recepció de la notificació, o es pot interposar directament recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Girona, en el termini de dos mesos comptats des del dia següent al de la recepció d’aquesta notificació.\nContra la desestimació tàcita del recurs d’alçada, que s’entendrà produïda un cop transcorregut un mes comptat des del dia següent al de la seva interposició sense que s’hagi notificat resolució expressa, es pot interposar recurs contenciós administratiu davant el Jutjat Contenciós Administratiu de Girona, en el termini de sis mesos comptats des del següent al que s’hagi produït la desestimació tàcita.\nLa resta d’actes i tràmits que es puguin recórrer, seran objecte de recurs en via civil. També es pot interposar qualsevol altre recurs que es consideri convenient."
+                },
+                "adrecaPresentacioRecurs": null,
+                "ofertaIntegradora": null,
+                "elementsCondicionsOfertesIntegradores": null
+            },
+            "dadesPublicacioLot": [
+                {
+                    "ultimaObertura": null,
+                    "numeroLot": null,
+                    "lotId": null,
+                    "descripcio": null,
+                    "pressupostLicitacio": 30360,
+                    "publicacioExpedientId": 300905688,
+                    "titol": null,
+                    "expedientIdReferencia": null,
+                    "codiExpedientReferencia": null,
+                    "numeroLotExpedientReferencia": null,
+                    "denominacioExpedientReferencia": null,
+                    "nomOrganContractacioReferencia": null,
+                    "iva": 21,
+                    "pressupostBaseLicitacioAmbIva": 36735.6,
+                    "varisTipusIva": false,
+                    "valorEstimat": 54648,
+                    "importCanonExplotacio": null,
+                    "periodicitatCanonExplotacio": null,
+                    "canonExplotacio": null,
+                    "calendariEstimatPerPublicacioAnuncisUlterior": null,
+                    "llocExecucio": {
+                        "codiNuts": "ES512",
+                        "text": "Girona"
+                    },
+                    "duradaTermini": {
+                        "esDurada": null,
+                        "anys": 2,
+                        "mesos": null,
+                        "dies": null,
+                        "iniciTermini": null,
+                        "fiTermini": null,
+                        "observacions": null
+                    },
+                    "condicionsExecucio": [
+                        {
+                            "tipusCondicioExecucio": {
+                                "id": 1008184,
+                                "text": "Condicions especials tipus Mediambiental"
+                            },
+                            "subtipusCondicioExecucio": null,
+                            "descripcio": {
+                                "text": "Reducció del consum de paper\nL’empresa adjudicatària, per reduir el consum de paper, té l’obligació de lliurar tots els documents de treball generats durant el subministrament en format electrònic per correu electrònic o per mitjà d’un servidor (amb enllaços per baixar els documents o per FTP).\nEn cas que el responsable del contracte consideri necessària la impressió dels documents o que l’empresa ho sol·liciti expressament (fulls de seguiment, etc.), l’empresa adjudicatària ha d’utilitzar paper 100 % reciclat o paper no reciclat amb un contingut mínim de fibres de gestió forestal sostenible o reciclades del 20 %.\nMitjà d’acreditació:\nEn relació amb el lliurament de documents a través de mitjans electrònics, al final del període d’execució del subministrament cal lliurar una relació dels documents que s’han lliurat, identificant el mitjà electrònic pel qual s’han fet arribar.\nEn relació amb la impressió necessària, l’empresa adjudicatària ha de presentar l’acreditació del tipus de paper que ha utilitzat."
+                            }
+                        }
+                    ],
+                    "oberturaSobres": [],
+                    "prorroguesPrevistes": true,
+                    "informacioProrrogaComplementaria": {
+                        "text": "El contracte podrà ser prorrogat, per un any més, fent un màxim de tres anys."
+                    },
+                    "modificacioPrevista": true,
+                    "informacioModificacioComplementaria": {
+                        "text": "Modificacions previstes (20%) per unitats de compra"
+                    },
+                    "acceptaVariants": false,
+                    "elementsVariants": null,
+                    "garantiaProvisional": false,
+                    "importGarantiaProvisional": null,
+                    "percentatgeGarantiaProvisional": null,
+                    "garantiaDefinitiva": false,
+                    "importGarantiaDefinitiva": null,
+                    "percentatgeGarantiaDefinitiva": null,
+                    "garantiaComplementaria": false,
+                    "importGarantiaComplementaria": null,
+                    "percentatgeGarantiaComplementaria": null,
+                    "reservaSocial": false,
+                    "frequenciaContractesAdjudicar": null,
+                    "numContractesAdjudicar": null,
+                    "numMaxOperadorsParticipar": null,
+                    "justificacioAcordMarc": null,
+                    "solvenciesTecniques": [],
+                    "solvenciesEconomiques": [],
+                    "classificacionsEmpresarials": [],
+                    "minimCandidats": null,
+                    "maximCandidats": null,
+                    "criteriSeleccioNombreCandidats": null,
+                    "terminiContactarPoderAdjudicador": null,
+                    "numPremis": null,
+                    "importPremis": null,
+                    "numParticipantsConsiderats": null,
+                    "nomParticipantsConsiderat": null,
+                    "criterisSeleccioParticipants": null,
+                    "decisioJuratVinculantPoderAdjudicador": null,
+                    "descripcioPagamentsParticipants": null,
+                    "contractesSubseguentsConcursAdjudicarGuanyador": null,
+                    "condicionsParticipacio": {
+                        "contracteNomesExecutaEnMarcDeProgrames": null,
+                        "reservaPrestacioServeiAProfessio": null,
+                        "contracteRestringitACentresEspecials": null,
+                        "criterisRelatiusSituacioPersonalOperadorsEconomicsExecucio": null
+                    },
+                    "teDiversosCriterisAdjudicacio": false,
+                    "criterisAdjudicacio": [],
+                    "codisCpv": null,
+                    "cpvPrincipal": {
+                        "codi": "35113400-3",
+                        "text": "Roba de protecció i de seguretat"
+                    },
+                    "cpvsSecundaris": [
+                        {
+                            "codi": "18830000-6",
+                            "text": "Calçat de protecció"
+                        },
+                        {
+                            "codi": "18143000-3",
+                            "text": "Indumentària de protecció"
+                        }
+                    ],
+                    "importMaximContractista": null,
+                    "revisioPreus": {
+                        "id": 1008438,
+                        "text": "No prevista revisió de preus"
+                    },
+                    "preuUnitari": false,
+                    "importAdjudicacioAjustat": null,
+                    "importAdjudicacioAjustatValor": null,
+                    "prescripcionsTecniquesSocials": false,
+                    "prescripcionsTecniquesAmbientals": false,
+                    "estudisDictamens": null,
+                    "clausulaLinguistica": null,
+                    "clausulaEtica": null,
+                    "llistatPrescripcionsTecniquesSocials": [],
+                    "valorTerminiVigenciaOferta": null,
+                    "tipusTerminiVigenciaOferta": null,
+                    "tipusAcordMarc": null,
+                    "procedimentFasesEliminarParticipants": null,
+                    "garantia": null,
+                    "importGarantia": null
+                }
+            ],
+            "dadesExpedient": {
+                "idiomaPerDefecte": {
+                    "id": 1000031,
+                    "text": "Català"
+                },
+                "expedientId": "448881bb-781a-4cf6-ae9a-ee456bf00cc6",
+                "dataFiPublicacioPerfil": null,
+                "dataFiGestio": null,
+                "lleiAssociada": "Llei 2017/2019",
+                "noAdmetrePreguntes": false,
+                "tenderingSpaceId": null,
+                "esPublicacioAntiga": false,
+                "tipusOfertaElectronica": null,
+                "dataVisiblePortalAccesExclusiu": null,
+                "esReduit": false
+            },
+            "publicacionsOficials": [],
+            "tipusEsmena": null,
+            "motiuEsmena": null
+        },
+        "pathPdf": "sWwrZKE-SfGs30jJep3Y7lWZNvuOdLJGqoOQoQknGuzagqu8NAQpqBBPUCywwDIte08Hh-QP1iutmpzyIiiJgtFQp_uWxgrYpUzcJXJoSCzGPIEPN3B76GvkczcAF7OVDV8q2mqyCV6jvu1MvKPhTcpChzYckf_8RqLMtjhM4E1B0Gtffj-z6uvvp9Nk6oooA31we9A9cOAJz9EO9pkHUiLVqbF8CMN3R645oGWE2CzQ1RadrU6iepQzdHeIzKf5KOtvmcL73qe6uJXvTNgWRjxR20iPsz3P217Je-VG9zMmhP7BA0SnJvOngEDK_no-345ShZrvI_s9KsewXMmRnw==",
+        "pathCertificacio": "qSnR6FKDWw8OCj2_wZ6H4VKknpxQ8JxNlHH7ULbnXswjAgYC3BTwaUEwYJQ5lxsrO-egSXPmgLRXiwlAMgM3V3DDJNIooNsMs82BMg5jVC41x2zk3kdCIJvN2xAwu_8mk3dONyL8VVeNgEkA-Hv4S21OzzUDEjuqhZbJj8LU0-vtjAAcAvtl0m3Q26A-j8TXUxO8XFyZHuph0wjpLkxVAOQntQDqzlIsbUT0j86l5EyEiEv9BuRUdJ-_gOXOd7nQgkid646G3xBebP95P9MuSA1DKNcYURC7pgoB8oykzkZ1EjEruT3JyhL-bUcg9mOmBf83W_6_hN5J85GPybStOQ==",
+        "dadesExpedientCpp": null,
+        "pathJson": "CiVxOj9pU96I4bdJzNSNE8KITgQ6YEjSod4zuTlau4X6-zQ5psZ1l5s4ODTQTy34e1TOkRPAzFikIkXrnldzkFDRv3Su7UiQYPM9XLtUwKh9Jpn7Zs-6UUlAEa93EOL-uegdosRb-J_qrh3vv18vFTZ8qCeSBoXwtjGxGZCyiacFONlENYE_ANJXV1_SZnQScRrBKJJmMT4vKiwsaZvjvPBqGX96cX1Am9pcSIkZ1JIWBnVPURNirfedPVF5It58CXwNzvkHpXdvPMqX3YP9BDjh1N0nHuXKXiaV7cXOVbMMdtCspIFSf3epz7bwqIXHRvneD_mjmnR3kTUXEMtHPQ=="
+    }
+}

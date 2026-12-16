@@ -1,0 +1,90 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/EAR MUFFS_EAR PLUGS_ESP/2025.11.03-EAROW-Fiche technique Passtop OS- ES 1.pdf
+# Tipo: ficha
+
+=== página 1 ===
+PasStop® O.S
+                                    Passtop® deja pasar la voz y detiene el ruido peligroso.
+                                            pas     top                          S
+                                                                 Solutions contre les agressions sonores
+
+
+
+                                                                 PASSTOP    O.S+/ -30dB
+Soluciones contra la exposición al ruido nocivo Solutions contre les agressions sonores
+                                                                            O.S1/ -30dB
+  Protección                                                     pas                S
+                                                                            O.S2/ -27dB
+                                                                            O.S3/
+                                                                                         top
+                                                                                        -22dB
+  Eficiencia
+                                                                 Solutions contre les agressions sonores
+
+
+
+  Comodidad                                                      PASSTOP
+  Garantía de 6 años                                              Solutions contre les agressions sonores
+
+
+
+
+Passtop® es un EPI de Categoría III. Se trata de un protector auditivo fabricado a medida y altamente innovador
+en su concepto. Su filtro selectivo proporciona máxima protección en las frecuencias altas, al mismo tiempo que
+mantiene una notable claridad del habla mediante la atenuación moderada de las frecuencias medias y bajas.
+
+                  TABLA DE VALORES DE ATENUACIÓN                                                      Descripción
+  F HZ             63        125       250       500     1000 2000 4000 8000
+  Passtop O.S+                                                                                        Passtop® O.S combina discreción y alto rendimiento de ate-
+  Mf dB        27,0          25,7     24,6      26,5      26,7      33,8     31,5 36,7                nuación. Su tamaño reducido y su posición dentro del oído
+  Sf dB         5,7           4,5      4,8       4,8       3,8       4,5      5,0 5,3
+  APVf dB      21,3          21,2     19,8      21,7      22,9      29,3     26, 31,4                 permiten un uso cómodo con capucha o casco de trabajo,
+  Passtop O.S1
+  Mf dB        18,3          21,2     23,3      26,0      27,6      31,3     32,2 38,9
+                                                                                                      sin causar fricción en el oído.
+  Sf dB         4,5           5,1      4,5       4,3       3,7       3,4      3,0 5,8
+  APVf dB      13,8          16,1     18,8      21,7      23,9      27,9     29,2 33,1
+  Passtop O.S2
+                                                                                                      Se entrega con cordón desmontable.
+  Mf dB        14,5          18,3     19,7       23,0     25,4      29,9     30,8    36,9             Marcaje: izquierda/azul y derecha/rojo.
+  Sf dB         3,8           3,1      3,8        3,7      3,3       4,2      2,4     5,5
+  APVf dB      10,7          15,2     15,9       19,3     22,1      25,7     28,4    31,4
+                                                                                                      Opción: disponible en forma concha.
+  Passtop O.S3
+  Mf dB         8,8           9,6      11,2      16,7     22,1      28,3     29,4    36,0
+  Sf dB         5,2           4,5       2,8       3,1      3,0       4,7      3,2     5,4             Fabricación
+  APVf dB       3,6           5,1       8,4      13,6     19,1      23,5     26,2    30,6             Passtop® O.S está disponible en una versión para la industria
+                                                                                                      alimentaria (color azul + detección magnética*).
+
+  __
+                           CURVAS DE ATENUACIÓN
+                    SNR              H     M L                                                        Filtro
+
+   __   Passtop O.S+ 30             31     27 26 La supervisión de producción del EPI según
+                                                  el Anexo VIII (módulo D) del Reglamento UE
+        Passtop O.S1 30             31     27 25 2016/425 es realizada por
+                                                 2754/2840/159/02/20/0067                             Passtop® O.S se ofrece en las versiones O.S+, O.S1, O.S2 y O.S3,
+        Passtop O.S2 27             29     25 22 QUINTIN Certifications CE2927.
+        Passtop O.S3 22             27     19 14                                                      con filtros intercambiables.
+
+                                                                                                      Trazabilidad
+  Db FHZ
+
+
+                                                                                                      Passtop® O.S se personaliza con un marcaje serial que per-
+                                                                                                      mite su trazabilidad y este número único indica la fecha de
+                                                                                                      fabricación, el nombre del propietario, el material utilizado y
+                                                                                                      los técnicos involucrados en la creación del producto
+                                                                                                      Cumple con la norma NF EN 352-2:2020 aplicable a los EPI de Categoría III.
+                                                                                                      La certificación CE conforme a esta norma es obligatoria.
+                                                                                                      El certificado de conformidad está disponible en: earow-audio.fr
+Leyenda de la tabla
+F Hz: frecuencia en hertzios                    SNR: índice global de atenuación
+Mf dB: atenuación media en dB                   H: atenuación media (frecuencias >                                                               1 Route d’Aubais - CS 30255
+Sf dB: desviación estándar en dB                2000 Hz)
+APVf dB: valor de protección asignado = (Mf −   M: atenuación media (500 < F Hz < 2000)
+                                                                                                                                                 30111 CONGENIES
+Sf)		                                           L: atenuación media (frecuencias < 500 Hz)                                                       Teléfono: +33 (0) 466 80 22 89
+                                                                                                                                                 Fax: +33 (0) 466 80 22 81
+*La detección magnética incluye un cordón detectable y                                                                                           Sitio web: earow-industrie.fr
+                                                                                                                                                 Correo electrónico: indu@earow.fr
+una perla magnética.

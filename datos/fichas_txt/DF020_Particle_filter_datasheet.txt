@@ -1,0 +1,43 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HALF MASKS_ESP/BUCONASAL NUEVA_2025/DF020 Particle filter datasheet.pdf
+# Tipo: ficha
+
+=== página 1 ===
+SHANGHAI DASHENG HEALTH
+                                     PRODUCTS MANUFACTURE CO LTD
+
+DF020 Particle Filter              Product Technical Bulletin
+
+
+                                                                                          DC01 Filter
+                                                                                           Retainer
+
+
+
+
+Product Information
+        Model                  Standard              Description                Packing
+                                                                               10 pcs/box
+        DF020              EN 143:2021 P2           Particle filter
+                                                                              30 boxes/ctn
+
+Product Features
+    High-efficiency and low-resistance PP meltblown fabric:
+     Snap-fit design enhances particle capture while optimizing airflow, maximizing material
+     efficiency and reducing breathing resistance without compromising filtration.
+    Easily assembled with DC01 filter retainer and other gas/vapor filters to have an overall
+     protection
+    Layered filtration:
+     Electrostatically charged meltblown material ensures low breathing resistance, high
+     filtration efficiency, and superior dust loading capacity for durable performance.
+    For protection against:
+     Paint spray, solid or liquid particles, used with DR300, DR600 and DR800.
+
+Standard Information
+CE 2834 by CCQS
+EN 143:2021 P2
+
+Container Loading QTY
+          MEAS: 49.5 x 25 x 23 cm (0.028463cbm)
+    20’ GP /28 cbm          40’ GP/ 58 cbm          40’ HQ / 68 cbm          45’HQ / 72cbm
+       982ctns                 2030ctns                 2380ctns                2524ctns
+    (294,600 pcs)            (690,000 pcs)            (714,000 pcs)           (757,200 pcs)

@@ -1,0 +1,93 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/HALF MASKS_ESP/FITMASK87 _SBL_IT_01-2023.pdf
+# Tipo: ficha
+
+=== página 1 ===
+BY
+
+
+
+
+    FIT MASK 87
+    Semimaschera a doppio filtro
+    Cod.: WSB14051560
+
+
+FIT MASK 87 è una semimaschera a doppio filtro che non provoca allergie
+o dermatosi, ideale per l’utilizzo in vari processi industriali, con un design
+aggiornato che uniforma questo modello a tutta la gamma di semimaschere
+SIBOL, rendendola adatta al mercato attuale, più esigente in termini di
+ergonomia e di estetica. I punti di attacco della bardatura del capo sono integrati
+nel corpo della maschera, riducendo il rischio di perdite. La valvola di espirazione
+è più robusta e sopporta eventuali colpi che si possono prendere durante l’uso.
+Grazie al suo design ergonomico, si adatta comodamente al viso. Il doppio bordo
+di tenuta garantisce maggiore comfort ed ermeticità. Per quanto riguarda i test
+effettuati in laboratorio, i valori di resistenza respiratoria migliorano rispetto
+al modello precedente. Questo è dovuto alla forma rinnovata della valvola di
+espirazione, che facilita l’uscita dell’aria mantenendo la protezione. L’utilizzatore
+respirerà con minor sforzo, migliorando il proprio comfort.
+
+INFORMAZIONI TECNICHE
+Resistenza respiratoria
+                                                Inspirazione (mbar)                                 Espirazione (mbar)
+   Flusso di prova (l/min)
+                                      Max norma                       Misurata            Max norma                      Misurata
+             30                           0,5                          0,15                    -                            -
+             95                           1,3                          0,40                    -                            -
+            160                           2,0                          0,75                   3,0                         1,95
+
+Perdita totale verso l’interno
+Max di norma: 2 %
+Misurata: 0,5 %
+
+LIMITAZIONI D'USO
+FIT MASK 87 non può essere utilizzata in ambienti con concentrazioni di ossigeno inferiori al 19,5%. Questa maschera non fornisce
+ossigeno. Le istruzioni per l’uso indicano chiaramente che FIT MASK 87 è stato progettata per essere utilizzata con la gamma di filtri 87
+di Sibol, per la quale è stata certificata.
+
+CLASSIFICAZIONE
+Semimaschera conforme ai requisiti del Regolamento (UE) 2016/425.
+Certificata secondo la norma EN 140:1998.
+
+
+www.spasciani.com                                                                                                                   1/2
+
+=== página 2 ===
+BY
+
+
+
+
+    FIT MASK 87
+    Semimaschera a doppio filtro
+    Cod.: WSB14051560
+
+MARCATURA
+
+
+
+MATERIALI
+Corpo: TPE
+Nastro elastico: poliestere e gomma
+Bardatura: ABS
+Valvola di espirazione: ABS
+Portafiltro: ABS
+
+CONSERVAZIONE
+Conservare a una temperatura compresa tra -5°C e + 35°C con un'umidità relativa massima del 75%.
+
+PESO
+circa 135 gr.
+
+DIMENSIONI/CONFEZIONE
+La maschera viene venduta confezionata singolarmente in una scatola di cartone.
+
+
+
+
+Per ulteriori informazioni, consultare le note allegate ai prodotti o quelle pubblicate sul sito www.spasciani.com
+
+NOTA: SPASCIANI SpA non si assume alcuna responsabilità per eventuali errori involontari e si riserva la facoltà di modificare i materiali e le caratteristiche tecniche dei
+suoi prodotti in qualsiasi momento e senza preavviso. Le foto sono a carattere puramente indicativo e potrebbero non rappresentare esattamente il prodotto descritto nel
+testo.
+
+www.spasciani.com                                                                                                               Rev. 01-2023                          2/2

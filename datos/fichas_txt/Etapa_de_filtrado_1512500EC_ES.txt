@@ -1,0 +1,57 @@
+# Fuente: /Users/xabier/Documents/Claude/Projects/Sibol/PDF_FICHAS_NUEVO FORMATO/FICHAS SPASCIANI_FUERA DE WEB/Etapa de filtrado - 1512500EC (ES).pdf
+# Tipo: ficha
+
+=== página 1 ===
+Unidades de filtro para aire comprimido para
+ dos operadores. P/N 151250000
+Las unidades de filtrado para aire comprimido eliminan
+partículas y vapores de aceite del aire comprimido y
+pueden utilizarse como unidad de apoyo a los dispositivos
+de respiración de línea de aire comprimido.
+
+El grupo de filtración está provisto de entrada de aire de
+½” pulgadas y equipado con:
+          • Filtro coalescente para partículas
+          • Filtro de carbón para gases y vapores
+          • Indicador de obstrucción.
+          • Descargador automático de condensados.
+          • Reductor de presión regulable, con manómetro
+          (regulado a 5‐6 Bar para alimentar un respirador).
+          • Dos conectores rápidos RRF815 para el tubo de
+          alimentación
+          • Soportes para fijarlo a la pared.
+
+Las unidades de filtrado se insertarán en la red de aire comprimido donde se conectará la manguera de
+alimentación de los respiradores.
+Se preocupan por la retención de posibles partículas en el aire y vapores de aceite.
+
+El filtro coalescente reduce el contenido de aceite a menos de 0,01 mg/m3. El descargador automático se
+encarga de la evacuación del condensado, y, en el modelo de dos hombres el indicador de colmatación avisa
+cuando es necesario cambiar los filtros.
+Los cartuchos de filtro son fácilmente reemplazables
+
+ CARACTERÍSTICAS TÉCNICAS
+  Actuación                       Grado SMA (filtración de partículas)   Grado CA (filtración de gas‐vapor)
+  Eliminación de partículas       0.01 µ                                 0.01 µ
+  Eficiencia                      99.9999 %                              99.9999 %
+  Aceite residual (a 20°C)        0.01 mg/m3                             0.005 mg/m3
+  ΔP inicial - limpia y seca      100 mbar                               75/150 mbar
+  Operación                        50 °C                                 25 °C
+  recomendada
+  temperatura
+
+ El grupo de filtración se alimentará generalmente con una presión de hasta 16 Bar a menos que esté presente
+ el descargador de condensados, en este último caso la presión de entrada será de 12 Bar como máximo. Para
+ las unidades de filtro N/P 151250000, no supere los 12 bar como presión de alimentación.
+
+N.B.: No retienen Monóxido de Carbono ni ningún otro gas inorgánico que pueda estar presente en el aire.
+ELEMENTOS DE REEMPLAZO DEL CARTUCHO
+• Cartucho coalescente EAL1415SMA151250100
+• Cartucho de carbón activo EAL1415CA 151250200
+
+=== página 2 ===
+Para más información lea el aviso informativo que acompaña al producto y los publicados en el
+                         sitio web: www.spasciani.com
+
+Nota: SPASCIANI SPA no se responsabiliza de posibles errores y se reserva el derecho de modificar en
+cualquier momento materiales, características técnicas o cualquier otra cosa sin previo aviso.
